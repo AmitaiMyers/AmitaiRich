@@ -149,3 +149,18 @@ date,strategy,ticker,reason
 2026-11-27,v7,UDR,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
 2026-11-27,v7,VEEV,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
 2026-11-27,v7,FRT,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
+2026-11-30,v0,CDW,6-month momentum fell to +22% (needs > 25%)
+2026-11-30,v0,VERX,6-month momentum fell to +23% (needs > 25%)
+2026-11-30,v0,TOST,6-month momentum fell to +24% (needs > 25%)
+2026-11-30,v0,FDS,6-month momentum fell to +20% (needs > 25%)
+2026-11-30,v0,ACN,6-month momentum fell to +24% (needs > 25%)
+2026-11-30,v0,TRI,6-month momentum fell to +16% (needs > 25%)
+2026-11-30,v0,ESTC,6-month momentum fell to +25% (needs > 25%)
+2026-11-30,v0,ASAN,6-month momentum fell to +5% (needs > 25%)
+2026-11-30,v0,OMC,6-month momentum fell to +22% (needs > 25%)
+2026-11-30,v0,TSCO,6-month momentum fell to +24% (needs > 25%)
+2026-11-30,v0,ABT,6-month momentum fell to +23% (needs > 25%)
+2026-11-30,v0,EXPD,6-month momentum fell to +24% (needs > 25%)
+2026-11-30,v0,CPAY,6-month momentum fell to +24% (needs > 25%)
+2026-11-30,v0,WRB,6-month momentum fell to +22% (needs > 25%)
+2026-11-30,v0,PGR,6-month momentum fell to +20% (needs > 25%)
