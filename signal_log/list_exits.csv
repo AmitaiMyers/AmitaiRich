@@ -172,3 +172,5 @@ date,strategy,ticker,reason
 2026-12-01,v0,MRK,6-month momentum fell to +24% (needs > 25%)
 2026-12-01,v0,PG,6-month momentum fell to +24% (needs > 25%)
 2026-12-01,v7,VEEV,ranked 11 at the 2026-12-01 rebalance (list = top 10)
+2026-12-02,v0,MDT,6-month momentum fell to +23% (needs > 25%)
+2026-12-02,v0,INCY,6-month momentum fell to +19% (needs > 25%)
