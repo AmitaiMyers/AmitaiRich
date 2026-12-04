@@ -1,0 +1,8344 @@
+{
+ "date": "2026-12-03",
+ "previous_date": "2026-12-02",
+ "v0": {
+  "name": "v0 \u2014 momentum rider (production)",
+  "list": [
+   {
+    "rank": 1,
+    "ticker": "MRNA",
+    "close": 245.96,
+    "score": 3.7676,
+    "mom_pct": 376.8,
+    "vs_ma200_pct": 127.6
+   },
+   {
+    "rank": 2,
+    "ticker": "ANF",
+    "close": 178.06,
+    "score": 1.2928,
+    "mom_pct": 129.3,
+    "vs_ma200_pct": 59.1
+   },
+   {
+    "rank": 3,
+    "ticker": "APPN",
+    "close": 56.31,
+    "score": 1.2918,
+    "mom_pct": 129.2,
+    "vs_ma200_pct": 76.0
+   },
+   {
+    "rank": 4,
+    "ticker": "ZS",
+    "close": 302.75,
+    "score": 1.2383,
+    "mom_pct": 123.8,
+    "vs_ma200_pct": 78.2
+   },
+   {
+    "rank": 5,
+    "ticker": "SBC",
+    "close": 6.65,
+    "score": 1.1732,
+    "mom_pct": 117.3,
+    "vs_ma200_pct": 64.0
+   },
+   {
+    "rank": 6,
+    "ticker": "GCT",
+    "close": 69.92,
+    "score": 1.0991,
+    "mom_pct": 109.9,
+    "vs_ma200_pct": 49.7
+   },
+   {
+    "rank": 7,
+    "ticker": "BRZE",
+    "close": 46.61,
+    "score": 1.0143,
+    "mom_pct": 101.4,
+    "vs_ma200_pct": 69.4
+   },
+   {
+    "rank": 8,
+    "ticker": "BMBL",
+    "close": 6.01,
+    "score": 1.01,
+    "mom_pct": 101.0,
+    "vs_ma200_pct": 63.9
+   },
+   {
+    "rank": 9,
+    "ticker": "CRL",
+    "close": 359.54,
+    "score": 0.9352,
+    "mom_pct": 93.5,
+    "vs_ma200_pct": 51.2
+   },
+   {
+    "rank": 10,
+    "ticker": "BLKB",
+    "close": 51.23,
+    "score": 0.8058,
+    "mom_pct": 80.6,
+    "vs_ma200_pct": 23.7
+   },
+   {
+    "rank": 11,
+    "ticker": "GTLB",
+    "close": 54.14,
+    "score": 0.7555,
+    "mom_pct": 75.6,
+    "vs_ma200_pct": 51.7
+   },
+   {
+    "rank": 12,
+    "ticker": "TGTX",
+    "close": 70.48,
+    "score": 0.7377,
+    "mom_pct": 73.8,
+    "vs_ma200_pct": 47.3
+   },
+   {
+    "rank": 13,
+    "ticker": "BILL",
+    "close": 62.06,
+    "score": 0.7258,
+    "mom_pct": 72.6,
+    "vs_ma200_pct": 41.1
+   },
+   {
+    "rank": 14,
+    "ticker": "EPAM",
+    "close": 166.57,
+    "score": 0.7068,
+    "mom_pct": 70.7,
+    "vs_ma200_pct": 41.7
+   },
+   {
+    "rank": 15,
+    "ticker": "U",
+    "close": 50.52,
+    "score": 0.6823,
+    "mom_pct": 68.2,
+    "vs_ma200_pct": 50.2
+   },
+   {
+    "rank": 16,
+    "ticker": "PANW",
+    "close": 461.91,
+    "score": 0.6541,
+    "mom_pct": 65.4,
+    "vs_ma200_pct": 59.1
+   },
+   {
+    "rank": 17,
+    "ticker": "IOVA",
+    "close": 7.19,
+    "score": 0.6416,
+    "mom_pct": 64.2,
+    "vs_ma200_pct": 12.1
+   },
+   {
+    "rank": 18,
+    "ticker": "INSM",
+    "close": 170.5,
+    "score": 0.625,
+    "mom_pct": 62.5,
+    "vs_ma200_pct": 38.3
+   },
+   {
+    "rank": 19,
+    "ticker": "SDGR",
+    "close": 25.5,
+    "score": 0.6088,
+    "mom_pct": 60.9,
+    "vs_ma200_pct": 39.4
+   },
+   {
+    "rank": 20,
+    "ticker": "S",
+    "close": 26.58,
+    "score": 0.608,
+    "mom_pct": 60.8,
+    "vs_ma200_pct": 41.7
+   },
+   {
+    "rank": 21,
+    "ticker": "PCOR",
+    "close": 81.31,
+    "score": 0.6037,
+    "mom_pct": 60.4,
+    "vs_ma200_pct": 46.8
+   },
+   {
+    "rank": 22,
+    "ticker": "REGN",
+    "close": 1001.37,
+    "score": 0.5962,
+    "mom_pct": 59.6,
+    "vs_ma200_pct": 32.2
+   },
+   {
+    "rank": 23,
+    "ticker": "BIIB",
+    "close": 308.25,
+    "score": 0.5691,
+    "mom_pct": 56.9,
+    "vs_ma200_pct": 46.9
+   },
+   {
+    "rank": 24,
+    "ticker": "AMC",
+    "close": 3.06,
+    "score": 0.5612,
+    "mom_pct": 56.1,
+    "vs_ma200_pct": 40.8
+   },
+   {
+    "rank": 25,
+    "ticker": "PD",
+    "close": 14.69,
+    "score": 0.5463,
+    "mom_pct": 54.6,
+    "vs_ma200_pct": 35.4
+   },
+   {
+    "rank": 26,
+    "ticker": "RVTY",
+    "close": 155.86,
+    "score": 0.5237,
+    "mom_pct": 52.4,
+    "vs_ma200_pct": 33.0
+   },
+   {
+    "rank": 27,
+    "ticker": "CRWD",
+    "close": 271.62,
+    "score": 0.5109,
+    "mom_pct": 51.1,
+    "vs_ma200_pct": 49.9
+   },
+   {
+    "rank": 28,
+    "ticker": "BBY",
+    "close": 104.43,
+    "score": 0.5063,
+    "mom_pct": 50.6,
+    "vs_ma200_pct": 33.5
+   },
+   {
+    "rank": 29,
+    "ticker": "DOCU",
+    "close": 76.72,
+    "score": 0.5061,
+    "mom_pct": 50.6,
+    "vs_ma200_pct": 32.8
+   },
+   {
+    "rank": 30,
+    "ticker": "VEEV",
+    "close": 267.48,
+    "score": 0.4976,
+    "mom_pct": 49.8,
+    "vs_ma200_pct": 22.0
+   },
+   {
+    "rank": 31,
+    "ticker": "EVER",
+    "close": 28.64,
+    "score": 0.4901,
+    "mom_pct": 49.0,
+    "vs_ma200_pct": 34.0
+   },
+   {
+    "rank": 32,
+    "ticker": "ALLE",
+    "close": 192.74,
+    "score": 0.49,
+    "mom_pct": 49.0,
+    "vs_ma200_pct": 26.7
+   },
+   {
+    "rank": 33,
+    "ticker": "ROP",
+    "close": 485.5,
+    "score": 0.4706,
+    "mom_pct": 47.1,
+    "vs_ma200_pct": 29.0
+   },
+   {
+    "rank": 34,
+    "ticker": "BDX",
+    "close": 215.12,
+    "score": 0.457,
+    "mom_pct": 45.7,
+    "vs_ma200_pct": 26.2
+   },
+   {
+    "rank": 35,
+    "ticker": "LH",
+    "close": 376.57,
+    "score": 0.4489,
+    "mom_pct": 44.9,
+    "vs_ma200_pct": 26.7
+   },
+   {
+    "rank": 36,
+    "ticker": "ABSI",
+    "close": 10.61,
+    "score": 0.4455,
+    "mom_pct": 44.6,
+    "vs_ma200_pct": 46.7
+   },
+   {
+    "rank": 37,
+    "ticker": "TMO",
+    "close": 694.51,
+    "score": 0.4434,
+    "mom_pct": 44.3,
+    "vs_ma200_pct": 23.0
+   },
+   {
+    "rank": 38,
+    "ticker": "TGT",
+    "close": 175.95,
+    "score": 0.4417,
+    "mom_pct": 44.2,
+    "vs_ma200_pct": 27.0
+   },
+   {
+    "rank": 39,
+    "ticker": "MTD",
+    "close": 1697.7,
+    "score": 0.4381,
+    "mom_pct": 43.8,
+    "vs_ma200_pct": 23.6
+   },
+   {
+    "rank": 40,
+    "ticker": "DUOL",
+    "close": 155.98,
+    "score": 0.429,
+    "mom_pct": 42.9,
+    "vs_ma200_pct": 23.3
+   },
+   {
+    "rank": 41,
+    "ticker": "ACN",
+    "close": 249.7,
+    "score": 0.4242,
+    "mom_pct": 42.4,
+    "vs_ma200_pct": 33.1
+   },
+   {
+    "rank": 42,
+    "ticker": "GPN",
+    "close": 95.59,
+    "score": 0.4191,
+    "mom_pct": 41.9,
+    "vs_ma200_pct": 20.8
+   },
+   {
+    "rank": 43,
+    "ticker": "VLTO",
+    "close": 119.74,
+    "score": 0.417,
+    "mom_pct": 41.7,
+    "vs_ma200_pct": 25.8
+   },
+   {
+    "rank": 44,
+    "ticker": "SWK",
+    "close": 109.36,
+    "score": 0.4166,
+    "mom_pct": 41.7,
+    "vs_ma200_pct": 25.6
+   },
+   {
+    "rank": 45,
+    "ticker": "PTC",
+    "close": 196.6,
+    "score": 0.4165,
+    "mom_pct": 41.7,
+    "vs_ma200_pct": 29.9
+   },
+   {
+    "rank": 46,
+    "ticker": "MPC",
+    "close": 375.78,
+    "score": 0.4149,
+    "mom_pct": 41.5,
+    "vs_ma200_pct": 20.6
+   },
+   {
+    "rank": 47,
+    "ticker": "VERX",
+    "close": 18.62,
+    "score": 0.4149,
+    "mom_pct": 41.5,
+    "vs_ma200_pct": 39.0
+   },
+   {
+    "rank": 48,
+    "ticker": "TOST",
+    "close": 35.63,
+    "score": 0.4128,
+    "mom_pct": 41.3,
+    "vs_ma200_pct": 19.7
+   },
+   {
+    "rank": 49,
+    "ticker": "EL",
+    "close": 116.13,
+    "score": 0.41,
+    "mom_pct": 41.0,
+    "vs_ma200_pct": 28.0
+   },
+   {
+    "rank": 50,
+    "ticker": "RIGL",
+    "close": 42.56,
+    "score": 0.4069,
+    "mom_pct": 40.7,
+    "vs_ma200_pct": 11.6
+   },
+   {
+    "rank": 51,
+    "ticker": "TNET",
+    "close": 64.36,
+    "score": 0.4057,
+    "mom_pct": 40.6,
+    "vs_ma200_pct": 18.9
+   },
+   {
+    "rank": 52,
+    "ticker": "AMGN",
+    "close": 477.52,
+    "score": 0.3978,
+    "mom_pct": 39.8,
+    "vs_ma200_pct": 24.6
+   },
+   {
+    "rank": 53,
+    "ticker": "MCK",
+    "close": 1054.86,
+    "score": 0.3963,
+    "mom_pct": 39.6,
+    "vs_ma200_pct": 19.5
+   },
+   {
+    "rank": 54,
+    "ticker": "IQV",
+    "close": 260.73,
+    "score": 0.3952,
+    "mom_pct": 39.5,
+    "vs_ma200_pct": 21.1
+   },
+   {
+    "rank": 55,
+    "ticker": "NET",
+    "close": 373.65,
+    "score": 0.3909,
+    "mom_pct": 39.1,
+    "vs_ma200_pct": 42.9
+   },
+   {
+    "rank": 56,
+    "ticker": "VLO",
+    "close": 356.86,
+    "score": 0.389,
+    "mom_pct": 38.9,
+    "vs_ma200_pct": 18.0
+   },
+   {
+    "rank": 57,
+    "ticker": "MA",
+    "close": 666.83,
+    "score": 0.3886,
+    "mom_pct": 38.9,
+    "vs_ma200_pct": 21.6
+   },
+   {
+    "rank": 58,
+    "ticker": "MSI",
+    "close": 565.67,
+    "score": 0.385,
+    "mom_pct": 38.5,
+    "vs_ma200_pct": 25.4
+   },
+   {
+    "rank": 59,
+    "ticker": "FROG",
+    "close": 119.14,
+    "score": 0.3828,
+    "mom_pct": 38.3,
+    "vs_ma200_pct": 53.5
+   },
+   {
+    "rank": 60,
+    "ticker": "ADP",
+    "close": 315.21,
+    "score": 0.3818,
+    "mom_pct": 38.2,
+    "vs_ma200_pct": 27.9
+   },
+   {
+    "rank": 61,
+    "ticker": "TRV",
+    "close": 402.18,
+    "score": 0.3811,
+    "mom_pct": 38.1,
+    "vs_ma200_pct": 17.8
+   },
+   {
+    "rank": 62,
+    "ticker": "PSX",
+    "close": 251.23,
+    "score": 0.3786,
+    "mom_pct": 37.9,
+    "vs_ma200_pct": 20.3
+   },
+   {
+    "rank": 63,
+    "ticker": "ULTA",
+    "close": 636.45,
+    "score": 0.376,
+    "mom_pct": 37.6,
+    "vs_ma200_pct": 15.8
+   },
+   {
+    "rank": 64,
+    "ticker": "WTW",
+    "close": 353.24,
+    "score": 0.3756,
+    "mom_pct": 37.6,
+    "vs_ma200_pct": 18.4
+   },
+   {
+    "rank": 65,
+    "ticker": "AJG",
+    "close": 287.73,
+    "score": 0.3718,
+    "mom_pct": 37.2,
+    "vs_ma200_pct": 21.6
+   },
+   {
+    "rank": 66,
+    "ticker": "CMG",
+    "close": 38.6,
+    "score": 0.3698,
+    "mom_pct": 37.0,
+    "vs_ma200_pct": 14.5
+   },
+   {
+    "rank": 67,
+    "ticker": "CART",
+    "close": 56.82,
+    "score": 0.3698,
+    "mom_pct": 37.0,
+    "vs_ma200_pct": 24.2
+   },
+   {
+    "rank": 68,
+    "ticker": "W",
+    "close": 99.18,
+    "score": 0.3682,
+    "mom_pct": 36.8,
+    "vs_ma200_pct": 11.0
+   },
+   {
+    "rank": 69,
+    "ticker": "ABNB",
+    "close": 182.18,
+    "score": 0.3624,
+    "mom_pct": 36.2,
+    "vs_ma200_pct": 19.3
+   },
+   {
+    "rank": 70,
+    "ticker": "PYPL",
+    "close": 58.03,
+    "score": 0.3608,
+    "mom_pct": 36.1,
+    "vs_ma200_pct": 13.8
+   },
+   {
+    "rank": 71,
+    "ticker": "DGX",
+    "close": 264.55,
+    "score": 0.3594,
+    "mom_pct": 35.9,
+    "vs_ma200_pct": 20.9
+   },
+   {
+    "rank": 72,
+    "ticker": "DLTR",
+    "close": 148.4,
+    "score": 0.3581,
+    "mom_pct": 35.8,
+    "vs_ma200_pct": 25.1
+   },
+   {
+    "rank": 73,
+    "ticker": "HALO",
+    "close": 97.13,
+    "score": 0.3566,
+    "mom_pct": 35.7,
+    "vs_ma200_pct": 12.2
+   },
+   {
+    "rank": 74,
+    "ticker": "TYL",
+    "close": 418.0,
+    "score": 0.3565,
+    "mom_pct": 35.6,
+    "vs_ma200_pct": 22.6
+   },
+   {
+    "rank": 75,
+    "ticker": "TTEK",
+    "close": 37.77,
+    "score": 0.3558,
+    "mom_pct": 35.6,
+    "vs_ma200_pct": 14.5
+   },
+   {
+    "rank": 76,
+    "ticker": "CROX",
+    "close": 164.61,
+    "score": 0.3546,
+    "mom_pct": 35.5,
+    "vs_ma200_pct": 39.3
+   },
+   {
+    "rank": 77,
+    "ticker": "DOCS",
+    "close": 28.03,
+    "score": 0.3541,
+    "mom_pct": 35.4,
+    "vs_ma200_pct": 11.2
+   },
+   {
+    "rank": 78,
+    "ticker": "V",
+    "close": 430.33,
+    "score": 0.349,
+    "mom_pct": 34.9,
+    "vs_ma200_pct": 22.2
+   },
+   {
+    "rank": 79,
+    "ticker": "GILD",
+    "close": 171.8,
+    "score": 0.3462,
+    "mom_pct": 34.6,
+    "vs_ma200_pct": 20.8
+   },
+   {
+    "rank": 80,
+    "ticker": "BAX",
+    "close": 25.99,
+    "score": 0.3442,
+    "mom_pct": 34.4,
+    "vs_ma200_pct": 18.3
+   },
+   {
+    "rank": 81,
+    "ticker": "HAS",
+    "close": 111.86,
+    "score": 0.3421,
+    "mom_pct": 34.2,
+    "vs_ma200_pct": 19.2
+   },
+   {
+    "rank": 82,
+    "ticker": "ZBRA",
+    "close": 328.89,
+    "score": 0.3398,
+    "mom_pct": 34.0,
+    "vs_ma200_pct": 13.9
+   },
+   {
+    "rank": 83,
+    "ticker": "MRSH",
+    "close": 213.47,
+    "score": 0.339,
+    "mom_pct": 33.9,
+    "vs_ma200_pct": 19.3
+   },
+   {
+    "rank": 84,
+    "ticker": "MD",
+    "close": 29.94,
+    "score": 0.3384,
+    "mom_pct": 33.8,
+    "vs_ma200_pct": 20.0
+   },
+   {
+    "rank": 85,
+    "ticker": "CAH",
+    "close": 268.23,
+    "score": 0.3356,
+    "mom_pct": 33.6,
+    "vs_ma200_pct": 17.6
+   },
+   {
+    "rank": 86,
+    "ticker": "SJM",
+    "close": 132.58,
+    "score": 0.3348,
+    "mom_pct": 33.5,
+    "vs_ma200_pct": 18.0
+   },
+   {
+    "rank": 87,
+    "ticker": "CCEP",
+    "close": 121.0,
+    "score": 0.3332,
+    "mom_pct": 33.3,
+    "vs_ma200_pct": 19.0
+   },
+   {
+    "rank": 88,
+    "ticker": "IDT",
+    "close": 73.66,
+    "score": 0.3284,
+    "mom_pct": 32.8,
+    "vs_ma200_pct": 17.4
+   },
+   {
+    "rank": 89,
+    "ticker": "JKHY",
+    "close": 172.65,
+    "score": 0.3255,
+    "mom_pct": 32.5,
+    "vs_ma200_pct": 12.3
+   },
+   {
+    "rank": 90,
+    "ticker": "BRO",
+    "close": 75.61,
+    "score": 0.3241,
+    "mom_pct": 32.4,
+    "vs_ma200_pct": 14.0
+   },
+   {
+    "rank": 91,
+    "ticker": "EG",
+    "close": 417.15,
+    "score": 0.3206,
+    "mom_pct": 32.1,
+    "vs_ma200_pct": 15.2
+   },
+   {
+    "rank": 92,
+    "ticker": "DIS",
+    "close": 129.95,
+    "score": 0.3182,
+    "mom_pct": 31.8,
+    "vs_ma200_pct": 24.3
+   },
+   {
+    "rank": 93,
+    "ticker": "A",
+    "close": 181.73,
+    "score": 0.3179,
+    "mom_pct": 31.8,
+    "vs_ma200_pct": 29.0
+   },
+   {
+    "rank": 94,
+    "ticker": "RBLX",
+    "close": 57.1,
+    "score": 0.3172,
+    "mom_pct": 31.7,
+    "vs_ma200_pct": 14.1
+   },
+   {
+    "rank": 95,
+    "ticker": "CDW",
+    "close": 181.21,
+    "score": 0.3111,
+    "mom_pct": 31.1,
+    "vs_ma200_pct": 33.0
+   },
+   {
+    "rank": 96,
+    "ticker": "COR",
+    "close": 352.2,
+    "score": 0.3079,
+    "mom_pct": 30.8,
+    "vs_ma200_pct": 11.8
+   },
+   {
+    "rank": 97,
+    "ticker": "DG",
+    "close": 134.02,
+    "score": 0.3077,
+    "mom_pct": 30.8,
+    "vs_ma200_pct": 8.5
+   },
+   {
+    "rank": 98,
+    "ticker": "EXPD",
+    "close": 207.94,
+    "score": 0.3039,
+    "mom_pct": 30.4,
+    "vs_ma200_pct": 22.2
+   },
+   {
+    "rank": 99,
+    "ticker": "TSCO",
+    "close": 37.75,
+    "score": 0.3023,
+    "mom_pct": 30.2,
+    "vs_ma200_pct": 5.5
+   },
+   {
+    "rank": 100,
+    "ticker": "CBOE",
+    "close": 369.73,
+    "score": 0.2994,
+    "mom_pct": 29.9,
+    "vs_ma200_pct": 22.8
+   },
+   {
+    "rank": 101,
+    "ticker": "CPAY",
+    "close": 463.55,
+    "score": 0.2978,
+    "mom_pct": 29.8,
+    "vs_ma200_pct": 25.5
+   },
+   {
+    "rank": 102,
+    "ticker": "GEHC",
+    "close": 82.72,
+    "score": 0.2978,
+    "mom_pct": 29.8,
+    "vs_ma200_pct": 18.1
+   },
+   {
+    "rank": 103,
+    "ticker": "ABBV",
+    "close": 285.6,
+    "score": 0.2866,
+    "mom_pct": 28.7,
+    "vs_ma200_pct": 17.7
+   },
+   {
+    "rank": 104,
+    "ticker": "AWK",
+    "close": 155.28,
+    "score": 0.2863,
+    "mom_pct": 28.6,
+    "vs_ma200_pct": 16.5
+   },
+   {
+    "rank": 105,
+    "ticker": "WAT",
+    "close": 484.15,
+    "score": 0.286,
+    "mom_pct": 28.6,
+    "vs_ma200_pct": 27.2
+   },
+   {
+    "rank": 106,
+    "ticker": "PLTR",
+    "close": 181.77,
+    "score": 0.2828,
+    "mom_pct": 28.3,
+    "vs_ma200_pct": 17.0
+   },
+   {
+    "rank": 107,
+    "ticker": "CLX",
+    "close": 111.99,
+    "score": 0.2824,
+    "mom_pct": 28.2,
+    "vs_ma200_pct": 16.2
+   },
+   {
+    "rank": 108,
+    "ticker": "DRI",
+    "close": 243.98,
+    "score": 0.2817,
+    "mom_pct": 28.2,
+    "vs_ma200_pct": 18.3
+   },
+   {
+    "rank": 109,
+    "ticker": "HCA",
+    "close": 461.93,
+    "score": 0.2816,
+    "mom_pct": 28.2,
+    "vs_ma200_pct": 4.5
+   },
+   {
+    "rank": 110,
+    "ticker": "FDS",
+    "close": 324.19,
+    "score": 0.2806,
+    "mom_pct": 28.1,
+    "vs_ma200_pct": 25.6
+   },
+   {
+    "rank": 111,
+    "ticker": "HRB",
+    "close": 46.72,
+    "score": 0.2713,
+    "mom_pct": 27.1,
+    "vs_ma200_pct": 17.4
+   },
+   {
+    "rank": 112,
+    "ticker": "NDAQ",
+    "close": 111.58,
+    "score": 0.2703,
+    "mom_pct": 27.0,
+    "vs_ma200_pct": 21.1
+   },
+   {
+    "rank": 113,
+    "ticker": "TRI",
+    "close": 107.47,
+    "score": 0.2696,
+    "mom_pct": 27.0,
+    "vs_ma200_pct": 12.5
+   },
+   {
+    "rank": 114,
+    "ticker": "GPC",
+    "close": 122.84,
+    "score": 0.2688,
+    "mom_pct": 26.9,
+    "vs_ma200_pct": 5.1
+   },
+   {
+    "rank": 115,
+    "ticker": "BALL",
+    "close": 66.45,
+    "score": 0.2688,
+    "mom_pct": 26.9,
+    "vs_ma200_pct": 8.9
+   },
+   {
+    "rank": 116,
+    "ticker": "ERIE",
+    "close": 275.03,
+    "score": 0.2685,
+    "mom_pct": 26.8,
+    "vs_ma200_pct": 13.8
+   },
+   {
+    "rank": 117,
+    "ticker": "VTRS",
+    "close": 19.87,
+    "score": 0.2668,
+    "mom_pct": 26.7,
+    "vs_ma200_pct": 21.5
+   },
+   {
+    "rank": 118,
+    "ticker": "PG",
+    "close": 175.15,
+    "score": 0.2617,
+    "mom_pct": 26.2,
+    "vs_ma200_pct": 17.4
+   },
+   {
+    "rank": 119,
+    "ticker": "MMM",
+    "close": 190.97,
+    "score": 0.2608,
+    "mom_pct": 26.1,
+    "vs_ma200_pct": 17.6
+   },
+   {
+    "rank": 120,
+    "ticker": "IDXX",
+    "close": 712.05,
+    "score": 0.2608,
+    "mom_pct": 26.1,
+    "vs_ma200_pct": 23.5
+   },
+   {
+    "rank": 121,
+    "ticker": "WELL",
+    "close": 250.74,
+    "score": 0.2574,
+    "mom_pct": 25.7,
+    "vs_ma200_pct": 12.4
+   },
+   {
+    "rank": 122,
+    "ticker": "KO",
+    "close": 94.85,
+    "score": 0.257,
+    "mom_pct": 25.7,
+    "vs_ma200_pct": 13.5
+   },
+   {
+    "rank": 123,
+    "ticker": "ALL",
+    "close": 262.86,
+    "score": 0.2569,
+    "mom_pct": 25.7,
+    "vs_ma200_pct": 12.4
+   },
+   {
+    "rank": 124,
+    "ticker": "MAS",
+    "close": 87.01,
+    "score": 0.2548,
+    "mom_pct": 25.5,
+    "vs_ma200_pct": 21.0
+   },
+   {
+    "rank": 125,
+    "ticker": "GIB",
+    "close": 84.29,
+    "score": 0.254,
+    "mom_pct": 25.4,
+    "vs_ma200_pct": 17.4
+   },
+   {
+    "rank": 126,
+    "ticker": "J",
+    "close": 154.18,
+    "score": 0.2537,
+    "mom_pct": 25.4,
+    "vs_ma200_pct": 14.3
+   },
+   {
+    "rank": 127,
+    "ticker": "BAH",
+    "close": 98.06,
+    "score": 0.2527,
+    "mom_pct": 25.3,
+    "vs_ma200_pct": 30.2
+   },
+   {
+    "rank": 128,
+    "ticker": "ICE",
+    "close": 176.66,
+    "score": 0.2523,
+    "mom_pct": 25.2,
+    "vs_ma200_pct": 14.1
+   },
+   {
+    "rank": 129,
+    "ticker": "CME",
+    "close": 317.08,
+    "score": 0.2506,
+    "mom_pct": 25.1,
+    "vs_ma200_pct": 13.0
+   }
+  ],
+  "new": [
+   "NET",
+   "HRB",
+   "WELL",
+   "KO",
+   "BAH"
+  ],
+  "dropped": [
+   {
+    "ticker": "TECH",
+    "reason": "skipped by the scan (stale or missing data)"
+   },
+   {
+    "ticker": "TEM",
+    "reason": "6-month momentum fell to +23% (needs > 25%)"
+   },
+   {
+    "ticker": "HUM",
+    "reason": "6-month momentum fell to +24% (needs > 25%)"
+   },
+   {
+    "ticker": "LLY",
+    "reason": "6-month momentum fell to +24% (needs > 25%)"
+   },
+   {
+    "ticker": "DHR",
+    "reason": "6-month momentum fell to +23% (needs > 25%)"
+   },
+   {
+    "ticker": "OMC",
+    "reason": "6-month momentum fell to +25% (needs > 25%)"
+   },
+   {
+    "ticker": "CTAS",
+    "reason": "6-month momentum fell to +22% (needs > 25%)"
+   },
+   {
+    "ticker": "AIZ",
+    "reason": "6-month momentum fell to +25% (needs > 25%)"
+   },
+   {
+    "ticker": "RMD",
+    "reason": "6-month momentum fell to +22% (needs > 25%)"
+   },
+   {
+    "ticker": "APA",
+    "reason": "6-month momentum fell to +20% (needs > 25%)"
+   },
+   {
+    "ticker": "SHOP",
+    "reason": "6-month momentum fell to +21% (needs > 25%)"
+   },
+   {
+    "ticker": "MET",
+    "reason": "6-month momentum fell to +21% (needs > 25%)"
+   },
+   {
+    "ticker": "MRK",
+    "reason": "6-month momentum fell to +20% (needs > 25%)"
+   },
+   {
+    "ticker": "VRTX",
+    "reason": "6-month momentum fell to +21% (needs > 25%)"
+   },
+   {
+    "ticker": "IR",
+    "reason": "6-month momentum fell to +23% (needs > 25%)"
+   },
+   {
+    "ticker": "ESTC",
+    "reason": "6-month momentum fell to +24% (needs > 25%)"
+   },
+   {
+    "ticker": "ZBH",
+    "reason": "6-month momentum fell to +23% (needs > 25%)"
+   }
+  ]
+ },
+ "v7": {
+  "name": "v7 \u2014 earnings-led (beat streak + SUE + revenue acceleration)",
+  "list": [
+   {
+    "ticker": "MET",
+    "close": 99.48,
+    "score": 0.8526,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 3.571,
+    "rev_accel": 31.942,
+    "eps_surprise": 0.42,
+    "rank": 1
+   },
+   {
+    "ticker": "PWR",
+    "close": 680.28,
+    "score": 0.8484,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 5.135,
+    "rev_accel": 0.163,
+    "eps_surprise": 20.49,
+    "rank": 2
+   },
+   {
+    "ticker": "REGN",
+    "close": 1001.37,
+    "score": 0.8283,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 3.134,
+    "rev_accel": 0.195,
+    "eps_surprise": 23.54,
+    "rank": 3
+   },
+   {
+    "ticker": "EXPD",
+    "close": 207.94,
+    "score": 0.825,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 3.371,
+    "rev_accel": 0.098,
+    "eps_surprise": 18.94,
+    "rank": 4
+   },
+   {
+    "ticker": "MPC",
+    "close": 375.78,
+    "score": 0.8211,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 3.622,
+    "rev_accel": 0.071,
+    "eps_surprise": 3.56,
+    "rank": 5
+   },
+   {
+    "ticker": "XEL",
+    "close": 82.41,
+    "score": 0.8207,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 3.757,
+    "rev_accel": null,
+    "eps_surprise": 9.14,
+    "rank": 6
+   },
+   {
+    "ticker": "FTV",
+    "close": 68.0,
+    "score": 0.8187,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 2.576,
+    "rev_accel": 0.356,
+    "eps_surprise": 9.38,
+    "rank": 7
+   },
+   {
+    "ticker": "NTAP",
+    "close": 175.19,
+    "score": 0.8168,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 3.855,
+    "rev_accel": 0.042,
+    "eps_surprise": 7.22,
+    "rank": 8
+   },
+   {
+    "ticker": "UDR",
+    "close": 37.07,
+    "score": 0.8069,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 2.136,
+    "rev_accel": 166.563,
+    "eps_surprise": 100.0,
+    "rank": 9
+   },
+   {
+    "ticker": "VEEV",
+    "close": 267.48,
+    "score": 0.7975,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 5.977,
+    "rev_accel": 0.013,
+    "eps_surprise": 5.77,
+    "rank": 10
+   }
+  ],
+  "new": [
+   "VEEV"
+  ],
+  "dropped": [
+   {
+    "ticker": "APP",
+    "reason": "fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
+   }
+  ]
+ },
+ "paper": {
+  "accounts": [
+   {
+    "strategy": "v0",
+    "days": 17,
+    "value": 31604.0,
+    "return": -1.24,
+    "maxDD": -7.5,
+    "trades": 2
+   },
+   {
+    "strategy": "v0m",
+    "days": 17,
+    "value": 31556.0,
+    "return": -1.39,
+    "maxDD": -7.3,
+    "trades": 2
+   },
+   {
+    "strategy": "v7",
+    "days": 17,
+    "value": 31878.0,
+    "return": -0.38,
+    "maxDD": -7.1,
+    "trades": 1
+   },
+   {
+    "strategy": "BENCH SPY",
+    "days": 17,
+    "value": 31517.0,
+    "return": -1.41,
+    "maxDD": -9.1,
+    "trades": 0
+   },
+   {
+    "strategy": "BENCH RSP",
+    "days": 17,
+    "value": 31833.0,
+    "return": -0.42,
+    "maxDD": -6.8,
+    "trades": 0
+   }
+  ],
+  "orders": {
+   "v0": [
+    "BUY PANW"
+   ],
+   "v0m": [],
+   "v7": []
+  },
+  "holdings": {
+   "v0": [
+    "MRNA",
+    "CRL",
+    "BBY",
+    "CDW",
+    "CRWD",
+    "MTD",
+    "RVTY",
+    "WDAY",
+    "DLTR",
+    "A",
+    "IQV",
+    "TMO",
+    "MPC",
+    "ACN",
+    "CAH",
+    "FDS",
+    "VEEV",
+    "BDX",
+    "REGN"
+   ],
+   "v0m": [
+    "CRL",
+    "BBY",
+    "CDW",
+    "CRWD",
+    "MTD",
+    "RVTY",
+    "WDAY",
+    "DLTR",
+    "A",
+    "IQV",
+    "TMO",
+    "MPC",
+    "ACN",
+    "CAH",
+    "FDS",
+    "NTAP",
+    "SWK",
+    "VEEV",
+    "BDX",
+    "REGN"
+   ],
+   "v7": [
+    "MET",
+    "REGN",
+    "EXPD",
+    "MPC",
+    "XEL",
+    "FTV",
+    "NTAP",
+    "UDR",
+    "VEEV",
+    "APP"
+   ]
+  },
+  "status": "Day 17 of paper trading (data to 2026-12-03)."
+ },
+ "magic": {
+  "as_of": "2026-12-01",
+  "status": "up to date",
+  "n_scanned": 719,
+  "n_ranked": 209,
+  "n_excluded": 510,
+  "top": [
+   {
+    "rank": 1,
+    "ticker": "ADBE",
+    "magic_score": 26,
+    "roc_rank": 12,
+    "ey_rank": 14,
+    "roc_pct": 430.0,
+    "ey_pct": 10.2,
+    "sector": "Technology"
+   },
+   {
+    "rank": 2,
+    "ticker": "GEN",
+    "magic_score": 27,
+    "roc_rank": 1,
+    "ey_rank": 26,
+    "roc_pct": 3244.9,
+    "ey_pct": 8.8,
+    "sector": "Technology"
+   },
+   {
+    "rank": 3,
+    "ticker": "GDDY",
+    "magic_score": 32,
+    "roc_rank": 7,
+    "ey_rank": 25,
+    "roc_pct": 686.1,
+    "ey_pct": 8.9,
+    "sector": "Technology"
+   },
+   {
+    "rank": 4,
+    "ticker": "IT",
+    "magic_score": 33,
+    "roc_rank": 16,
+    "ey_rank": 17,
+    "roc_pct": 330.7,
+    "ey_pct": 9.9,
+    "sector": "Technology"
+   },
+   {
+    "rank": 5,
+    "ticker": "MO",
+    "magic_score": 39,
+    "roc_rank": 5,
+    "ey_rank": 34,
+    "roc_pct": 739.4,
+    "ey_pct": 8.3,
+    "sector": "Consumer Defensive"
+   },
+   {
+    "rank": 6,
+    "ticker": "CI",
+    "magic_score": 43,
+    "roc_rank": 20,
+    "ey_rank": 23,
+    "roc_pct": 232.0,
+    "ey_pct": 9.0,
+    "sector": "Healthcare"
+   },
+   {
+    "rank": 7,
+    "ticker": "BKNG",
+    "magic_score": 43,
+    "roc_rank": 6,
+    "ey_rank": 37,
+    "roc_pct": 688.5,
+    "ey_pct": 7.9,
+    "sector": "Consumer Cyclical"
+   },
+   {
+    "rank": 8,
+    "ticker": "XYZ",
+    "magic_score": 52,
+    "roc_rank": 17,
+    "ey_rank": 35,
+    "roc_pct": 323.8,
+    "ey_pct": 8.3,
+    "sector": "Technology"
+   },
+   {
+    "rank": 9,
+    "ticker": "BMY",
+    "magic_score": 54,
+    "roc_rank": 32,
+    "ey_rank": 22,
+    "roc_pct": 154.5,
+    "ey_pct": 9.0,
+    "sector": "Healthcare"
+   },
+   {
+    "rank": 10,
+    "ticker": "DECK",
+    "magic_score": 60,
+    "roc_rank": 52,
+    "ey_rank": 8,
+    "roc_pct": 89.0,
+    "ey_pct": 12.6,
+    "sector": "Consumer Cyclical"
+   },
+   {
+    "rank": 11,
+    "ticker": "EXPE",
+    "magic_score": 61,
+    "roc_rank": 46,
+    "ey_rank": 15,
+    "roc_pct": 109.0,
+    "ey_pct": 9.9,
+    "sector": "Consumer Cyclical"
+   },
+   {
+    "rank": 12,
+    "ticker": "FICO",
+    "magic_score": 64,
+    "roc_rank": 9,
+    "ey_rank": 55,
+    "roc_pct": 549.2,
+    "ey_pct": 6.4,
+    "sector": "Technology"
+   },
+   {
+    "rank": 13,
+    "ticker": "CTSH",
+    "magic_score": 67,
+    "roc_rank": 58,
+    "ey_rank": 9,
+    "roc_pct": 79.2,
+    "ey_pct": 12.4,
+    "sector": "Technology"
+   },
+   {
+    "rank": 14,
+    "ticker": "FOX",
+    "magic_score": 68,
+    "roc_rank": 63,
+    "ey_rank": 5,
+    "roc_pct": 73.2,
+    "ey_pct": 14.4,
+    "sector": "Communication Services"
+   },
+   {
+    "rank": 15,
+    "ticker": "EME",
+    "magic_score": 74,
+    "roc_rank": 27,
+    "ey_rank": 47,
+    "roc_pct": 181.5,
+    "ey_pct": 6.9,
+    "sector": "Industrials"
+   },
+   {
+    "rank": 16,
+    "ticker": "HAS",
+    "magic_score": 75,
+    "roc_rank": 31,
+    "ey_rank": 44,
+    "roc_pct": 156.7,
+    "ey_pct": 7.3,
+    "sector": "Consumer Cyclical"
+   },
+   {
+    "rank": 17,
+    "ticker": "FOXA",
+    "magic_score": 79,
+    "roc_rank": 63,
+    "ey_rank": 16,
+    "roc_pct": 73.2,
+    "ey_pct": 9.9,
+    "sector": "Communication Services"
+   },
+   {
+    "rank": 18,
+    "ticker": "DELL",
+    "magic_score": 83,
+    "roc_rank": 24,
+    "ey_rank": 59,
+    "roc_pct": 196.1,
+    "ey_pct": 6.3,
+    "sector": "Technology"
+   },
+   {
+    "rank": 19,
+    "ticker": "GIS",
+    "magic_score": 84,
+    "roc_rank": 56,
+    "ey_rank": 28,
+    "roc_pct": 82.0,
+    "ey_pct": 8.8,
+    "sector": "Consumer Defensive"
+   },
+   {
+    "rank": 20,
+    "ticker": "PTON",
+    "magic_score": 89,
+    "roc_rank": 70,
+    "ey_rank": 19,
+    "roc_pct": 64.7,
+    "ey_pct": 9.4,
+    "sector": "Consumer Cyclical"
+   },
+   {
+    "rank": 21,
+    "ticker": "HON",
+    "magic_score": 89,
+    "roc_rank": 26,
+    "ey_rank": 63,
+    "roc_pct": 183.9,
+    "ey_pct": 6.0,
+    "sector": "Industrials"
+   },
+   {
+    "rank": 22,
+    "ticker": "FIS",
+    "magic_score": 91,
+    "roc_rank": 38,
+    "ey_rank": 53,
+    "roc_pct": 135.6,
+    "ey_pct": 6.5,
+    "sector": "Technology"
+   },
+   {
+    "rank": 23,
+    "ticker": "DPZ",
+    "magic_score": 99,
+    "roc_rank": 39,
+    "ey_rank": 60,
+    "roc_pct": 134.3,
+    "ey_pct": 6.0,
+    "sector": "Consumer Cyclical"
+   },
+   {
+    "rank": 24,
+    "ticker": "CF",
+    "magic_score": 103,
+    "roc_rank": 100,
+    "ey_rank": 3,
+    "roc_pct": 42.4,
+    "ey_pct": 17.1,
+    "sector": "Basic Materials"
+   },
+   {
+    "rank": 25,
+    "ticker": "ADSK",
+    "magic_score": 103,
+    "roc_rank": 4,
+    "ey_rank": 99,
+    "roc_pct": 808.6,
+    "ey_pct": 4.4,
+    "sector": "Technology"
+   },
+   {
+    "rank": 26,
+    "ticker": "FIX",
+    "magic_score": 105,
+    "roc_rank": 30,
+    "ey_rank": 75,
+    "roc_pct": 172.3,
+    "ey_pct": 5.4,
+    "sector": "Industrials"
+   },
+   {
+    "rank": 27,
+    "ticker": "CSCO",
+    "magic_score": 105,
+    "roc_rank": 8,
+    "ey_rank": 97,
+    "roc_pct": 588.1,
+    "ey_pct": 4.4,
+    "sector": "Technology"
+   },
+   {
+    "rank": 28,
+    "ticker": "CVS",
+    "magic_score": 107,
+    "roc_rank": 83,
+    "ey_rank": 24,
+    "roc_pct": 54.7,
+    "ey_pct": 8.9,
+    "sector": "Healthcare"
+   },
+   {
+    "rank": 29,
+    "ticker": "GEHC",
+    "magic_score": 108,
+    "roc_rank": 51,
+    "ey_rank": 57,
+    "roc_pct": 89.6,
+    "ey_pct": 6.4,
+    "sector": "Healthcare"
+   },
+   {
+    "rank": 30,
+    "ticker": "AOS",
+    "magic_score": 111,
+    "roc_rank": 68,
+    "ey_rank": 43,
+    "roc_pct": 67.6,
+    "ey_pct": 7.4,
+    "sector": "Industrials"
+   }
+  ],
+  "ranks": {
+   "ADBE": 1,
+   "GEN": 2,
+   "GDDY": 3,
+   "IT": 4,
+   "MO": 5,
+   "CI": 6,
+   "BKNG": 7,
+   "XYZ": 8,
+   "BMY": 9,
+   "DECK": 10,
+   "EXPE": 11,
+   "FICO": 12,
+   "CTSH": 13,
+   "FOX": 14,
+   "EME": 15,
+   "HAS": 16,
+   "FOXA": 17,
+   "DELL": 18,
+   "GIS": 19,
+   "PTON": 20,
+   "HON": 21,
+   "FIS": 22,
+   "DPZ": 23,
+   "CF": 24,
+   "ADSK": 25,
+   "FIX": 26,
+   "CSCO": 27,
+   "CVS": 28,
+   "GEHC": 29,
+   "AOS": 30,
+   "CPAY": 31,
+   "APP": 32,
+   "BR": 33,
+   "GILD": 34,
+   "FFIV": 35,
+   "CDW": 36,
+   "COR": 37,
+   "APA": 38,
+   "ABBV": 39,
+   "ALGN": 40,
+   "EBAY": 41,
+   "CTVA": 42,
+   "DVA": 43,
+   "EXPD": 44,
+   "EOG": 45,
+   "ADP": 46,
+   "FSLR": 47,
+   "AVY": 48,
+   "CMCSA": 49,
+   "HSY": 50,
+   "ABNB": 51,
+   "CNC": 52,
+   "CAH": 53,
+   "AMGN": 54,
+   "CL": 55,
+   "FRT": 56,
+   "BSX": 57,
+   "CAG": 58,
+   "BBY": 59,
+   "KO": 60,
+   "HLT": 61,
+   "HAL": 62,
+   "STZ": 63,
+   "GME": 64,
+   "CHTR": 65,
+   "AAPL": 66,
+   "EXE": 67,
+   "HCA": 68,
+   "CHD": 69,
+   "CLX": 70,
+   "DOV": 71,
+   "GD": 72,
+   "EFX": 73,
+   "ESS": 74,
+   "COP": 75,
+   "BKR": 76,
+   "AVGO": 77,
+   "BF-B": 78,
+   "CMI": 79,
+   "CPRT": 80,
+   "EA": 81,
+   "AME": 82,
+   "ANET": 83,
+   "HPE": 84,
+   "MMM": 85,
+   "T": 86,
+   "EMR": 87,
+   "EQR": 88,
+   "EQT": 89,
+   "RMBS": 90,
+   "HD": 91,
+   "FTV": 92,
+   "FANG": 93,
+   "ALB": 94,
+   "AZO": 95,
+   "FTNT": 96,
+   "CDNS": 97,
+   "DLTR": 98,
+   "HSIC": 99,
+   "FCX": 100,
+   "CHRW": 101,
+   "ADI": 102,
+   "CVX": 103,
+   "GE": 104,
+   "XOM": 105,
+   "EXR": 106,
+   "CAT": 107,
+   "EW": 108,
+   "DHI": 109,
+   "AMAT": 110,
+   "DOC": 111,
+   "HRL": 112,
+   "GOOG": 113,
+   "BALL": 114,
+   "APH": 115,
+   "GOOGL": 116,
+   "DXCM": 117,
+   "CTAS": 118,
+   "DVN": 119,
+   "DAL": 120,
+   "DHR": 121,
+   "FDX": 122,
+   "EL": 123,
+   "ABT": 124,
+   "CARR": 125,
+   "DRS": 126,
+   "CCL": 127,
+   "GPC": 128,
+   "A": 129,
+   "HWM": 130,
+   "BDX": 131,
+   "ECL": 132,
+   "BG": 133,
+   "FLEX": 134,
+   "BIIB": 135,
+   "DRI": 136,
+   "DLR": 137,
+   "DG": 138,
+   "FAST": 139,
+   "ADM": 140,
+   "ALAB": 141,
+   "CSX": 142,
+   "FDXF": 143,
+   "DOW": 144,
+   "AMC": 145,
+   "CVNA": 146,
+   "CMG": 147,
+   "AMD": 148,
+   "AVB": 149,
+   "CIEN": 150,
+   "TECH": 151,
+   "CASY": 152,
+   "GNRC": 153,
+   "COO": 154,
+   "MTSI": 155,
+   "DASH": 156,
+   "AMT": 157,
+   "ARE": 158,
+   "HST": 159,
+   "COST": 160,
+   "CCI": 161,
+   "ONTO": 162,
+   "CRL": 163,
+   "GPN": 164,
+   "GEV": 165,
+   "LSCC": 166,
+   "APD": 167,
+   "ACLS": 168,
+   "DE": 169,
+   "CBRE": 170,
+   "GLW": 171,
+   "COHR": 172,
+   "AMZN": 173,
+   "POWI": 174,
+   "BLDR": 175,
+   "CSGP": 176,
+   "GM": 177,
+   "AKAM": 178,
+   "DDOG": 179,
+   "EQIX": 180,
+   "SITM": 181,
+   "BAX": 182,
+   "DD": 183,
+   "AXON": 184,
+   "KTOS": 185,
+   "AVAV": 186,
+   "AEHR": 187,
+   "CRWD": 188,
+   "Z": 189,
+   "BKSY": 190,
+   "F": 191,
+   "PL": 192,
+   "BA": 193,
+   "LUNR": 194,
+   "RUM": 195,
+   "OPEN": 196,
+   "AMBA": 197,
+   "INDI": 198,
+   "ARWR": 199,
+   "RDW": 200,
+   "CYTK": 201,
+   "NVTS": 202,
+   "SPCE": 203,
+   "DJT": 204,
+   "RCAT": 205,
+   "ACHR": 206,
+   "BYND": 207,
+   "JOBY": 208,
+   "FUBO": 209
+  },
+  "valuation": {
+   "MMM": {
+    "label": "fair",
+    "ey_pct": 4.68,
+    "forward_pe": 19.16,
+    "trailing_pe": 28.36,
+    "peg": 1.55,
+    "price_to_sales": 3.89,
+    "target_upside_pct": 2.09
+   },
+   "AOS": {
+    "label": "cheap",
+    "ey_pct": 7.42,
+    "forward_pe": 17.4,
+    "trailing_pe": 18.32,
+    "peg": 1.75,
+    "price_to_sales": 2.32,
+    "target_upside_pct": 1.11
+   },
+   "ABT": {
+    "label": "fair",
+    "ey_pct": 3.81,
+    "forward_pe": 17.91,
+    "trailing_pe": 39.64,
+    "peg": 1.48,
+    "price_to_sales": 3.81,
+    "target_upside_pct": 12.25
+   },
+   "ABBV": {
+    "label": "fair",
+    "ey_pct": 4.06,
+    "forward_pe": 17.95,
+    "trailing_pe": 50.02,
+    "peg": 0.58,
+    "price_to_sales": 7.79,
+    "target_upside_pct": 8.95
+   },
+   "ACN": {
+    "label": "cheap",
+    "ey_pct": 8.29,
+    "forward_pe": 14.98,
+    "trailing_pe": 17.47,
+    "peg": 2.11,
+    "price_to_sales": 1.9,
+    "target_upside_pct": -0.46
+   },
+   "ADBE": {
+    "label": "cheap",
+    "ey_pct": 10.24,
+    "forward_pe": 8.26,
+    "trailing_pe": 12.64,
+    "peg": 0.54,
+    "price_to_sales": 3.39,
+    "target_upside_pct": 17.88
+   },
+   "AMD": {
+    "label": "expensive",
+    "ey_pct": 1.13,
+    "forward_pe": 24.25,
+    "trailing_pe": 91.41,
+    "peg": 0.4,
+    "price_to_sales": 15.58,
+    "target_upside_pct": 51.2
+   },
+   "AES": {
+    "label": "cheap",
+    "ey_pct": 6.29,
+    "forward_pe": 6.31,
+    "trailing_pe": 6.04,
+    "peg": null,
+    "price_to_sales": 0.79,
+    "target_upside_pct": -0.2
+   },
+   "AFL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 16.18,
+    "trailing_pe": 18.44,
+    "peg": null,
+    "price_to_sales": 3.76,
+    "target_upside_pct": -4.5
+   },
+   "A": {
+    "label": "expensive",
+    "ey_pct": 3.08,
+    "forward_pe": 24.01,
+    "trailing_pe": 35.19,
+    "peg": 1.44,
+    "price_to_sales": 6.77,
+    "target_upside_pct": 9.98
+   },
+   "APD": {
+    "label": "expensive",
+    "ey_pct": 3.62,
+    "forward_pe": 20.48,
+    "trailing_pe": 133.14,
+    "peg": 2.21,
+    "price_to_sales": 5.45,
+    "target_upside_pct": 9.03
+   },
+   "ABNB": {
+    "label": "expensive",
+    "ey_pct": 3.09,
+    "forward_pe": 28.01,
+    "trailing_pe": 32.32,
+    "peg": 1.41,
+    "price_to_sales": 7.63,
+    "target_upside_pct": 16.28
+   },
+   "AKAM": {
+    "label": "expensive",
+    "ey_pct": 2.11,
+    "forward_pe": 13.62,
+    "trailing_pe": 36.61,
+    "peg": 1.06,
+    "price_to_sales": 3.09,
+    "target_upside_pct": 36.66
+   },
+   "ALB": {
+    "label": "cheap",
+    "ey_pct": 10.25,
+    "forward_pe": 10.76,
+    "trailing_pe": 19.54,
+    "peg": 0.79,
+    "price_to_sales": 1.58,
+    "target_upside_pct": 69.54
+   },
+   "ARE": {
+    "label": "expensive",
+    "ey_pct": 2.03,
+    "forward_pe": -45.83,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 2.72,
+    "target_upside_pct": 9.27
+   },
+   "ALGN": {
+    "label": "cheap",
+    "ey_pct": 6.9,
+    "forward_pe": 13.16,
+    "trailing_pe": 22.97,
+    "peg": 0.71,
+    "price_to_sales": 2.74,
+    "target_upside_pct": 14.9
+   },
+   "ALLE": {
+    "label": "fair",
+    "ey_pct": 5.32,
+    "forward_pe": 18.89,
+    "trailing_pe": 23.77,
+    "peg": 2.06,
+    "price_to_sales": 3.67,
+    "target_upside_pct": 1.31
+   },
+   "LNT": {
+    "label": "fair",
+    "ey_pct": 3.78,
+    "forward_pe": 19.72,
+    "trailing_pe": 20.22,
+    "peg": 2.36,
+    "price_to_sales": 4.18,
+    "target_upside_pct": 6.51
+   },
+   "ALL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 9.33,
+    "trailing_pe": 6.03,
+    "peg": 1.95,
+    "price_to_sales": 0.94,
+    "target_upside_pct": 4.5
+   },
+   "GOOGL": {
+    "label": "fair",
+    "ey_pct": 4.23,
+    "forward_pe": 19.29,
+    "trailing_pe": 15.41,
+    "peg": 0.94,
+    "price_to_sales": 7.7,
+    "target_upside_pct": 33.6
+   },
+   "GOOG": {
+    "label": "fair",
+    "ey_pct": 4.27,
+    "forward_pe": 19.07,
+    "trailing_pe": 15.24,
+    "peg": 0.93,
+    "price_to_sales": 7.61,
+    "target_upside_pct": 33.32
+   },
+   "MO": {
+    "label": "cheap",
+    "ey_pct": 8.31,
+    "forward_pe": 12.85,
+    "trailing_pe": 15.76,
+    "peg": 2.87,
+    "price_to_sales": 6.16,
+    "target_upside_pct": -3.74
+   },
+   "AMZN": {
+    "label": "expensive",
+    "ey_pct": 2.65,
+    "forward_pe": 23.68,
+    "trailing_pe": 20.92,
+    "peg": 1.15,
+    "price_to_sales": 3.51,
+    "target_upside_pct": 26.13
+   },
+   "AMCR": {
+    "label": "cheap",
+    "ey_pct": 6.07,
+    "forward_pe": 10.93,
+    "trailing_pe": 19.45,
+    "peg": 1.04,
+    "price_to_sales": 0.88,
+    "target_upside_pct": 7.79
+   },
+   "AEE": {
+    "label": "expensive",
+    "ey_pct": 3.75,
+    "forward_pe": 19.57,
+    "trailing_pe": 19.82,
+    "peg": 2.4,
+    "price_to_sales": 3.68,
+    "target_upside_pct": 3.5
+   },
+   "AEP": {
+    "label": "fair",
+    "ey_pct": 4.55,
+    "forward_pe": 18.41,
+    "trailing_pe": 20.65,
+    "peg": 2.71,
+    "price_to_sales": 2.93,
+    "target_upside_pct": 11.81
+   },
+   "AXP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 15.62,
+    "trailing_pe": 17.79,
+    "peg": 1.25,
+    "price_to_sales": 2.91,
+    "target_upside_pct": 15.22
+   },
+   "AIG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 9.36,
+    "trailing_pe": 13.37,
+    "peg": 0.68,
+    "price_to_sales": 1.53,
+    "target_upside_pct": 8.56
+   },
+   "AMT": {
+    "label": "fair",
+    "ey_pct": 3.89,
+    "forward_pe": 26.44,
+    "trailing_pe": 26.0,
+    "peg": 1.8,
+    "price_to_sales": 7.77,
+    "target_upside_pct": 17.1
+   },
+   "AWK": {
+    "label": "fair",
+    "ey_pct": 4.24,
+    "forward_pe": 23.12,
+    "trailing_pe": 26.39,
+    "peg": 2.65,
+    "price_to_sales": 5.68,
+    "target_upside_pct": -7.3
+   },
+   "AMP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 9.78,
+    "trailing_pe": 11.31,
+    "peg": 1.36,
+    "price_to_sales": 2.17,
+    "target_upside_pct": 8.09
+   },
+   "AME": {
+    "label": "expensive",
+    "ey_pct": 3.55,
+    "forward_pe": 24.42,
+    "trailing_pe": 32.88,
+    "peg": 2.54,
+    "price_to_sales": 6.61,
+    "target_upside_pct": 22.34
+   },
+   "AMGN": {
+    "label": "fair",
+    "ey_pct": 4.3,
+    "forward_pe": 18.57,
+    "trailing_pe": 26.61,
+    "peg": 2.56,
+    "price_to_sales": 6.49,
+    "target_upside_pct": -5.52
+   },
+   "APH": {
+    "label": "expensive",
+    "ey_pct": 2.85,
+    "forward_pe": 21.63,
+    "trailing_pe": 34.47,
+    "peg": 0.64,
+    "price_to_sales": 5.92,
+    "target_upside_pct": 33.44
+   },
+   "ADI": {
+    "label": "expensive",
+    "ey_pct": 2.81,
+    "forward_pe": 17.67,
+    "trailing_pe": 34.84,
+    "peg": 0.51,
+    "price_to_sales": 11.16,
+    "target_upside_pct": 25.79
+   },
+   "AON": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 16.94,
+    "trailing_pe": 18.74,
+    "peg": 2.72,
+    "price_to_sales": 4.11,
+    "target_upside_pct": 7.3
+   },
+   "APA": {
+    "label": "cheap",
+    "ey_pct": 21.84,
+    "forward_pe": 7.98,
+    "trailing_pe": 7.6,
+    "peg": 1.08,
+    "price_to_sales": 1.7,
+    "target_upside_pct": 7.4
+   },
+   "APO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 11.67,
+    "trailing_pe": null,
+    "peg": 0.42,
+    "price_to_sales": 2.39,
+    "target_upside_pct": 18.76
+   },
+   "AAPL": {
+    "label": "expensive",
+    "ey_pct": 3.05,
+    "forward_pe": 33.48,
+    "trailing_pe": 38.9,
+    "peg": 2.84,
+    "price_to_sales": 10.74,
+    "target_upside_pct": -1.88
+   },
+   "AMAT": {
+    "label": "expensive",
+    "ey_pct": 3.21,
+    "forward_pe": 13.39,
+    "trailing_pe": 27.07,
+    "peg": 0.72,
+    "price_to_sales": 7.64,
+    "target_upside_pct": 68.07
+   },
+   "APP": {
+    "label": "fair",
+    "ey_pct": 4.36,
+    "forward_pe": 19.6,
+    "trailing_pe": 27.54,
+    "peg": 0.73,
+    "price_to_sales": 17.81,
+    "target_upside_pct": 12.32
+   },
+   "APTV": {
+    "label": "cheap",
+    "ey_pct": 12.49,
+    "forward_pe": 6.26,
+    "trailing_pe": 10.53,
+    "peg": 0.95,
+    "price_to_sales": 0.37,
+    "target_upside_pct": 51.01
+   },
+   "ACGL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 10.93,
+    "trailing_pe": 8.92,
+    "peg": null,
+    "price_to_sales": 1.89,
+    "target_upside_pct": 4.72
+   },
+   "ADM": {
+    "label": "cheap",
+    "ey_pct": 5.89,
+    "forward_pe": 11.93,
+    "trailing_pe": 13.09,
+    "peg": 1.94,
+    "price_to_sales": 0.38,
+    "target_upside_pct": 15.22
+   },
+   "ARES": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 19.76,
+    "trailing_pe": 113.02,
+    "peg": 0.91,
+    "price_to_sales": 9.19,
+    "target_upside_pct": 7.24
+   },
+   "ANET": {
+    "label": "expensive",
+    "ey_pct": 2.29,
+    "forward_pe": 30.17,
+    "trailing_pe": 48.83,
+    "peg": 1.18,
+    "price_to_sales": 19.35,
+    "target_upside_pct": 36.5
+   },
+   "AJG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 19.62,
+    "trailing_pe": 44.31,
+    "peg": 0.99,
+    "price_to_sales": 4.72,
+    "target_upside_pct": 3.89
+   },
+   "AIZ": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 13.24,
+    "trailing_pe": 15.28,
+    "peg": null,
+    "price_to_sales": 1.16,
+    "target_upside_pct": 9.61
+   },
+   "T": {
+    "label": "cheap",
+    "ey_pct": 8.54,
+    "forward_pe": 8.9,
+    "trailing_pe": 12.35,
+    "peg": 1.31,
+    "price_to_sales": 1.21,
+    "target_upside_pct": 18.67
+   },
+   "ATO": {
+    "label": "fair",
+    "ey_pct": 4.65,
+    "forward_pe": 17.48,
+    "trailing_pe": 20.18,
+    "peg": 1.95,
+    "price_to_sales": 5.85,
+    "target_upside_pct": 6.67
+   },
+   "ADSK": {
+    "label": "fair",
+    "ey_pct": 4.36,
+    "forward_pe": 17.01,
+    "trailing_pe": 30.01,
+    "peg": 0.86,
+    "price_to_sales": 6.21,
+    "target_upside_pct": 27.38
+   },
+   "ADP": {
+    "label": "fair",
+    "ey_pct": 4.67,
+    "forward_pe": 23.31,
+    "trailing_pe": 27.94,
+    "peg": 2.78,
+    "price_to_sales": 5.59,
+    "target_upside_pct": -3.24
+   },
+   "AZO": {
+    "label": "fair",
+    "ey_pct": 5.72,
+    "forward_pe": 17.03,
+    "trailing_pe": 21.44,
+    "peg": 1.4,
+    "price_to_sales": 2.58,
+    "target_upside_pct": 12.69
+   },
+   "AVB": {
+    "label": "expensive",
+    "ey_pct": 0.96,
+    "forward_pe": 36.58,
+    "trailing_pe": 25.25,
+    "peg": null,
+    "price_to_sales": 8.52,
+    "target_upside_pct": 9.59
+   },
+   "AVY": {
+    "label": "cheap",
+    "ey_pct": 6.73,
+    "forward_pe": 17.1,
+    "trailing_pe": 20.5,
+    "peg": null,
+    "price_to_sales": 1.53,
+    "target_upside_pct": 7.32
+   },
+   "AXON": {
+    "label": "expensive",
+    "ey_pct": 0.22,
+    "forward_pe": 38.8,
+    "trailing_pe": 117.83,
+    "peg": 1.07,
+    "price_to_sales": 8.73,
+    "target_upside_pct": 47.71
+   },
+   "BKR": {
+    "label": "fair",
+    "ey_pct": 5.71,
+    "forward_pe": 17.18,
+    "trailing_pe": 16.07,
+    "peg": 1.31,
+    "price_to_sales": 1.65,
+    "target_upside_pct": 44.69
+   },
+   "BALL": {
+    "label": "cheap",
+    "ey_pct": 6.02,
+    "forward_pe": 14.77,
+    "trailing_pe": 33.21,
+    "peg": 1.21,
+    "price_to_sales": 1.14,
+    "target_upside_pct": 9.87
+   },
+   "BAC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 9.39,
+    "trailing_pe": 11.47,
+    "peg": 0.86,
+    "price_to_sales": 2.92,
+    "target_upside_pct": 28.45
+   },
+   "BAX": {
+    "label": "expensive",
+    "ey_pct": 1.28,
+    "forward_pe": 13.03,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 1.19,
+    "target_upside_pct": 2.25
+   },
+   "BDX": {
+    "label": "fair",
+    "ey_pct": 3.83,
+    "forward_pe": 15.24,
+    "trailing_pe": 42.84,
+    "peg": null,
+    "price_to_sales": 3.02,
+    "target_upside_pct": 4.31
+   },
+   "BRK-B": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 25.16,
+    "trailing_pe": 16.07,
+    "peg": null,
+    "price_to_sales": 3.09,
+    "target_upside_pct": -1.65
+   },
+   "BBY": {
+    "label": "cheap",
+    "ey_pct": 7.82,
+    "forward_pe": 13.94,
+    "trailing_pe": 14.66,
+    "peg": 1.72,
+    "price_to_sales": 0.5,
+    "target_upside_pct": -3.6
+   },
+   "TECH": {
+    "label": "expensive",
+    "ey_pct": 2.3,
+    "forward_pe": 31.52,
+    "trailing_pe": 66.86,
+    "peg": 2.17,
+    "price_to_sales": 9.32,
+    "target_upside_pct": -3.27
+   },
+   "BIIB": {
+    "label": "fair",
+    "ey_pct": 4.01,
+    "forward_pe": 16.06,
+    "trailing_pe": 112.94,
+    "peg": 3.5,
+    "price_to_sales": 3.75,
+    "target_upside_pct": 3.18
+   },
+   "BLK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 17.92,
+    "trailing_pe": 26.5,
+    "peg": 0.95,
+    "price_to_sales": 6.3,
+    "target_upside_pct": 17.37
+   },
+   "BX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 16.53,
+    "trailing_pe": 26.46,
+    "peg": 1.09,
+    "price_to_sales": 9.71,
+    "target_upside_pct": 14.24
+   },
+   "XYZ": {
+    "label": "cheap",
+    "ey_pct": 8.28,
+    "forward_pe": 14.31,
+    "trailing_pe": 98.77,
+    "peg": 0.53,
+    "price_to_sales": 1.82,
+    "target_upside_pct": 31.49
+   },
+   "BNY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 14.2,
+    "trailing_pe": 16.42,
+    "peg": 1.03,
+    "price_to_sales": 4.53,
+    "target_upside_pct": 10.4
+   },
+   "BA": {
+    "label": "no profits",
+    "ey_pct": -3.15,
+    "forward_pe": 82.63,
+    "trailing_pe": 17.65,
+    "peg": 3.5,
+    "price_to_sales": 1.43,
+    "target_upside_pct": 36.26
+   },
+   "BKNG": {
+    "label": "cheap",
+    "ey_pct": 7.93,
+    "forward_pe": 12.25,
+    "trailing_pe": 16.26,
+    "peg": 0.54,
+    "price_to_sales": 3.96,
+    "target_upside_pct": 43.47
+   },
+   "BSX": {
+    "label": "fair",
+    "ey_pct": 5.69,
+    "forward_pe": 14.33,
+    "trailing_pe": 18.82,
+    "peg": 0.71,
+    "price_to_sales": 3.08,
+    "target_upside_pct": 10.71
+   },
+   "BMY": {
+    "label": "cheap",
+    "ey_pct": 9.0,
+    "forward_pe": 9.29,
+    "trailing_pe": 13.78,
+    "peg": 2.41,
+    "price_to_sales": 2.54,
+    "target_upside_pct": 5.05
+   },
+   "AVGO": {
+    "label": "expensive",
+    "ey_pct": 2.73,
+    "forward_pe": 16.78,
+    "trailing_pe": 41.42,
+    "peg": 0.3,
+    "price_to_sales": 17.37,
+    "target_upside_pct": 61.03
+   },
+   "BR": {
+    "label": "fair",
+    "ey_pct": 5.31,
+    "forward_pe": 15.96,
+    "trailing_pe": 20.45,
+    "peg": 1.85,
+    "price_to_sales": 2.76,
+    "target_upside_pct": 12.86
+   },
+   "BRO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 16.14,
+    "trailing_pe": 24.28,
+    "peg": 1.88,
+    "price_to_sales": 3.73,
+    "target_upside_pct": -0.93
+   },
+   "BF-B": {
+    "label": "cheap",
+    "ey_pct": 7.48,
+    "forward_pe": 16.57,
+    "trailing_pe": 18.26,
+    "peg": 2.35,
+    "price_to_sales": 3.32,
+    "target_upside_pct": 2.62
+   },
+   "BLDR": {
+    "label": "expensive",
+    "ey_pct": 2.6,
+    "forward_pe": 25.63,
+    "trailing_pe": 159.55,
+    "peg": null,
+    "price_to_sales": 0.45,
+    "target_upside_pct": 11.33
+   },
+   "BG": {
+    "label": "cheap",
+    "ey_pct": 6.9,
+    "forward_pe": 8.11,
+    "trailing_pe": 14.83,
+    "peg": null,
+    "price_to_sales": 0.18,
+    "target_upside_pct": 55.68
+   },
+   "BXP": {
+    "label": "fair",
+    "ey_pct": 3.81,
+    "forward_pe": 34.18,
+    "trailing_pe": 18.84,
+    "peg": 2.28,
+    "price_to_sales": 3.51,
+    "target_upside_pct": 16.0
+   },
+   "CHRW": {
+    "label": "fair",
+    "ey_pct": 4.27,
+    "forward_pe": 19.24,
+    "trailing_pe": 25.79,
+    "peg": 1.6,
+    "price_to_sales": 0.91,
+    "target_upside_pct": 24.8
+   },
+   "CDNS": {
+    "label": "expensive",
+    "ey_pct": 2.12,
+    "forward_pe": 31.17,
+    "trailing_pe": 61.02,
+    "peg": 2.21,
+    "price_to_sales": 13.73,
+    "target_upside_pct": 34.2
+   },
+   "CPT": {
+    "label": "expensive",
+    "ey_pct": 2.08,
+    "forward_pe": 212.96,
+    "trailing_pe": 9.16,
+    "peg": null,
+    "price_to_sales": 6.23,
+    "target_upside_pct": 11.47
+   },
+   "COF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 7.7,
+    "trailing_pe": 11.27,
+    "peg": 0.16,
+    "price_to_sales": 2.26,
+    "target_upside_pct": 37.38
+   },
+   "CAH": {
+    "label": "fair",
+    "ey_pct": 4.73,
+    "forward_pe": 19.44,
+    "trailing_pe": 36.33,
+    "peg": 1.29,
+    "price_to_sales": 0.25,
+    "target_upside_pct": 7.12
+   },
+   "CCL": {
+    "label": "cheap",
+    "ey_pct": 7.06,
+    "forward_pe": 11.1,
+    "trailing_pe": 12.56,
+    "peg": 0.96,
+    "price_to_sales": 1.4,
+    "target_upside_pct": 17.19
+   },
+   "CARR": {
+    "label": "expensive",
+    "ey_pct": 3.33,
+    "forward_pe": 17.12,
+    "trailing_pe": null,
+    "peg": 0.99,
+    "price_to_sales": 1.96,
+    "target_upside_pct": 26.06
+   },
+   "CVNA": {
+    "label": "expensive",
+    "ey_pct": 2.97,
+    "forward_pe": 33.14,
+    "trailing_pe": 34.13,
+    "peg": null,
+    "price_to_sales": 2.85,
+    "target_upside_pct": 15.98
+   },
+   "CASY": {
+    "label": "fair",
+    "ey_pct": 3.95,
+    "forward_pe": 29.2,
+    "trailing_pe": 33.1,
+    "peg": 3.13,
+    "price_to_sales": 1.36,
+    "target_upside_pct": 14.61
+   },
+   "CAT": {
+    "label": "fair",
+    "ey_pct": 4.76,
+    "forward_pe": 17.79,
+    "trailing_pe": 22.46,
+    "peg": 0.96,
+    "price_to_sales": 3.37,
+    "target_upside_pct": 41.06
+   },
+   "CBOE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 23.07,
+    "trailing_pe": 25.53,
+    "peg": 3.17,
+    "price_to_sales": 7.09,
+    "target_upside_pct": 0.45
+   },
+   "CBRE": {
+    "label": "expensive",
+    "ey_pct": 2.4,
+    "forward_pe": 15.52,
+    "trailing_pe": 29.53,
+    "peg": 0.74,
+    "price_to_sales": 0.88,
+    "target_upside_pct": 23.46
+   },
+   "CDW": {
+    "label": "cheap",
+    "ey_pct": 6.4,
+    "forward_pe": 13.66,
+    "trailing_pe": 19.84,
+    "peg": null,
+    "price_to_sales": 0.87,
+    "target_upside_pct": 9.3
+   },
+   "COR": {
+    "label": "fair",
+    "ey_pct": 5.22,
+    "forward_pe": 16.05,
+    "trailing_pe": 19.43,
+    "peg": 0.75,
+    "price_to_sales": 0.2,
+    "target_upside_pct": 11.29
+   },
+   "CNC": {
+    "label": "fair",
+    "ey_pct": 5.47,
+    "forward_pe": 11.95,
+    "trailing_pe": 22.48,
+    "peg": 0.79,
+    "price_to_sales": 0.18,
+    "target_upside_pct": 14.37
+   },
+   "CNP": {
+    "label": "fair",
+    "ey_pct": 4.67,
+    "forward_pe": 19.27,
+    "trailing_pe": 23.14,
+    "peg": 2.01,
+    "price_to_sales": 2.72,
+    "target_upside_pct": 9.59
+   },
+   "CF": {
+    "label": "cheap",
+    "ey_pct": 17.07,
+    "forward_pe": 10.03,
+    "trailing_pe": 8.37,
+    "peg": 0.47,
+    "price_to_sales": 2.19,
+    "target_upside_pct": 9.62
+   },
+   "CRL": {
+    "label": "expensive",
+    "ey_pct": 2.78,
+    "forward_pe": 26.73,
+    "trailing_pe": 376.78,
+    "peg": null,
+    "price_to_sales": 4.18,
+    "target_upside_pct": 1.15
+   },
+   "SCHW": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 12.03,
+    "trailing_pe": 16.04,
+    "peg": 0.76,
+    "price_to_sales": 5.98,
+    "target_upside_pct": 24.22
+   },
+   "CHTR": {
+    "label": "cheap",
+    "ey_pct": 9.42,
+    "forward_pe": 3.29,
+    "trailing_pe": 14.12,
+    "peg": 4.56,
+    "price_to_sales": 0.48,
+    "target_upside_pct": 4.84
+   },
+   "CVX": {
+    "label": "cheap",
+    "ey_pct": 7.58,
+    "forward_pe": 12.87,
+    "trailing_pe": 15.56,
+    "peg": 0.94,
+    "price_to_sales": 1.83,
+    "target_upside_pct": 14.29
+   },
+   "CMG": {
+    "label": "expensive",
+    "ey_pct": 3.65,
+    "forward_pe": 28.13,
+    "trailing_pe": 34.15,
+    "peg": 1.82,
+    "price_to_sales": 3.7,
+    "target_upside_pct": 9.2
+   },
+   "CB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 12.8,
+    "trailing_pe": 13.22,
+    "peg": 2.77,
+    "price_to_sales": 2.33,
+    "target_upside_pct": -0.43
+   },
+   "CHD": {
+    "label": "fair",
+    "ey_pct": 3.84,
+    "forward_pe": 27.48,
+    "trailing_pe": 34.18,
+    "peg": 3.11,
+    "price_to_sales": 4.21,
+    "target_upside_pct": 0.37
+   },
+   "CIEN": {
+    "label": "expensive",
+    "ey_pct": 2.12,
+    "forward_pe": 23.3,
+    "trailing_pe": 54.73,
+    "peg": 0.24,
+    "price_to_sales": 6.51,
+    "target_upside_pct": 77.18
+   },
+   "CI": {
+    "label": "cheap",
+    "ey_pct": 9.0,
+    "forward_pe": 8.15,
+    "trailing_pe": 11.96,
+    "peg": 0.69,
+    "price_to_sales": 0.25,
+    "target_upside_pct": 26.95
+   },
+   "CINF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 20.58,
+    "trailing_pe": 11.1,
+    "peg": null,
+    "price_to_sales": 2.2,
+    "target_upside_pct": 1.55
+   },
+   "CTAS": {
+    "label": "expensive",
+    "ey_pct": 2.96,
+    "forward_pe": 36.65,
+    "trailing_pe": 44.54,
+    "peg": 3.45,
+    "price_to_sales": 7.76,
+    "target_upside_pct": -3.26
+   },
+   "CSCO": {
+    "label": "fair",
+    "ey_pct": 4.45,
+    "forward_pe": 16.2,
+    "trailing_pe": 26.1,
+    "peg": 0.8,
+    "price_to_sales": 5.78,
+    "target_upside_pct": 31.5
+   },
+   "C": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 8.97,
+    "trailing_pe": 11.2,
+    "peg": 0.46,
+    "price_to_sales": 2.33,
+    "target_upside_pct": 28.58
+   },
+   "CFG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 9.55,
+    "trailing_pe": 12.39,
+    "peg": null,
+    "price_to_sales": 3.1,
+    "target_upside_pct": 23.21
+   },
+   "CLX": {
+    "label": "fair",
+    "ey_pct": 5.36,
+    "forward_pe": 18.1,
+    "trailing_pe": 20.08,
+    "peg": 1.56,
+    "price_to_sales": 1.88,
+    "target_upside_pct": -12.51
+   },
+   "CME": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 23.93,
+    "trailing_pe": 26.0,
+    "peg": 4.28,
+    "price_to_sales": 16.32,
+    "target_upside_pct": 0.3
+   },
+   "CMS": {
+    "label": "fair",
+    "ey_pct": 4.2,
+    "forward_pe": 17.06,
+    "trailing_pe": 25.21,
+    "peg": 2.53,
+    "price_to_sales": 2.48,
+    "target_upside_pct": 5.72
+   },
+   "KO": {
+    "label": "expensive",
+    "ey_pct": 3.72,
+    "forward_pe": 27.15,
+    "trailing_pe": 28.3,
+    "peg": 3.24,
+    "price_to_sales": 8.08,
+    "target_upside_pct": 4.07
+   },
+   "CTSH": {
+    "label": "cheap",
+    "ey_pct": 12.35,
+    "forward_pe": 10.1,
+    "trailing_pe": 11.57,
+    "peg": 0.75,
+    "price_to_sales": 1.29,
+    "target_upside_pct": 9.52
+   },
+   "COHR": {
+    "label": "expensive",
+    "ey_pct": 2.21,
+    "forward_pe": 15.4,
+    "trailing_pe": 50.24,
+    "peg": 0.39,
+    "price_to_sales": 6.04,
+    "target_upside_pct": 51.3
+   },
+   "COIN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 41.04,
+    "trailing_pe": null,
+    "peg": 0.45,
+    "price_to_sales": 5.06,
+    "target_upside_pct": 80.68
+   },
+   "CL": {
+    "label": "fair",
+    "ey_pct": 4.83,
+    "forward_pe": 24.06,
+    "trailing_pe": 38.4,
+    "peg": 1.79,
+    "price_to_sales": 3.69,
+    "target_upside_pct": 3.24
+   },
+   "CMCSA": {
+    "label": "cheap",
+    "ey_pct": 10.61,
+    "forward_pe": 7.27,
+    "trailing_pe": 8.1,
+    "peg": 1.37,
+    "price_to_sales": 0.74,
+    "target_upside_pct": 9.29
+   },
+   "FIX": {
+    "label": "fair",
+    "ey_pct": 5.42,
+    "forward_pe": 17.13,
+    "trailing_pe": 24.9,
+    "peg": 0.35,
+    "price_to_sales": 3.22,
+    "target_upside_pct": 53.71
+   },
+   "CAG": {
+    "label": "cheap",
+    "ey_pct": 8.46,
+    "forward_pe": 9.94,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 0.63,
+    "target_upside_pct": -7.1
+   },
+   "COP": {
+    "label": "cheap",
+    "ey_pct": 9.35,
+    "forward_pe": 12.05,
+    "trailing_pe": 14.59,
+    "peg": 0.9,
+    "price_to_sales": 2.37,
+    "target_upside_pct": 10.27
+   },
+   "ED": {
+    "label": "fair",
+    "ey_pct": 4.82,
+    "forward_pe": 18.31,
+    "trailing_pe": 19.15,
+    "peg": 2.17,
+    "price_to_sales": 2.45,
+    "target_upside_pct": -5.19
+   },
+   "STZ": {
+    "label": "cheap",
+    "ey_pct": 8.7,
+    "forward_pe": 11.5,
+    "trailing_pe": 12.84,
+    "peg": 1.69,
+    "price_to_sales": 2.56,
+    "target_upside_pct": 10.94
+   },
+   "CEG": {
+    "label": "fair",
+    "ey_pct": 5.13,
+    "forward_pe": 17.89,
+    "trailing_pe": 19.27,
+    "peg": 0.82,
+    "price_to_sales": 2.46,
+    "target_upside_pct": 40.95
+   },
+   "COO": {
+    "label": "fair",
+    "ey_pct": 3.9,
+    "forward_pe": 12.96,
+    "trailing_pe": 20.41,
+    "peg": 0.57,
+    "price_to_sales": 2.73,
+    "target_upside_pct": 8.19
+   },
+   "CPRT": {
+    "label": "cheap",
+    "ey_pct": 5.95,
+    "forward_pe": 18.12,
+    "trailing_pe": 20.61,
+    "peg": 3.12,
+    "price_to_sales": 6.34,
+    "target_upside_pct": 21.21
+   },
+   "GLW": {
+    "label": "expensive",
+    "ey_pct": 2.91,
+    "forward_pe": 23.86,
+    "trailing_pe": 43.97,
+    "peg": 0.54,
+    "price_to_sales": 5.28,
+    "target_upside_pct": 58.28
+   },
+   "CPAY": {
+    "label": "fair",
+    "ey_pct": 5.72,
+    "forward_pe": 14.23,
+    "trailing_pe": 24.91,
+    "peg": 0.82,
+    "price_to_sales": 5.54,
+    "target_upside_pct": 9.62
+   },
+   "CTVA": {
+    "label": "cheap",
+    "ey_pct": 29.32,
+    "forward_pe": 9.4,
+    "trailing_pe": 6.25,
+    "peg": 0.62,
+    "price_to_sales": 0.69,
+    "target_upside_pct": 59.01
+   },
+   "CSGP": {
+    "label": "expensive",
+    "ey_pct": 1.5,
+    "forward_pe": 18.85,
+    "trailing_pe": 77.53,
+    "peg": 0.12,
+    "price_to_sales": 3.65,
+    "target_upside_pct": 7.53
+   },
+   "COST": {
+    "label": "expensive",
+    "ey_pct": 2.5,
+    "forward_pe": 43.11,
+    "trailing_pe": 52.01,
+    "peg": 4.38,
+    "price_to_sales": 1.58,
+    "target_upside_pct": 0.75
+   },
+   "CRH": {
+    "label": "cheap",
+    "ey_pct": 6.83,
+    "forward_pe": 16.31,
+    "trailing_pe": 18.03,
+    "peg": 1.55,
+    "price_to_sales": 1.65,
+    "target_upside_pct": 25.2
+   },
+   "CRWD": {
+    "label": "no profits",
+    "ey_pct": -0.12,
+    "forward_pe": 142.15,
+    "trailing_pe": 1960.33,
+    "peg": 5.92,
+    "price_to_sales": 42.2,
+    "target_upside_pct": 5.67
+   },
+   "CCI": {
+    "label": "expensive",
+    "ey_pct": 3.31,
+    "forward_pe": 29.04,
+    "trailing_pe": 34.16,
+    "peg": 0.64,
+    "price_to_sales": 8.86,
+    "target_upside_pct": 10.04
+   },
+   "CSX": {
+    "label": "fair",
+    "ey_pct": 4.86,
+    "forward_pe": 21.87,
+    "trailing_pe": 26.56,
+    "peg": 1.7,
+    "price_to_sales": 6.32,
+    "target_upside_pct": 4.97
+   },
+   "CMI": {
+    "label": "cheap",
+    "ey_pct": 6.58,
+    "forward_pe": 12.9,
+    "trailing_pe": 18.15,
+    "peg": 0.84,
+    "price_to_sales": 1.66,
+    "target_upside_pct": 42.57
+   },
+   "CVS": {
+    "label": "cheap",
+    "ey_pct": 8.9,
+    "forward_pe": 9.48,
+    "trailing_pe": 9.59,
+    "peg": 0.19,
+    "price_to_sales": 0.25,
+    "target_upside_pct": 32.41
+   },
+   "DHR": {
+    "label": "expensive",
+    "ey_pct": 2.87,
+    "forward_pe": 24.57,
+    "trailing_pe": 37.91,
+    "peg": 1.28,
+    "price_to_sales": 6.29,
+    "target_upside_pct": 13.48
+   },
+   "DRI": {
+    "label": "fair",
+    "ey_pct": 4.78,
+    "forward_pe": 19.7,
+    "trailing_pe": 23.71,
+    "peg": 2.37,
+    "price_to_sales": 2.07,
+    "target_upside_pct": -3.62
+   },
+   "DDOG": {
+    "label": "expensive",
+    "ey_pct": 0.16,
+    "forward_pe": 53.68,
+    "trailing_pe": 237.31,
+    "peg": 0.76,
+    "price_to_sales": 14.42,
+    "target_upside_pct": 56.99
+   },
+   "DVA": {
+    "label": "cheap",
+    "ey_pct": 9.22,
+    "forward_pe": 9.77,
+    "trailing_pe": 12.38,
+    "peg": 0.39,
+    "price_to_sales": 0.73,
+    "target_upside_pct": 34.47
+   },
+   "DECK": {
+    "label": "cheap",
+    "ey_pct": 12.57,
+    "forward_pe": 10.18,
+    "trailing_pe": 11.05,
+    "peg": 0.92,
+    "price_to_sales": 2.0,
+    "target_upside_pct": 16.26
+   },
+   "DE": {
+    "label": "expensive",
+    "ey_pct": 3.54,
+    "forward_pe": 28.76,
+    "trailing_pe": 36.63,
+    "peg": 1.41,
+    "price_to_sales": 3.72,
+    "target_upside_pct": 6.37
+   },
+   "DELL": {
+    "label": "cheap",
+    "ey_pct": 6.28,
+    "forward_pe": 10.72,
+    "trailing_pe": 19.09,
+    "peg": 0.28,
+    "price_to_sales": 1.17,
+    "target_upside_pct": 50.41
+   },
+   "DAL": {
+    "label": "cheap",
+    "ey_pct": 7.53,
+    "forward_pe": 11.38,
+    "trailing_pe": 16.73,
+    "peg": null,
+    "price_to_sales": 0.77,
+    "target_upside_pct": 21.26
+   },
+   "DVN": {
+    "label": "cheap",
+    "ey_pct": 8.52,
+    "forward_pe": 8.55,
+    "trailing_pe": 10.31,
+    "peg": null,
+    "price_to_sales": 2.26,
+    "target_upside_pct": 36.16
+   },
+   "DXCM": {
+    "label": "fair",
+    "ey_pct": 3.92,
+    "forward_pe": 26.27,
+    "trailing_pe": 32.48,
+    "peg": 1.3,
+    "price_to_sales": 6.03,
+    "target_upside_pct": 19.47
+   },
+   "FANG": {
+    "label": "cheap",
+    "ey_pct": 11.46,
+    "forward_pe": 8.61,
+    "trailing_pe": 24.61,
+    "peg": 1.09,
+    "price_to_sales": 2.89,
+    "target_upside_pct": 29.8
+   },
+   "DLR": {
+    "label": "expensive",
+    "ey_pct": 1.11,
+    "forward_pe": 56.72,
+    "trailing_pe": 68.94,
+    "peg": 13.48,
+    "price_to_sales": 8.92,
+    "target_upside_pct": 36.33
+   },
+   "DG": {
+    "label": "fair",
+    "ey_pct": 5.47,
+    "forward_pe": 16.58,
+    "trailing_pe": 17.92,
+    "peg": 1.63,
+    "price_to_sales": 0.7,
+    "target_upside_pct": 4.06
+   },
+   "DLTR": {
+    "label": "cheap",
+    "ey_pct": 6.47,
+    "forward_pe": 18.43,
+    "trailing_pe": 17.68,
+    "peg": 1.41,
+    "price_to_sales": 1.34,
+    "target_upside_pct": 3.56
+   },
+   "D": {
+    "label": "fair",
+    "ey_pct": 4.81,
+    "forward_pe": 17.84,
+    "trailing_pe": 22.49,
+    "peg": 2.6,
+    "price_to_sales": 3.12,
+    "target_upside_pct": 3.34
+   },
+   "DPZ": {
+    "label": "cheap",
+    "ey_pct": 6.02,
+    "forward_pe": 16.97,
+    "trailing_pe": 19.45,
+    "peg": 1.64,
+    "price_to_sales": 2.27,
+    "target_upside_pct": 2.05
+   },
+   "DASH": {
+    "label": "expensive",
+    "ey_pct": 1.32,
+    "forward_pe": 22.04,
+    "trailing_pe": 69.76,
+    "peg": 0.91,
+    "price_to_sales": 4.3,
+    "target_upside_pct": 48.94
+   },
+   "DOV": {
+    "label": "fair",
+    "ey_pct": 5.07,
+    "forward_pe": 17.36,
+    "trailing_pe": 23.93,
+    "peg": 1.36,
+    "price_to_sales": 3.18,
+    "target_upside_pct": 16.05
+   },
+   "DOW": {
+    "label": "fair",
+    "ey_pct": 5.82,
+    "forward_pe": 16.38,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 0.51,
+    "target_upside_pct": 14.97
+   },
+   "DHI": {
+    "label": "cheap",
+    "ey_pct": 8.09,
+    "forward_pe": 14.04,
+    "trailing_pe": 15.01,
+    "peg": 1.18,
+    "price_to_sales": 1.23,
+    "target_upside_pct": -3.44
+   },
+   "DTE": {
+    "label": "fair",
+    "ey_pct": 4.41,
+    "forward_pe": 16.85,
+    "trailing_pe": 20.95,
+    "peg": 1.68,
+    "price_to_sales": 1.72,
+    "target_upside_pct": 10.62
+   },
+   "DUK": {
+    "label": "fair",
+    "ey_pct": 4.74,
+    "forward_pe": 18.26,
+    "trailing_pe": 19.19,
+    "peg": 2.41,
+    "price_to_sales": 3.06,
+    "target_upside_pct": 2.89
+   },
+   "DD": {
+    "label": "expensive",
+    "ey_pct": 0.62,
+    "forward_pe": 18.91,
+    "trailing_pe": 53.86,
+    "peg": null,
+    "price_to_sales": 2.9,
+    "target_upside_pct": 11.57
+   },
+   "ETN": {
+    "label": "expensive",
+    "ey_pct": 3.72,
+    "forward_pe": 20.04,
+    "trailing_pe": 33.01,
+    "peg": 1.79,
+    "price_to_sales": 4.01,
+    "target_upside_pct": 40.91
+   },
+   "EBAY": {
+    "label": "fair",
+    "ey_pct": 4.63,
+    "forward_pe": 15.9,
+    "trailing_pe": 23.03,
+    "peg": 1.59,
+    "price_to_sales": 3.87,
+    "target_upside_pct": 16.2
+   },
+   "SATS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ECL": {
+    "label": "expensive",
+    "ey_pct": 3.15,
+    "forward_pe": 32.78,
+    "trailing_pe": 42.14,
+    "peg": 2.17,
+    "price_to_sales": 5.0,
+    "target_upside_pct": 10.73
+   },
+   "EIX": {
+    "label": "cheap",
+    "ey_pct": 7.43,
+    "forward_pe": 9.66,
+    "trailing_pe": 6.67,
+    "peg": 2.77,
+    "price_to_sales": 1.3,
+    "target_upside_pct": 2.33
+   },
+   "EW": {
+    "label": "expensive",
+    "ey_pct": 3.32,
+    "forward_pe": 30.99,
+    "trailing_pe": 61.01,
+    "peg": 2.31,
+    "price_to_sales": 9.04,
+    "target_upside_pct": 8.82
+   },
+   "EA": {
+    "label": "expensive",
+    "ey_pct": 2.69,
+    "forward_pe": 21.72,
+    "trailing_pe": 59.74,
+    "peg": 1.3,
+    "price_to_sales": 6.75,
+    "target_upside_pct": -2.02
+   },
+   "ELV": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 12.89,
+    "trailing_pe": 16.57,
+    "peg": 1.2,
+    "price_to_sales": 0.42,
+    "target_upside_pct": 23.58
+   },
+   "EME": {
+    "label": "cheap",
+    "ey_pct": 6.93,
+    "forward_pe": 15.86,
+    "trailing_pe": 18.82,
+    "peg": 0.38,
+    "price_to_sales": 1.44,
+    "target_upside_pct": 34.47
+   },
+   "EMR": {
+    "label": "fair",
+    "ey_pct": 4.0,
+    "forward_pe": 20.24,
+    "trailing_pe": 33.97,
+    "peg": 1.92,
+    "price_to_sales": 4.7,
+    "target_upside_pct": 12.53
+   },
+   "ETR": {
+    "label": "fair",
+    "ey_pct": 3.91,
+    "forward_pe": 21.1,
+    "trailing_pe": 24.69,
+    "peg": 1.65,
+    "price_to_sales": 3.67,
+    "target_upside_pct": 12.23
+   },
+   "EOG": {
+    "label": "cheap",
+    "ey_pct": 13.41,
+    "forward_pe": 8.91,
+    "trailing_pe": 9.78,
+    "peg": 1.12,
+    "price_to_sales": 2.69,
+    "target_upside_pct": 10.6
+   },
+   "EQT": {
+    "label": "cheap",
+    "ey_pct": 10.4,
+    "forward_pe": 15.68,
+    "trailing_pe": 12.32,
+    "peg": 1.23,
+    "price_to_sales": 3.55,
+    "target_upside_pct": 27.95
+   },
+   "EFX": {
+    "label": "fair",
+    "ey_pct": 4.79,
+    "forward_pe": 18.83,
+    "trailing_pe": 28.9,
+    "peg": 1.5,
+    "price_to_sales": 3.17,
+    "target_upside_pct": 14.57
+   },
+   "EQIX": {
+    "label": "expensive",
+    "ey_pct": 1.98,
+    "forward_pe": 47.51,
+    "trailing_pe": 59.06,
+    "peg": 2.87,
+    "price_to_sales": 9.59,
+    "target_upside_pct": 25.58
+   },
+   "EQR": {
+    "label": "expensive",
+    "ey_pct": 2.66,
+    "forward_pe": 41.36,
+    "trailing_pe": 28.68,
+    "peg": null,
+    "price_to_sales": 7.87,
+    "target_upside_pct": 14.66
+   },
+   "ERIE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 20.81,
+    "trailing_pe": 25.19,
+    "peg": null,
+    "price_to_sales": 3.52,
+    "target_upside_pct": null
+   },
+   "ESS": {
+    "label": "expensive",
+    "ey_pct": 2.22,
+    "forward_pe": 44.06,
+    "trailing_pe": 51.59,
+    "peg": null,
+    "price_to_sales": 9.68,
+    "target_upside_pct": 6.25
+   },
+   "EL": {
+    "label": "fair",
+    "ey_pct": 3.92,
+    "forward_pe": 28.3,
+    "trailing_pe": 114.94,
+    "peg": 2.12,
+    "price_to_sales": 2.73,
+    "target_upside_pct": 1.35
+   },
+   "EG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 7.09,
+    "trailing_pe": 9.0,
+    "peg": null,
+    "price_to_sales": 0.99,
+    "target_upside_pct": 2.21
+   },
+   "EVRG": {
+    "label": "fair",
+    "ey_pct": 4.77,
+    "forward_pe": 19.01,
+    "trailing_pe": 19.38,
+    "peg": 2.22,
+    "price_to_sales": 3.2,
+    "target_upside_pct": 6.34
+   },
+   "ES": {
+    "label": "fair",
+    "ey_pct": 5.35,
+    "forward_pe": 14.67,
+    "trailing_pe": 19.08,
+    "peg": 2.33,
+    "price_to_sales": 1.98,
+    "target_upside_pct": 0.41
+   },
+   "EXC": {
+    "label": "fair",
+    "ey_pct": 5.18,
+    "forward_pe": 15.19,
+    "trailing_pe": 17.94,
+    "peg": 2.48,
+    "price_to_sales": 1.83,
+    "target_upside_pct": 4.63
+   },
+   "EXE": {
+    "label": "cheap",
+    "ey_pct": 15.9,
+    "forward_pe": 11.27,
+    "trailing_pe": 7.49,
+    "peg": 0.78,
+    "price_to_sales": 1.55,
+    "target_upside_pct": 38.69
+   },
+   "EXPE": {
+    "label": "cheap",
+    "ey_pct": 9.9,
+    "forward_pe": 9.99,
+    "trailing_pe": 14.58,
+    "peg": 0.58,
+    "price_to_sales": 1.82,
+    "target_upside_pct": 33.51
+   },
+   "EXPD": {
+    "label": "fair",
+    "ey_pct": 5.32,
+    "forward_pe": 21.69,
+    "trailing_pe": 25.3,
+    "peg": 1.96,
+    "price_to_sales": 1.94,
+    "target_upside_pct": 2.84
+   },
+   "EXR": {
+    "label": "expensive",
+    "ey_pct": 3.04,
+    "forward_pe": 32.58,
+    "trailing_pe": 32.4,
+    "peg": 5.28,
+    "price_to_sales": 9.9,
+    "target_upside_pct": 2.1
+   },
+   "XOM": {
+    "label": "cheap",
+    "ey_pct": 7.09,
+    "forward_pe": 12.94,
+    "trailing_pe": 16.62,
+    "peg": 1.24,
+    "price_to_sales": 1.7,
+    "target_upside_pct": 14.19
+   },
+   "FFIV": {
+    "label": "fair",
+    "ey_pct": 4.75,
+    "forward_pe": 16.45,
+    "trailing_pe": 26.25,
+    "peg": 1.29,
+    "price_to_sales": 5.48,
+    "target_upside_pct": 32.77
+   },
+   "FDS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 14.78,
+    "trailing_pe": 22.15,
+    "peg": 1.07,
+    "price_to_sales": 4.58,
+    "target_upside_pct": -4.72
+   },
+   "FICO": {
+    "label": "cheap",
+    "ey_pct": 6.41,
+    "forward_pe": 13.88,
+    "trailing_pe": 19.47,
+    "peg": 0.69,
+    "price_to_sales": 5.96,
+    "target_upside_pct": 15.15
+   },
+   "FAST": {
+    "label": "expensive",
+    "ey_pct": 3.06,
+    "forward_pe": 37.35,
+    "trailing_pe": 42.63,
+    "peg": 3.27,
+    "price_to_sales": 6.68,
+    "target_upside_pct": -3.97
+   },
+   "FRT": {
+    "label": "expensive",
+    "ey_pct": 3.19,
+    "forward_pe": 35.56,
+    "trailing_pe": 22.54,
+    "peg": null,
+    "price_to_sales": 7.21,
+    "target_upside_pct": 12.67
+   },
+   "FDX": {
+    "label": "cheap",
+    "ey_pct": 6.61,
+    "forward_pe": 15.1,
+    "trailing_pe": 17.04,
+    "peg": 1.84,
+    "price_to_sales": 0.78,
+    "target_upside_pct": 12.13
+   },
+   "FDXF": {
+    "label": "fair",
+    "ey_pct": 4.18,
+    "forward_pe": 24.41,
+    "trailing_pe": 36.87,
+    "peg": null,
+    "price_to_sales": 2.14,
+    "target_upside_pct": 16.19
+   },
+   "FIS": {
+    "label": "cheap",
+    "ey_pct": 6.52,
+    "forward_pe": 5.08,
+    "trailing_pe": 4.13,
+    "peg": 0.2,
+    "price_to_sales": 1.1,
+    "target_upside_pct": 25.71
+   },
+   "FITB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 10.34,
+    "trailing_pe": 17.23,
+    "peg": 1.56,
+    "price_to_sales": 4.16,
+    "target_upside_pct": 19.81
+   },
+   "FSLR": {
+    "label": "cheap",
+    "ey_pct": 12.9,
+    "forward_pe": 6.39,
+    "trailing_pe": 8.56,
+    "peg": 0.25,
+    "price_to_sales": 3.17,
+    "target_upside_pct": 69.41
+   },
+   "FE": {
+    "label": "fair",
+    "ey_pct": 4.9,
+    "forward_pe": 15.91,
+    "trailing_pe": 22.69,
+    "peg": 1.98,
+    "price_to_sales": 1.71,
+    "target_upside_pct": 9.72
+   },
+   "FISV": {
+    "label": "cheap",
+    "ey_pct": 6.85,
+    "forward_pe": 7.35,
+    "trailing_pe": null,
+    "peg": 1.7,
+    "price_to_sales": null,
+    "target_upside_pct": 12.65
+   },
+   "FLEX": {
+    "label": "fair",
+    "ey_pct": 4.71,
+    "forward_pe": 9.52,
+    "trailing_pe": 27.08,
+    "peg": null,
+    "price_to_sales": 0.9,
+    "target_upside_pct": 92.4
+   },
+   "F": {
+    "label": "no profits",
+    "ey_pct": -3.71,
+    "forward_pe": 6.6,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 0.26,
+    "target_upside_pct": 21.56
+   },
+   "FTNT": {
+    "label": "expensive",
+    "ey_pct": 2.53,
+    "forward_pe": 37.02,
+    "trailing_pe": 47.2,
+    "peg": 1.45,
+    "price_to_sales": 13.46,
+    "target_upside_pct": 0.18
+   },
+   "FTV": {
+    "label": "expensive",
+    "ey_pct": 3.76,
+    "forward_pe": 20.0,
+    "trailing_pe": 31.58,
+    "peg": null,
+    "price_to_sales": 4.51,
+    "target_upside_pct": 1.5
+   },
+   "FOXA": {
+    "label": "cheap",
+    "ey_pct": 9.88,
+    "forward_pe": 12.55,
+    "trailing_pe": 14.01,
+    "peg": 1.09,
+    "price_to_sales": 2.11,
+    "target_upside_pct": 20.33
+   },
+   "FOX": {
+    "label": "cheap",
+    "ey_pct": 14.38,
+    "forward_pe": 12.5,
+    "trailing_pe": 12.49,
+    "peg": 0.98,
+    "price_to_sales": 1.4,
+    "target_upside_pct": null
+   },
+   "BEN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 9.54,
+    "trailing_pe": 17.61,
+    "peg": 0.45,
+    "price_to_sales": 1.89,
+    "target_upside_pct": 6.86
+   },
+   "FCX": {
+    "label": "cheap",
+    "ey_pct": 8.36,
+    "forward_pe": 12.11,
+    "trailing_pe": 21.31,
+    "peg": 3.5,
+    "price_to_sales": 2.75,
+    "target_upside_pct": 54.26
+   },
+   "GRMN": {
+    "label": "fair",
+    "ey_pct": 4.25,
+    "forward_pe": 25.04,
+    "trailing_pe": 27.57,
+    "peg": 2.04,
+    "price_to_sales": 7.01,
+    "target_upside_pct": 4.17
+   },
+   "IT": {
+    "label": "cheap",
+    "ey_pct": 9.88,
+    "forward_pe": 11.07,
+    "trailing_pe": 13.18,
+    "peg": 0.66,
+    "price_to_sales": 1.8,
+    "target_upside_pct": 9.51
+   },
+   "GE": {
+    "label": "expensive",
+    "ey_pct": 2.71,
+    "forward_pe": 35.66,
+    "trailing_pe": 37.91,
+    "peg": 3.63,
+    "price_to_sales": 6.52,
+    "target_upside_pct": 14.09
+   },
+   "GEHC": {
+    "label": "cheap",
+    "ey_pct": 6.38,
+    "forward_pe": 15.12,
+    "trailing_pe": 17.59,
+    "peg": 2.16,
+    "price_to_sales": 1.74,
+    "target_upside_pct": 6.77
+   },
+   "GEV": {
+    "label": "expensive",
+    "ey_pct": 1.48,
+    "forward_pe": 29.59,
+    "trailing_pe": 20.38,
+    "peg": 1.39,
+    "price_to_sales": 4.67,
+    "target_upside_pct": 47.95
+   },
+   "GEN": {
+    "label": "cheap",
+    "ey_pct": 8.84,
+    "forward_pe": 8.99,
+    "trailing_pe": 15.23,
+    "peg": 1.73,
+    "price_to_sales": 3.4,
+    "target_upside_pct": 7.58
+   },
+   "GNRC": {
+    "label": "expensive",
+    "ey_pct": 3.41,
+    "forward_pe": 15.55,
+    "trailing_pe": 43.29,
+    "peg": 0.49,
+    "price_to_sales": 2.8,
+    "target_upside_pct": 31.7
+   },
+   "GD": {
+    "label": "fair",
+    "ey_pct": 5.7,
+    "forward_pe": 19.14,
+    "trailing_pe": 21.18,
+    "peg": 1.94,
+    "price_to_sales": 1.74,
+    "target_upside_pct": 15.12
+   },
+   "GIS": {
+    "label": "cheap",
+    "ey_pct": 8.79,
+    "forward_pe": 10.95,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 1.0,
+    "target_upside_pct": 6.22
+   },
+   "GM": {
+    "label": "expensive",
+    "ey_pct": 2.45,
+    "forward_pe": 5.73,
+    "trailing_pe": 18.47,
+    "peg": 0.27,
+    "price_to_sales": 0.38,
+    "target_upside_pct": 20.07
+   },
+   "GPC": {
+    "label": "fair",
+    "ey_pct": 5.19,
+    "forward_pe": 15.09,
+    "trailing_pe": 472.27,
+    "peg": null,
+    "price_to_sales": 0.67,
+    "target_upside_pct": 12.14
+   },
+   "GILD": {
+    "label": "fair",
+    "ey_pct": 4.94,
+    "forward_pe": 17.25,
+    "trailing_pe": null,
+    "peg": 2.24,
+    "price_to_sales": 7.01,
+    "target_upside_pct": 0.49
+   },
+   "GPN": {
+    "label": "expensive",
+    "ey_pct": 1.86,
+    "forward_pe": 5.86,
+    "trailing_pe": 169.43,
+    "peg": 0.22,
+    "price_to_sales": 2.18,
+    "target_upside_pct": 15.2
+   },
+   "GL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 9.44,
+    "trailing_pe": 10.35,
+    "peg": null,
+    "price_to_sales": 1.86,
+    "target_upside_pct": 19.49
+   },
+   "GDDY": {
+    "label": "cheap",
+    "ey_pct": 8.85,
+    "forward_pe": 9.19,
+    "trailing_pe": 14.21,
+    "peg": 0.55,
+    "price_to_sales": 2.42,
+    "target_upside_pct": 15.15
+   },
+   "GS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 11.17,
+    "trailing_pe": 11.94,
+    "peg": 0.99,
+    "price_to_sales": 3.37,
+    "target_upside_pct": 24.16
+   },
+   "HAL": {
+    "label": "cheap",
+    "ey_pct": 8.8,
+    "forward_pe": 11.05,
+    "trailing_pe": 13.63,
+    "peg": 0.62,
+    "price_to_sales": 1.19,
+    "target_upside_pct": 34.28
+   },
+   "HIG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 10.09,
+    "trailing_pe": 9.18,
+    "peg": null,
+    "price_to_sales": 1.24,
+    "target_upside_pct": 5.99
+   },
+   "HAS": {
+    "label": "cheap",
+    "ey_pct": 7.28,
+    "forward_pe": 16.03,
+    "trailing_pe": 17.16,
+    "peg": 1.61,
+    "price_to_sales": 3.03,
+    "target_upside_pct": 11.07
+   },
+   "HCA": {
+    "label": "cheap",
+    "ey_pct": 7.83,
+    "forward_pe": 15.7,
+    "trailing_pe": 16.27,
+    "peg": 1.45,
+    "price_to_sales": 1.3,
+    "target_upside_pct": -1.01
+   },
+   "DOC": {
+    "label": "expensive",
+    "ey_pct": 2.13,
+    "forward_pe": 171.42,
+    "trailing_pe": 37.4,
+    "peg": null,
+    "price_to_sales": 4.87,
+    "target_upside_pct": 8.87
+   },
+   "HSIC": {
+    "label": "cheap",
+    "ey_pct": 6.02,
+    "forward_pe": 14.3,
+    "trailing_pe": 23.53,
+    "peg": 1.63,
+    "price_to_sales": 0.69,
+    "target_upside_pct": 12.79
+   },
+   "HSY": {
+    "label": "cheap",
+    "ey_pct": 6.3,
+    "forward_pe": 18.84,
+    "trailing_pe": 20.14,
+    "peg": 0.88,
+    "price_to_sales": 2.92,
+    "target_upside_pct": 1.6
+   },
+   "HPE": {
+    "label": "fair",
+    "ey_pct": 4.51,
+    "forward_pe": 7.51,
+    "trailing_pe": 14.54,
+    "peg": 0.38,
+    "price_to_sales": 1.26,
+    "target_upside_pct": 47.42
+   },
+   "HLT": {
+    "label": "expensive",
+    "ey_pct": 3.2,
+    "forward_pe": 35.3,
+    "trailing_pe": 49.25,
+    "peg": 1.94,
+    "price_to_sales": 15.85,
+    "target_upside_pct": 1.8
+   },
+   "HD": {
+    "label": "fair",
+    "ey_pct": 5.1,
+    "forward_pe": 22.66,
+    "trailing_pe": 24.6,
+    "peg": 1.84,
+    "price_to_sales": 2.07,
+    "target_upside_pct": 5.64
+   },
+   "HON": {
+    "label": "cheap",
+    "ey_pct": 5.97,
+    "forward_pe": 23.11,
+    "trailing_pe": 11.15,
+    "peg": 2.92,
+    "price_to_sales": 1.92,
+    "target_upside_pct": 11.26
+   },
+   "HRL": {
+    "label": "fair",
+    "ey_pct": 5.59,
+    "forward_pe": 14.23,
+    "trailing_pe": 35.92,
+    "peg": 1.62,
+    "price_to_sales": 1.01,
+    "target_upside_pct": 12.54
+   },
+   "HST": {
+    "label": "fair",
+    "ey_pct": 4.28,
+    "forward_pe": 21.73,
+    "trailing_pe": 18.47,
+    "peg": 3.62,
+    "price_to_sales": 2.77,
+    "target_upside_pct": 5.71
+   },
+   "HWM": {
+    "label": "expensive",
+    "ey_pct": 2.96,
+    "forward_pe": 33.29,
+    "trailing_pe": 43.39,
+    "peg": null,
+    "price_to_sales": 9.04,
+    "target_upside_pct": 33.89
+   },
+   "HPQ": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "HUBB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "HUM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "HBAN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "HII": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IBM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IEX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IDXX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ITW": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "INCY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PODD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "INTC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IBKR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ICE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IFF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "INTU": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ISRG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IVZ": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "INVH": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IQV": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IRM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "JBHT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "JBL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "JKHY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "J": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "JNJ": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "JCI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "JPM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KVUE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": 1.53,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KDP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KEY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KEYS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KMB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KIM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KMI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KKR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KLAC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KHC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LHX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LH": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LRCX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LVS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LDOS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LEN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LII": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LLY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LIN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LYV": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LMT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "L": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LOW": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LULU": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LITE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LYB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MTB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MPC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MAR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MRSH": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MLM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MRVL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MAS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MKC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MCD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MCK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MDT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MRK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "META": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MET": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MTD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MGM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MCHP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MU": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MSFT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MAA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MRNA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TAP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MDLZ": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MPWR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MNST": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MCO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MOS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MSI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MSCI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NDAQ": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NTAP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NFLX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NEM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NWSA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NWS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NEE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NKE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NDSN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NSC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NTRS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NOC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NCLH": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NRG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NUE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NVDA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NVR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NXPI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ORLY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "OXY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ODFL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "OMC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ON": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "OKE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ORCL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "OTIS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PCAR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PKG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PLTR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PANW": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PSKY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PH": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PAYX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PYPL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PNR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PEP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PFE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PCG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PSX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PNW": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PNC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PPG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PPL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PFG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PGR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PLD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PRU": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PEG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PTC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PSA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PHM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PWR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "QCOM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "DGX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "Q": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RJF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RTX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "O": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "REG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "REGN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RSG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RMD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RVTY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "HOOD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ROK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ROL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ROP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ROST": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RCL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SPGI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CRM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SNDK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SBAC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SLB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "STX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SRE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NOW": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SHW": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SPG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SWKS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SJM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SW": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SNA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SOLV": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LUV": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SWK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SBUX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "STT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "STLD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "STE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SYK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SMCI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SYF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SNPS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SYY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TMUS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TROW": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TTWO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TPR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TRGP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TGT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TEL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TDY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TER": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TSLA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TXN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TPL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TXT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TMO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TJX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TKO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TTD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TSCO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TDG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TRV": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TRMB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TFC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TYL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TSN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "USB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "UBER": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "UDR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ULTA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "UNP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "UAL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "UPS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "URI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "UNH": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "UHS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VLO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VEEV": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VTR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VLTO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VRSN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VRSK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VZ": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VRTX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VRT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VTRS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VICI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "V": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VST": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VMC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WRB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "GWW": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WAB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WMT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "DIS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WBD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": 55.18,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WAT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WEC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WFC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WELL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WST": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WDC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WSM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WMB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WTW": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WDAY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WYNN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "XEL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "XYL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "YUM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ZBRA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ZBH": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ZTS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "AFMJF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ANF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ANPMF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "AU": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BAH": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BBWI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BCRX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BKE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BMBL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BLKB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "COLL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CROX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "DLX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "DOX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "EDVMF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "EPAM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "EGHSF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "EVER": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "GCT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "GIB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "GTM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "HALO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "HRB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "HRMY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IDT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "INVA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KFY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LUGDF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MTCH": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "OTEX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PBI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PRDO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PXED": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PLTK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "QTTB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RIGL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SBC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SIGA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SIRI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SSTK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SPRO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "STRA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TNET": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TTEK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "UIS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "UPWK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VSNT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VXRT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WDOFF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WLY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "XPOF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "YELP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ZM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ALNY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ARM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ASML": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CCEP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "FER": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "INSM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MELI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MSTR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PDD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SHOP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TRI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ZS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RIVN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LCID": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SOFI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RBLX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SNAP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PINS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "DKNG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ROKU": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NET": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SNOW": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MDB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CHWY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "AFRM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "UPST": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TWLO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "DOCU": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RUN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PLUG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NIO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BABA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NU": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "HIMS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RDDT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "DUOL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TOST": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "DOCS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CART": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "U": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PATH": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "OSCR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CPNG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "GRAB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "XPEV": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BIDU": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "JD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RIOT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MARA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CLSK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "AI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IONQ": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RGTI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ASTS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RKLB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SOUN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CRWV": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NBIS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ETSY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "W": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BBAI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TEM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "GTLB": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "S": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PSTG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ESTC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CFLT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "FROG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BRZE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ASAN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MNDY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PD": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "FSLY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "DT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "PCOR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "APPN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VERX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BILL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LMND": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ROOT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "DAVE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MQ": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "FOUR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BTBT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "HUT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BITF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CIFR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "WULF": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IREN": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CORZ": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CHPT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BLNK": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "FCEL": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SEDG": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ARRY": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "QS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "STEM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "EVGO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "MVST": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "FLNC": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "OKLO": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SMR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NNE": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "AMPX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CRSP": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "NTLA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "BEAM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "EDIT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SRPT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "RXRX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "SDGR": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "DNA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ABSI": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CRBU": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "VKTX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "AXSM": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "IOVA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "KRYS": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "TGTX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "ARWR": {
+    "label": "no profits",
+    "ey_pct": -8.45,
+    "forward_pe": -14.99,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 16.48,
+    "target_upside_pct": 98.86
+   },
+   "DVAX": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "CYTK": {
+    "label": "no profits",
+    "ey_pct": -7.14,
+    "forward_pe": -15.05,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 78.08,
+    "target_upside_pct": 69.12
+   },
+   "SAVA": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": null,
+    "target_upside_pct": null
+   },
+   "LUNR": {
+    "label": "no profits",
+    "ey_pct": -7.37,
+    "forward_pe": -63.62,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 2.82,
+    "target_upside_pct": 115.95
+   },
+   "RDW": {
+    "label": "no profits",
+    "ey_pct": -11.4,
+    "forward_pe": -26.59,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 4.25,
+    "target_upside_pct": 58.04
+   },
+   "ACHR": {
+    "label": "no profits",
+    "ey_pct": -38.74,
+    "forward_pe": -4.34,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 277.84,
+    "target_upside_pct": 180.83
+   },
+   "JOBY": {
+    "label": "no profits",
+    "ey_pct": -23.17,
+    "forward_pe": -6.05,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 26.88,
+    "target_upside_pct": 124.71
+   },
+   "KTOS": {
+    "label": "expensive",
+    "ey_pct": 0.24,
+    "forward_pe": 28.87,
+    "trailing_pe": 267.92,
+    "peg": null,
+    "price_to_sales": 3.68,
+    "target_upside_pct": 125.03
+   },
+   "AVAV": {
+    "label": "no profits",
+    "ey_pct": -0.2,
+    "forward_pe": 24.65,
+    "trailing_pe": null,
+    "peg": 0.75,
+    "price_to_sales": 2.76,
+    "target_upside_pct": 94.05
+   },
+   "PL": {
+    "label": "no profits",
+    "ey_pct": -2.27,
+    "forward_pe": -9756.0,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 11.73,
+    "target_upside_pct": 139.68
+   },
+   "BKSY": {
+    "label": "no profits",
+    "ey_pct": -3.28,
+    "forward_pe": -62.12,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 5.41,
+    "target_upside_pct": 109.53
+   },
+   "SPCE": {
+    "label": "no profits",
+    "ey_pct": -90.57,
+    "forward_pe": -1.75,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 185.47,
+    "target_upside_pct": 123.79
+   },
+   "RCAT": {
+    "label": "no profits",
+    "ey_pct": -81.57,
+    "forward_pe": -4.0,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 5.32,
+    "target_upside_pct": 240.4
+   },
+   "DRS": {
+    "label": "fair",
+    "ey_pct": 4.38,
+    "forward_pe": 23.2,
+    "trailing_pe": 26.51,
+    "peg": 1.64,
+    "price_to_sales": 2.47,
+    "target_upside_pct": 44.67
+   },
+   "GME": {
+    "label": "fair",
+    "ey_pct": 4.01,
+    "forward_pe": 16.46,
+    "trailing_pe": 16.3,
+    "peg": null,
+    "price_to_sales": 3.61,
+    "target_upside_pct": 29.77
+   },
+   "AMC": {
+    "label": "fair",
+    "ey_pct": 5.12,
+    "forward_pe": 33.89,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 0.48,
+    "target_upside_pct": 30.33
+   },
+   "BYND": {
+    "label": "no profits",
+    "ey_pct": -62.72,
+    "forward_pe": -0.76,
+    "trailing_pe": 0.44,
+    "peg": null,
+    "price_to_sales": 0.48,
+    "target_upside_pct": -15.38
+   },
+   "PTON": {
+    "label": "cheap",
+    "ey_pct": 9.38,
+    "forward_pe": 22.33,
+    "trailing_pe": 19.35,
+    "peg": null,
+    "price_to_sales": 1.05,
+    "target_upside_pct": 33.68
+   },
+   "DJT": {
+    "label": "no profits",
+    "ey_pct": -8.24,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 185.31,
+    "target_upside_pct": null
+   },
+   "RUM": {
+    "label": "no profits",
+    "ey_pct": -8.73,
+    "forward_pe": -8.27,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 9.08,
+    "target_upside_pct": 446.51
+   },
+   "FUBO": {
+    "label": "no profits",
+    "ey_pct": -55.9,
+    "forward_pe": 5.57,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 0.03,
+    "target_upside_pct": 162.58
+   },
+   "OPEN": {
+    "label": "no profits",
+    "ey_pct": -19.61,
+    "forward_pe": -5.95,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 0.32,
+    "target_upside_pct": 37.61
+   },
+   "RKT": {
+    "label": null,
+    "ey_pct": null,
+    "forward_pe": 23.0,
+    "trailing_pe": null,
+    "peg": 0.6,
+    "price_to_sales": 3.58,
+    "target_upside_pct": -1.88
+   },
+   "Z": {
+    "label": "no profits",
+    "ey_pct": -1.21,
+    "forward_pe": 12.83,
+    "trailing_pe": null,
+    "peg": 0.11,
+    "price_to_sales": 2.3,
+    "target_upside_pct": 18.52
+   },
+   "INDI": {
+    "label": "no profits",
+    "ey_pct": -19.12,
+    "forward_pe": -109.22,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 1.83,
+    "target_upside_pct": 132.19
+   },
+   "AEHR": {
+    "label": "no profits",
+    "ey_pct": -0.24,
+    "forward_pe": 33.99,
+    "trailing_pe": null,
+    "peg": 0.47,
+    "price_to_sales": 37.5,
+    "target_upside_pct": 104.62
+   },
+   "LSCC": {
+    "label": "expensive",
+    "ey_pct": 0.5,
+    "forward_pe": 32.8,
+    "trailing_pe": 464.42,
+    "peg": null,
+    "price_to_sales": 25.32,
+    "target_upside_pct": 8.49
+   },
+   "POWI": {
+    "label": "expensive",
+    "ey_pct": 1.85,
+    "forward_pe": 24.95,
+    "trailing_pe": 56.66,
+    "peg": null,
+    "price_to_sales": 5.49,
+    "target_upside_pct": 30.7
+   },
+   "NVTS": {
+    "label": "no profits",
+    "ey_pct": -6.02,
+    "forward_pe": -38.0,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 58.28,
+    "target_upside_pct": 49.89
+   },
+   "CRDO": {
+    "label": "expensive",
+    "ey_pct": 2.42,
+    "forward_pe": 11.44,
+    "trailing_pe": 35.71,
+    "peg": null,
+    "price_to_sales": 11.45,
+    "target_upside_pct": 87.67
+   },
+   "ALAB": {
+    "label": "expensive",
+    "ey_pct": 1.05,
+    "forward_pe": 30.05,
+    "trailing_pe": 85.97,
+    "peg": null,
+    "price_to_sales": 24.43,
+    "target_upside_pct": 55.8
+   },
+   "SITM": {
+    "label": "expensive",
+    "ey_pct": 0.3,
+    "forward_pe": 26.04,
+    "trailing_pe": 472.5,
+    "peg": null,
+    "price_to_sales": 20.9,
+    "target_upside_pct": 47.97
+   },
+   "MTSI": {
+    "label": "expensive",
+    "ey_pct": 1.58,
+    "forward_pe": 21.51,
+    "trailing_pe": 57.51,
+    "peg": null,
+    "price_to_sales": 14.34,
+    "target_upside_pct": 30.17
+   },
+   "AMBA": {
+    "label": "no profits",
+    "ey_pct": -3.9,
+    "forward_pe": 36.17,
+    "trailing_pe": null,
+    "peg": null,
+    "price_to_sales": 3.97,
+    "target_upside_pct": 42.39
+   },
+   "RMBS": {
+    "label": "expensive",
+    "ey_pct": 3.28,
+    "forward_pe": 21.64,
+    "trailing_pe": 33.76,
+    "peg": null,
+    "price_to_sales": 11.31,
+    "target_upside_pct": 67.21
+   },
+   "ACLS": {
+    "label": "expensive",
+    "ey_pct": 2.81,
+    "forward_pe": 17.86,
+    "trailing_pe": 32.96,
+    "peg": null,
+    "price_to_sales": 3.84,
+    "target_upside_pct": 19.19
+   },
+   "CAMT": {
+    "label": "expensive",
+    "ey_pct": 2.47,
+    "forward_pe": 20.37,
+    "trailing_pe": 39.32,
+    "peg": 1.26,
+    "price_to_sales": 8.98,
+    "target_upside_pct": 42.36
+   },
+   "ONTO": {
+    "label": "expensive",
+    "ey_pct": 2.02,
+    "forward_pe": 15.79,
+    "trailing_pe": 66.81,
+    "peg": 0.48,
+    "price_to_sales": 7.6,
+    "target_upside_pct": 61.99
+   }
+  }
+ }
+}
