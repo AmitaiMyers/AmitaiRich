@@ -1,14 +1,14 @@
 {
  "phase": "paper",
- "generated": "2026-12-09T06:48:31",
+ "generated": "2026-12-10T10:00:39",
  "data": {
   "start": "2004-01-01",
-  "end": "2026-12-09"
+  "end": "2026-12-10"
  },
  "objective": "max CAGR with max drawdown within -40%",
  "tables": [
   {
-   "title": "Paper accounts since 2026-11-10 (data to 2026-12-08)",
+   "title": "Paper accounts since 2026-11-10 (data to 2026-12-09)",
    "note": null,
    "columns": [
     "strategy",
@@ -21,48 +21,48 @@
    "rows": [
     {
      "strategy": "v0",
-     "days": 20,
-     "value": 31907.0,
-     "return": -0.29,
+     "days": 21,
+     "value": 31387.0,
+     "return": -1.92,
      "maxDD": -7.5,
      "trades": 2
     },
     {
      "strategy": "v0m",
-     "days": 20,
-     "value": 31829.0,
-     "return": -0.53,
+     "days": 21,
+     "value": 31377.0,
+     "return": -1.95,
      "maxDD": -7.3,
      "trades": 2
     },
     {
      "strategy": "v7",
-     "days": 20,
-     "value": 32039.0,
-     "return": 0.12,
+     "days": 21,
+     "value": 32082.0,
+     "return": 0.26,
      "maxDD": -7.1,
      "trades": 2
     },
     {
      "strategy": "BENCH SPY",
-     "days": 20,
-     "value": 30895.0,
-     "return": -3.36,
+     "days": 21,
+     "value": 30911.0,
+     "return": -3.31,
      "maxDD": -9.1,
      "trades": 0
     },
     {
      "strategy": "BENCH RSP",
-     "days": 20,
-     "value": 31522.0,
-     "return": -1.4,
+     "days": 21,
+     "value": 31591.0,
+     "return": -1.18,
      "maxDD": -6.8,
      "trades": 0
     }
    ]
   },
   {
-   "title": "v0 holdings \u2014 next-open orders: BUY PANW",
+   "title": "v0 holdings \u2014 next-open orders: none",
    "note": "Production Growth Momentum Rider (ROC126 > 25% & close > SMA200; exit close < SMA200), restricted to point-in-time S&P 500 members; 20 positions, 1% risk.",
    "columns": [
     "strategy",
@@ -78,152 +78,160 @@
      "entry": "2026-11-11",
      "shares": 3,
      "entry_price": 252.78,
-     "last": 256.68,
-     "pnl_pct": 1.5
+     "last": 250.36,
+     "pnl_pct": -1.0
     },
     {
      "strategy": "CRL",
      "entry": "2026-11-11",
      "shares": 4,
      "entry_price": 347.38,
-     "last": 341.69,
-     "pnl_pct": -1.6
+     "last": 341.34,
+     "pnl_pct": -1.7
     },
     {
      "strategy": "BBY",
      "entry": "2026-11-11",
      "shares": 19,
      "entry_price": 103.12,
-     "last": 101.75,
-     "pnl_pct": -1.3
+     "last": 100.92,
+     "pnl_pct": -2.1
     },
     {
      "strategy": "CDW",
      "entry": "2026-11-11",
      "shares": 10,
      "entry_price": 171.15,
-     "last": 184.17,
-     "pnl_pct": 7.6
+     "last": 183.67,
+     "pnl_pct": 7.3
     },
     {
      "strategy": "CRWD",
      "entry": "2026-11-11",
      "shares": 5,
      "entry_price": 235.35,
-     "last": 257.23,
-     "pnl_pct": 9.3
+     "last": 246.37,
+     "pnl_pct": 4.7
     },
     {
      "strategy": "MTD",
      "entry": "2026-11-11",
      "shares": 1,
      "entry_price": 1761.8,
-     "last": 1718.87,
-     "pnl_pct": -2.4
+     "last": 1712.7,
+     "pnl_pct": -2.8
     },
     {
      "strategy": "RVTY",
      "entry": "2026-11-11",
      "shares": 10,
      "entry_price": 161.07,
-     "last": 155.06,
-     "pnl_pct": -3.7
+     "last": 151.54,
+     "pnl_pct": -5.9
     },
     {
      "strategy": "WDAY",
      "entry": "2026-11-11",
      "shares": 10,
      "entry_price": 190.49,
-     "last": 176.4,
-     "pnl_pct": -7.4
+     "last": 172.24,
+     "pnl_pct": -9.6
     },
     {
      "strategy": "DLTR",
      "entry": "2026-11-11",
      "shares": 13,
      "entry_price": 139.88,
-     "last": 149.9,
-     "pnl_pct": 7.2
+     "last": 145.84,
+     "pnl_pct": 4.3
     },
     {
      "strategy": "A",
      "entry": "2026-11-11",
      "shares": 14,
      "entry_price": 178.99,
-     "last": 184.04,
-     "pnl_pct": 2.8
+     "last": 182.74,
+     "pnl_pct": 2.1
     },
     {
      "strategy": "IQV",
      "entry": "2026-11-11",
      "shares": 8,
      "entry_price": 276.89,
-     "last": 266.06,
-     "pnl_pct": -3.9
+     "last": 260.69,
+     "pnl_pct": -5.9
     },
     {
      "strategy": "TMO",
      "entry": "2026-11-11",
      "shares": 3,
      "entry_price": 719.69,
-     "last": 714.15,
-     "pnl_pct": -0.8
+     "last": 696.4,
+     "pnl_pct": -3.2
     },
     {
      "strategy": "MPC",
      "entry": "2026-11-11",
      "shares": 3,
      "entry_price": 394.85,
-     "last": 362.08,
-     "pnl_pct": -8.3
+     "last": 365.9,
+     "pnl_pct": -7.3
     },
     {
      "strategy": "ACN",
      "entry": "2026-11-11",
      "shares": 7,
      "entry_price": 255.18,
-     "last": 251.95,
-     "pnl_pct": -1.3
+     "last": 243.7,
+     "pnl_pct": -4.5
     },
     {
      "strategy": "CAH",
      "entry": "2026-11-11",
      "shares": 9,
      "entry_price": 275.45,
-     "last": 269.39,
-     "pnl_pct": -2.2
+     "last": 267.46,
+     "pnl_pct": -2.9
     },
     {
      "strategy": "FDS",
      "entry": "2026-11-11",
      "shares": 6,
      "entry_price": 323.8,
-     "last": 338.01,
-     "pnl_pct": 4.4
+     "last": 330.46,
+     "pnl_pct": 2.1
+    },
+    {
+     "strategy": "SWK",
+     "entry": "2026-11-17",
+     "shares": 1,
+     "entry_price": 109.95,
+     "last": 106.98,
+     "pnl_pct": -2.7
     },
     {
      "strategy": "VEEV",
      "entry": "2026-11-20",
      "shares": 7,
      "entry_price": 259.25,
-     "last": 279.52,
-     "pnl_pct": 7.8
+     "last": 276.22,
+     "pnl_pct": 6.5
     },
     {
      "strategy": "BDX",
      "entry": "2026-11-20",
-     "shares": 2,
+     "shares": 1,
      "entry_price": 213.26,
-     "last": 214.56,
-     "pnl_pct": 0.6
+     "last": 211.51,
+     "pnl_pct": -0.8
     },
     {
      "strategy": "REGN",
-     "entry": "2026-11-23",
+     "entry": "2026-11-24",
      "shares": 1,
-     "entry_price": 923.18,
-     "last": 1060.48,
-     "pnl_pct": 14.9
+     "entry_price": 950.0,
+     "last": 1052.01,
+     "pnl_pct": 10.7
     }
    ]
   },
@@ -244,160 +252,160 @@
      "entry": "2026-11-11",
      "shares": 4,
      "entry_price": 347.38,
-     "last": 341.69,
-     "pnl_pct": -1.6
+     "last": 341.34,
+     "pnl_pct": -1.7
     },
     {
      "strategy": "BBY",
      "entry": "2026-11-11",
      "shares": 19,
      "entry_price": 103.12,
-     "last": 101.75,
-     "pnl_pct": -1.3
+     "last": 100.92,
+     "pnl_pct": -2.1
     },
     {
      "strategy": "CDW",
      "entry": "2026-11-11",
      "shares": 10,
      "entry_price": 171.15,
-     "last": 184.17,
-     "pnl_pct": 7.6
+     "last": 183.67,
+     "pnl_pct": 7.3
     },
     {
      "strategy": "CRWD",
      "entry": "2026-11-11",
      "shares": 5,
      "entry_price": 235.35,
-     "last": 257.23,
-     "pnl_pct": 9.3
+     "last": 246.37,
+     "pnl_pct": 4.7
     },
     {
      "strategy": "MTD",
      "entry": "2026-11-11",
      "shares": 1,
      "entry_price": 1761.8,
-     "last": 1718.87,
-     "pnl_pct": -2.4
+     "last": 1712.7,
+     "pnl_pct": -2.8
     },
     {
      "strategy": "RVTY",
      "entry": "2026-11-11",
      "shares": 10,
      "entry_price": 161.07,
-     "last": 155.06,
-     "pnl_pct": -3.7
+     "last": 151.54,
+     "pnl_pct": -5.9
     },
     {
      "strategy": "WDAY",
      "entry": "2026-11-11",
      "shares": 10,
      "entry_price": 190.49,
-     "last": 176.4,
-     "pnl_pct": -7.4
+     "last": 172.24,
+     "pnl_pct": -9.6
     },
     {
      "strategy": "DLTR",
      "entry": "2026-11-11",
      "shares": 13,
      "entry_price": 139.88,
-     "last": 149.9,
-     "pnl_pct": 7.2
+     "last": 145.84,
+     "pnl_pct": 4.3
     },
     {
      "strategy": "A",
      "entry": "2026-11-11",
      "shares": 14,
      "entry_price": 178.99,
-     "last": 184.04,
-     "pnl_pct": 2.8
+     "last": 182.74,
+     "pnl_pct": 2.1
     },
     {
      "strategy": "IQV",
      "entry": "2026-11-11",
      "shares": 8,
      "entry_price": 276.89,
-     "last": 266.06,
-     "pnl_pct": -3.9
+     "last": 260.69,
+     "pnl_pct": -5.9
     },
     {
      "strategy": "TMO",
      "entry": "2026-11-11",
      "shares": 3,
      "entry_price": 719.69,
-     "last": 714.15,
-     "pnl_pct": -0.8
+     "last": 696.4,
+     "pnl_pct": -3.2
     },
     {
      "strategy": "MPC",
      "entry": "2026-11-11",
      "shares": 3,
      "entry_price": 394.85,
-     "last": 362.08,
-     "pnl_pct": -8.3
+     "last": 365.9,
+     "pnl_pct": -7.3
     },
     {
      "strategy": "ACN",
      "entry": "2026-11-11",
      "shares": 7,
      "entry_price": 255.18,
-     "last": 251.95,
-     "pnl_pct": -1.3
+     "last": 243.7,
+     "pnl_pct": -4.5
     },
     {
      "strategy": "CAH",
      "entry": "2026-11-11",
      "shares": 9,
      "entry_price": 275.45,
-     "last": 269.39,
-     "pnl_pct": -2.2
+     "last": 267.46,
+     "pnl_pct": -2.9
     },
     {
      "strategy": "FDS",
      "entry": "2026-11-11",
      "shares": 6,
      "entry_price": 323.8,
-     "last": 338.01,
-     "pnl_pct": 4.4
+     "last": 330.46,
+     "pnl_pct": 2.1
     },
     {
      "strategy": "NTAP",
      "entry": "2026-11-11",
      "shares": 4,
      "entry_price": 183.89,
-     "last": 176.27,
-     "pnl_pct": -4.1
+     "last": 180.82,
+     "pnl_pct": -1.7
     },
     {
      "strategy": "SWK",
      "entry": "2026-11-11",
      "shares": 1,
      "entry_price": 115.17,
-     "last": 107.15,
-     "pnl_pct": -7.0
+     "last": 106.98,
+     "pnl_pct": -7.1
     },
     {
      "strategy": "VEEV",
      "entry": "2026-11-20",
      "shares": 7,
      "entry_price": 259.25,
-     "last": 279.52,
-     "pnl_pct": 7.8
+     "last": 276.22,
+     "pnl_pct": 6.5
     },
     {
      "strategy": "BDX",
      "entry": "2026-11-20",
      "shares": 1,
      "entry_price": 213.26,
-     "last": 214.56,
-     "pnl_pct": 0.6
+     "last": 211.51,
+     "pnl_pct": -0.8
     },
     {
      "strategy": "REGN",
      "entry": "2026-11-24",
      "shares": 1,
      "entry_price": 950.0,
-     "last": 1060.48,
-     "pnl_pct": 11.6
+     "last": 1052.01,
+     "pnl_pct": 10.7
     }
    ]
   },
@@ -418,72 +426,72 @@
      "entry": "2026-11-11",
      "shares": 31,
      "entry_price": 102.44,
-     "last": 99.56,
-     "pnl_pct": -2.8
+     "last": 99.05,
+     "pnl_pct": -3.3
     },
     {
      "strategy": "NTAP",
      "entry": "2026-11-11",
      "shares": 17,
      "entry_price": 183.89,
-     "last": 176.27,
-     "pnl_pct": -4.1
+     "last": 180.82,
+     "pnl_pct": -1.7
     },
     {
      "strategy": "REGN",
      "entry": "2026-11-11",
      "shares": 3,
      "entry_price": 904.07,
-     "last": 1060.48,
-     "pnl_pct": 17.3
+     "last": 1052.01,
+     "pnl_pct": 16.4
     },
     {
      "strategy": "EXPD",
      "entry": "2026-11-11",
      "shares": 16,
      "entry_price": 189.48,
-     "last": 205.71,
-     "pnl_pct": 8.6
+     "last": 203.9,
+     "pnl_pct": 7.6
     },
     {
      "strategy": "MPC",
      "entry": "2026-11-11",
      "shares": 8,
      "entry_price": 394.85,
-     "last": 362.08,
-     "pnl_pct": -8.3
+     "last": 365.9,
+     "pnl_pct": -7.3
     },
     {
      "strategy": "XEL",
      "entry": "2026-11-11",
      "shares": 39,
      "entry_price": 80.14,
-     "last": 79.78,
-     "pnl_pct": -0.4
+     "last": 79.29,
+     "pnl_pct": -1.1
     },
     {
      "strategy": "FTV",
      "entry": "2026-11-11",
      "shares": 46,
      "entry_price": 67.72,
-     "last": 66.23,
-     "pnl_pct": -2.2
+     "last": 66.92,
+     "pnl_pct": -1.2
     },
     {
      "strategy": "UDR",
      "entry": "2026-11-11",
      "shares": 87,
      "entry_price": 36.16,
-     "last": 36.83,
-     "pnl_pct": 1.9
+     "last": 36.45,
+     "pnl_pct": 0.8
     },
     {
      "strategy": "APP",
      "entry": "2026-11-17",
      "shares": 7,
      "entry_price": 412.56,
-     "last": 433.38,
-     "pnl_pct": 5.0
+     "last": 437.0,
+     "pnl_pct": 5.9
     }
    ]
   }
@@ -491,6 +499,6 @@
  "verdict": {
   "winner": "-",
   "promoted": [],
-  "summary": "Forward paper trading of v0, v0m and v7 from 2026-11-10. Day 20 of paper trading (data to 2026-12-08). Judge after at least 6-12 months; short windows are mostly noise."
+  "summary": "Forward paper trading of v0, v0m and v7 from 2026-11-10. Day 21 of paper trading (data to 2026-12-09). Judge after at least 6-12 months; short windows are mostly noise."
  }
 }
