@@ -4,7 +4,8 @@
 
 The store lives in MARKET_DATA_DIR (default `market_data/`, gitignored). Prices are
 split/dividend-adjusted daily OHLCV from Yahoo, validated exactly like data_engine
-(`clean_bulk_frame`: drop bars that do not exist for a stock, reject partial NaNs).
+(`clean_bulk_frame`: drop bars that do not exist for a stock, reject partial NaNs; a benchmark's
+newest bar is kept when only its volume is still blank, since benchmarks are read for prices only).
 
 Adjusted prices change retroactively after every dividend/split, so a stale file is
 re-downloaded in full rather than appended to (appending would mix two adjustment bases).
@@ -90,7 +91,7 @@ def update_prices(tickers, max_age_days=0):
                           group_by="ticker", threads=True)
         present = set(raw.columns.get_level_values(0)) if raw is not None and not raw.empty else set()
         for ticker in chunk:
-            frame = clean_bulk_frame(raw[ticker]) if ticker in present else None
+            frame = clean_bulk_frame(raw[ticker], prices_only=ticker in BENCHMARKS) if ticker in present else None
             if frame is None:
                 manifest["missing"][ticker] = today.isoformat()
                 continue
@@ -102,7 +103,16 @@ def update_prices(tickers, max_age_days=0):
         _save_manifest(manifest)
         print(f"  prices: {min(first + CHUNK, len(stale))}/{len(stale)} requested, {len(updated)} saved",
               flush=True)
+    report_lagging_benchmarks(manifest, wanted)
     return {"updated": updated, "missing": sorted(t for t in wanted if t in manifest["missing"])}
+
+
+def report_lagging_benchmarks(manifest, wanted):
+    """Say which benchmark still ends before the newest stock bar (the Paper trading job stops on it)."""
+    for ticker in BENCHMARKS:
+        if ticker in wanted and ticker in manifest["last_bar"] and _behind(manifest, ticker, wanted):
+            print(f"  benchmark {ticker} ends {manifest['last_bar'][ticker]}: Yahoo's newest bar is still "
+                  f"incomplete", flush=True)
 
 
 def load_prices(tickers):

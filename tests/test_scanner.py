@@ -118,6 +118,23 @@ class CleanBulkFrameTest(unittest.TestCase):
         from data_engine import clean_bulk_frame
         self.assertEqual(len(clean_bulk_frame(self._frame([10.0, 11.0, 12.0]))), 3)
 
+    def test_benchmark_keeps_newest_bar_with_blank_volume(self):
+        from data_engine import clean_bulk_frame
+        cleaned = clean_bulk_frame(self._frame([10.0, 11.0, 12.0, float("nan")]), prices_only=True)
+        self.assertEqual(len(cleaned), 4)
+        self.assertEqual(cleaned["Volume"].iloc[-1], 0.0)
+        self.assertFalse(cleaned.isna().any().any())
+
+    def test_benchmark_still_drops_newest_bar_with_blank_price(self):
+        from data_engine import clean_bulk_frame
+        frame = self._frame([10.0, 11.0, 12.0, float("nan")])
+        frame.iloc[-1, frame.columns.get_loc("Close")] = float("nan")
+        self.assertEqual(len(clean_bulk_frame(frame, prices_only=True)), 3)
+
+    def test_benchmark_gap_in_the_middle_still_rejects(self):
+        from data_engine import clean_bulk_frame
+        self.assertIsNone(clean_bulk_frame(self._frame([10.0, float("nan"), 12.0, 13.0]), prices_only=True))
+
 
 class UnfinishedSessionTest(unittest.TestCase):
     """Today's daily bar is dropped until the US market has closed (16:30 New York)."""

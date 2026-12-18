@@ -93,11 +93,13 @@ def prefetch(tickers, start_date, end_date, interval="1d", chunk_size=100):
     return cached
 
 
-def clean_bulk_frame(raw_one, daily=True, now=None):
+def clean_bulk_frame(raw_one, daily=True, now=None, prices_only=False):
     """One ticker's slice of a bulk download -> validated OHLCV frame, or None if unusable.
 
     daily: the bars are daily candles, so a bar for a session that has not closed yet is dropped
-    (see drop_unfinished_session). `now` is for tests (default: the current time)."""
+    (see drop_unfinished_session). `now` is for tests (default: the current time).
+    prices_only: the ticker is read for its prices only (a benchmark), so newest bars whose
+    prices are complete but whose volume is still blank are kept (see zero_blank_trailing_volume)."""
     if any(column not in raw_one.columns for column in REQUIRED_COLUMNS):
         return None
     df = raw_one[REQUIRED_COLUMNS].copy()
@@ -107,6 +109,8 @@ def clean_bulk_frame(raw_one, daily=True, now=None):
     df = df[~absent]
     if daily:
         df = drop_unfinished_session(df, now)      # first: today's partial bar must not hide a blank behind it
+    if prices_only:
+        df = zero_blank_trailing_volume(df)
     # Yahoo can publish the newest bar(s) with a field still blank (e.g. an ETF's volume shortly
     # after the close). Drop such incomplete TRAILING bars — they arrive complete on the next
     # refresh — instead of rejecting the whole history; a gap in the middle is still unusable.
@@ -116,6 +120,26 @@ def clean_bulk_frame(raw_one, daily=True, now=None):
     df = df.iloc[: len(complete) - int(complete[::-1].argmax())]
     if bool(df.isna().any().any()):
         return None
+    return df
+
+
+def zero_blank_trailing_volume(df):
+    """Set Volume to 0 on the newest bars whose four prices are present but whose volume is blank.
+
+    Yahoo can publish an ETF's newest daily volume late, and the incomplete-trailing-bar trim then
+    keeps the benchmark one day behind the stocks, which stops the Paper trading job (SPY ended
+    one day before the stocks on every run from Dec 16 to Dec 18, 2026). A benchmark is read for
+    its prices only (SPY is never a buy candidate), so its volume is not needed. Only the trailing
+    run of such bars is touched: a blank volume in the middle of the history still rejects it."""
+    priced = df[["Open", "High", "Low", "Close"]].notna().all(axis=1).to_numpy()
+    blank_volume = df["Volume"].isna().to_numpy()
+    first = len(df)
+    while first > 0 and priced[first - 1] and blank_volume[first - 1]:
+        first -= 1
+    if first == len(df):
+        return df
+    df = df.copy()
+    df.iloc[first:, df.columns.get_loc("Volume")] = 0.0
     return df
 
 
