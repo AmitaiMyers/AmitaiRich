@@ -269,16 +269,9 @@ date,strategy,ticker,reason
 2026-12-14,v7,MET,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
 2026-12-18,v0,ABSI,6-month momentum fell to +6% (needs > 25%)
 2026-12-18,v0,VKTX,6-month momentum fell to +20% (needs > 25%)
-2026-12-18,v0,DIS,6-month momentum fell to +24% (needs > 25%)
 2026-12-18,v0,TGTX,6-month momentum fell to +20% (needs > 25%)
-2026-12-18,v0,AWK,6-month momentum fell to +24% (needs > 25%)
-2026-12-18,v7,REGN,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
-2026-12-18,v7,EXPD,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
-2026-12-18,v7,MPC,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
-2026-12-18,v7,FTV,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
-2026-12-18,v7,APP,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
-2026-12-18,v7,UDR,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
-2026-12-18,v7,NTAP,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
-2026-12-18,v7,CSCO,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
-2026-12-18,v7,PLTR,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
-2026-12-18,v7,ACN,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
+2026-12-18,v0,AWK,6-month momentum fell to +25% (needs > 25%)
+2026-12-18,v7,NTAP,ranked 11 at the 2026-12-18 rebalance (list = top 10)
+2026-12-18,v7,CSCO,ranked 12 at the 2026-12-18 rebalance (list = top 10)
+2026-12-18,v7,PLTR,ranked 14 at the 2026-12-18 rebalance (list = top 10)
+2026-12-18,v7,ACN,ranked 15 at the 2026-12-18 rebalance (list = top 10)

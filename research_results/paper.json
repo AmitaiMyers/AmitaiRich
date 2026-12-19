@@ -1,9 +1,9 @@
 {
  "phase": "paper",
- "generated": "2026-12-18T23:40:31",
+ "generated": "2026-12-19T00:56:23",
  "data": {
   "start": "2004-01-01",
-  "end": "2026-12-18"
+  "end": "2026-12-19"
  },
  "objective": "max CAGR with max drawdown within -40%",
  "tables": [
@@ -22,26 +22,26 @@
     {
      "strategy": "v0",
      "days": 28,
-     "value": 30592.0,
-     "return": -4.4,
+     "value": 31002.0,
+     "return": -3.12,
      "maxDD": -7.5,
-     "trades": 23
+     "trades": 4
     },
     {
      "strategy": "v0m",
      "days": 28,
-     "value": 30647.0,
-     "return": -4.23,
+     "value": 31089.0,
+     "return": -2.85,
      "maxDD": -7.3,
-     "trades": 23
+     "trades": 4
     },
     {
      "strategy": "v7",
      "days": 28,
-     "value": 31752.0,
-     "return": -0.78,
+     "value": 32479.0,
+     "return": 1.5,
      "maxDD": -7.1,
-     "trades": 12
+     "trades": 2
     },
     {
      "strategy": "BENCH SPY",
@@ -72,7 +72,168 @@
     "last",
     "pnl_pct"
    ],
-   "rows": []
+   "rows": [
+    {
+     "strategy": "MRNA",
+     "entry": "2026-11-11",
+     "shares": 3,
+     "entry_price": 252.78,
+     "last": 240.76,
+     "pnl_pct": -4.8
+    },
+    {
+     "strategy": "CRL",
+     "entry": "2026-11-11",
+     "shares": 4,
+     "entry_price": 347.38,
+     "last": 345.66,
+     "pnl_pct": -0.5
+    },
+    {
+     "strategy": "BBY",
+     "entry": "2026-11-11",
+     "shares": 19,
+     "entry_price": 102.07,
+     "last": 95.92,
+     "pnl_pct": -6.0
+    },
+    {
+     "strategy": "CDW",
+     "entry": "2026-11-11",
+     "shares": 10,
+     "entry_price": 171.15,
+     "last": 186.1,
+     "pnl_pct": 8.7
+    },
+    {
+     "strategy": "CRWD",
+     "entry": "2026-11-11",
+     "shares": 5,
+     "entry_price": 235.35,
+     "last": 255.14,
+     "pnl_pct": 8.4
+    },
+    {
+     "strategy": "MTD",
+     "entry": "2026-11-11",
+     "shares": 1,
+     "entry_price": 1761.8,
+     "last": 1666.55,
+     "pnl_pct": -5.4
+    },
+    {
+     "strategy": "RVTY",
+     "entry": "2026-11-11",
+     "shares": 10,
+     "entry_price": 161.07,
+     "last": 158.05,
+     "pnl_pct": -1.9
+    },
+    {
+     "strategy": "DLTR",
+     "entry": "2026-11-11",
+     "shares": 13,
+     "entry_price": 139.88,
+     "last": 151.14,
+     "pnl_pct": 8.0
+    },
+    {
+     "strategy": "A",
+     "entry": "2026-11-11",
+     "shares": 14,
+     "entry_price": 178.99,
+     "last": 184.58,
+     "pnl_pct": 3.1
+    },
+    {
+     "strategy": "IQV",
+     "entry": "2026-11-11",
+     "shares": 8,
+     "entry_price": 276.89,
+     "last": 268.91,
+     "pnl_pct": -2.9
+    },
+    {
+     "strategy": "TMO",
+     "entry": "2026-11-11",
+     "shares": 3,
+     "entry_price": 719.19,
+     "last": 712.39,
+     "pnl_pct": -0.9
+    },
+    {
+     "strategy": "MPC",
+     "entry": "2026-11-11",
+     "shares": 3,
+     "entry_price": 394.85,
+     "last": 359.81,
+     "pnl_pct": -8.9
+    },
+    {
+     "strategy": "CAH",
+     "entry": "2026-11-11",
+     "shares": 9,
+     "entry_price": 275.45,
+     "last": 268.2,
+     "pnl_pct": -2.6
+    },
+    {
+     "strategy": "FDS",
+     "entry": "2026-11-11",
+     "shares": 6,
+     "entry_price": 323.8,
+     "last": 303.49,
+     "pnl_pct": -6.3
+    },
+    {
+     "strategy": "SWK",
+     "entry": "2026-11-17",
+     "shares": 1,
+     "entry_price": 109.95,
+     "last": 99.47,
+     "pnl_pct": -9.5
+    },
+    {
+     "strategy": "VEEV",
+     "entry": "2026-11-20",
+     "shares": 7,
+     "entry_price": 259.25,
+     "last": 270.53,
+     "pnl_pct": 4.4
+    },
+    {
+     "strategy": "BDX",
+     "entry": "2026-11-20",
+     "shares": 1,
+     "entry_price": 212.19,
+     "last": 207.93,
+     "pnl_pct": -2.0
+    },
+    {
+     "strategy": "REGN",
+     "entry": "2026-11-24",
+     "shares": 1,
+     "entry_price": 950.0,
+     "last": 1029.9,
+     "pnl_pct": 8.4
+    },
+    {
+     "strategy": "PTC",
+     "entry": "2026-12-17",
+     "shares": 9,
+     "entry_price": 196.67,
+     "last": 195.9,
+     "pnl_pct": -0.4
+    },
+    {
+     "strategy": "ACN",
+     "entry": "2026-12-18",
+     "shares": 6,
+     "entry_price": 219.0,
+     "last": 222.15,
+     "pnl_pct": 1.4
+    }
+   ]
   },
   {
    "title": "v0m holdings \u2014 next-open orders: none",
@@ -85,7 +246,168 @@
     "last",
     "pnl_pct"
    ],
-   "rows": []
+   "rows": [
+    {
+     "strategy": "CRL",
+     "entry": "2026-11-11",
+     "shares": 4,
+     "entry_price": 347.38,
+     "last": 345.66,
+     "pnl_pct": -0.5
+    },
+    {
+     "strategy": "BBY",
+     "entry": "2026-11-11",
+     "shares": 19,
+     "entry_price": 102.07,
+     "last": 95.92,
+     "pnl_pct": -6.0
+    },
+    {
+     "strategy": "CDW",
+     "entry": "2026-11-11",
+     "shares": 10,
+     "entry_price": 171.15,
+     "last": 186.1,
+     "pnl_pct": 8.7
+    },
+    {
+     "strategy": "CRWD",
+     "entry": "2026-11-11",
+     "shares": 5,
+     "entry_price": 235.35,
+     "last": 255.14,
+     "pnl_pct": 8.4
+    },
+    {
+     "strategy": "MTD",
+     "entry": "2026-11-11",
+     "shares": 1,
+     "entry_price": 1761.8,
+     "last": 1666.55,
+     "pnl_pct": -5.4
+    },
+    {
+     "strategy": "RVTY",
+     "entry": "2026-11-11",
+     "shares": 10,
+     "entry_price": 161.07,
+     "last": 158.05,
+     "pnl_pct": -1.9
+    },
+    {
+     "strategy": "DLTR",
+     "entry": "2026-11-11",
+     "shares": 13,
+     "entry_price": 139.88,
+     "last": 151.14,
+     "pnl_pct": 8.0
+    },
+    {
+     "strategy": "A",
+     "entry": "2026-11-11",
+     "shares": 14,
+     "entry_price": 178.99,
+     "last": 184.58,
+     "pnl_pct": 3.1
+    },
+    {
+     "strategy": "IQV",
+     "entry": "2026-11-11",
+     "shares": 8,
+     "entry_price": 276.89,
+     "last": 268.91,
+     "pnl_pct": -2.9
+    },
+    {
+     "strategy": "TMO",
+     "entry": "2026-11-11",
+     "shares": 3,
+     "entry_price": 719.19,
+     "last": 712.39,
+     "pnl_pct": -0.9
+    },
+    {
+     "strategy": "MPC",
+     "entry": "2026-11-11",
+     "shares": 3,
+     "entry_price": 394.85,
+     "last": 359.81,
+     "pnl_pct": -8.9
+    },
+    {
+     "strategy": "CAH",
+     "entry": "2026-11-11",
+     "shares": 9,
+     "entry_price": 275.45,
+     "last": 268.2,
+     "pnl_pct": -2.6
+    },
+    {
+     "strategy": "FDS",
+     "entry": "2026-11-11",
+     "shares": 6,
+     "entry_price": 323.8,
+     "last": 303.49,
+     "pnl_pct": -6.3
+    },
+    {
+     "strategy": "NTAP",
+     "entry": "2026-11-11",
+     "shares": 4,
+     "entry_price": 183.89,
+     "last": 198.07,
+     "pnl_pct": 7.7
+    },
+    {
+     "strategy": "SWK",
+     "entry": "2026-11-11",
+     "shares": 1,
+     "entry_price": 115.17,
+     "last": 99.47,
+     "pnl_pct": -13.6
+    },
+    {
+     "strategy": "VEEV",
+     "entry": "2026-11-20",
+     "shares": 7,
+     "entry_price": 259.25,
+     "last": 270.53,
+     "pnl_pct": 4.4
+    },
+    {
+     "strategy": "BDX",
+     "entry": "2026-11-20",
+     "shares": 1,
+     "entry_price": 212.19,
+     "last": 207.93,
+     "pnl_pct": -2.0
+    },
+    {
+     "strategy": "REGN",
+     "entry": "2026-11-24",
+     "shares": 1,
+     "entry_price": 950.0,
+     "last": 1029.9,
+     "pnl_pct": 8.4
+    },
+    {
+     "strategy": "PTC",
+     "entry": "2026-12-17",
+     "shares": 9,
+     "entry_price": 196.67,
+     "last": 195.9,
+     "pnl_pct": -0.4
+    },
+    {
+     "strategy": "ACN",
+     "entry": "2026-12-18",
+     "shares": 6,
+     "entry_price": 219.0,
+     "last": 222.15,
+     "pnl_pct": 1.4
+    }
+   ]
   },
   {
    "title": "v7 holdings \u2014 next-open orders: none",
@@ -98,7 +420,88 @@
     "last",
     "pnl_pct"
    ],
-   "rows": []
+   "rows": [
+    {
+     "strategy": "MET",
+     "entry": "2026-11-11",
+     "shares": 31,
+     "entry_price": 102.44,
+     "last": 89.32,
+     "pnl_pct": -12.8
+    },
+    {
+     "strategy": "NTAP",
+     "entry": "2026-11-11",
+     "shares": 17,
+     "entry_price": 183.89,
+     "last": 198.07,
+     "pnl_pct": 7.7
+    },
+    {
+     "strategy": "REGN",
+     "entry": "2026-11-11",
+     "shares": 3,
+     "entry_price": 904.07,
+     "last": 1029.9,
+     "pnl_pct": 13.9
+    },
+    {
+     "strategy": "EXPD",
+     "entry": "2026-11-11",
+     "shares": 16,
+     "entry_price": 189.48,
+     "last": 199.45,
+     "pnl_pct": 5.3
+    },
+    {
+     "strategy": "MPC",
+     "entry": "2026-11-11",
+     "shares": 8,
+     "entry_price": 394.85,
+     "last": 359.81,
+     "pnl_pct": -8.9
+    },
+    {
+     "strategy": "XEL",
+     "entry": "2026-11-11",
+     "shares": 39,
+     "entry_price": 80.14,
+     "last": 77.96,
+     "pnl_pct": -2.7
+    },
+    {
+     "strategy": "FTV",
+     "entry": "2026-11-11",
+     "shares": 46,
+     "entry_price": 67.72,
+     "last": 64.46,
+     "pnl_pct": -4.8
+    },
+    {
+     "strategy": "UDR",
+     "entry": "2026-11-11",
+     "shares": 88,
+     "entry_price": 36.01,
+     "last": 37.07,
+     "pnl_pct": 2.9
+    },
+    {
+     "strategy": "APP",
+     "entry": "2026-11-17",
+     "shares": 7,
+     "entry_price": 412.56,
+     "last": 491.71,
+     "pnl_pct": 19.2
+    },
+    {
+     "strategy": "CSCO",
+     "entry": "2026-12-14",
+     "shares": 26,
+     "entry_price": 119.07,
+     "last": 130.97,
+     "pnl_pct": 10.0
+    }
+   ]
   }
  ],
  "verdict": {
