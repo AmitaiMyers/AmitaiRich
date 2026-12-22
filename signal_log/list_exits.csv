@@ -275,3 +275,13 @@ date,strategy,ticker,reason
 2026-12-18,v7,CSCO,ranked 12 at the 2026-12-18 rebalance (list = top 10)
 2026-12-18,v7,PLTR,ranked 14 at the 2026-12-18 rebalance (list = top 10)
 2026-12-18,v7,ACN,ranked 15 at the 2026-12-18 rebalance (list = top 10)
+2026-12-21,v0,TRI,6-month momentum fell to +24% (needs > 25%)
+2026-12-21,v0,TGT,6-month momentum fell to +20% (needs > 25%)
+2026-12-21,v0,TTEK,6-month momentum fell to +23% (needs > 25%)
+2026-12-21,v0,BBY,6-month momentum fell to +25% (needs > 25%)
+2026-12-21,v0,GEHC,6-month momentum fell to +22% (needs > 25%)
+2026-12-21,v0,CART,6-month momentum fell to +22% (needs > 25%)
+2026-12-21,v0,DG,6-month momentum fell to +23% (needs > 25%)
+2026-12-21,v0,ABBV,6-month momentum fell to +24% (needs > 25%)
+2026-12-21,v0,BRO,6-month momentum fell to +21% (needs > 25%)
+2026-12-21,v7,MU,"fails a buy filter today (not eligible, below its 200-day MA, or missed last quarter)"
