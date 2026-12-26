@@ -1,8 +1,11 @@
 """Point-in-time universe: historical S&P 500 membership + the extended (current) lists.
 
 Two tiers (see GOAL_SPEC.md):
-  * CORE — historical S&P 500 members on each date (fja05680/sp500, 1996 →). A stock is
+  * CORE — historical S&P 500 members on each date (universe_cache/sp500_history.csv). A stock is
     eligible only while it was actually in the index, which removes most survivorship bias.
+    The rows up to 2026-08-18 are the 2026-09-07 version of github.com/fja05680/sp500 (MIT licence),
+    the one all research and paper trading used; later rows are added by the daily job
+    (`python universe_history.py update`) when Wikipedia's current list changes.
   * EXTENDED — today's S&P 400 (mid caps), S&P 600 (small caps), Nasdaq-100, watchlist and
     Magic Formula lists. These are CURRENT lists, so they are survivor-biased; they are used
     for the live scan and as a clearly-labelled secondary research universe.
@@ -15,18 +18,18 @@ long after the old membership, so the old membership simply never becomes eligib
 
 import io
 import os
-import time
+import sys
 
 import pandas as pd
 import requests
 
 import universe
-from data_engine import normalize_ticker
-from errors import EmptyDataError
+from data_engine import last_settled_day, normalize_ticker
+from errors import DataIntegrityError, EmptyDataError
 
 DATA_DIR = os.environ.get("MARKET_DATA_DIR", "market_data")
-SP500_HISTORY_URL = ("https://raw.githubusercontent.com/fja05680/sp500/master/"
-                     "S%26P%20500%20Historical%20Components%20%26%20Changes%20(Updated).csv")
+HISTORY_PATH = os.path.join("universe_cache", "sp500_history.csv")
+MIN_MEMBERS, MAX_MEMBERS = 495, 510   # the index has 500 companies, a few with two share classes
 WIKI_LISTS = {
     "sp400": "https://en.wikipedia.org/wiki/List_of_S%26P_400_companies",
     "sp600": "https://en.wikipedia.org/wiki/List_of_S%26P_600_companies",
@@ -35,50 +38,38 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (AmitaiRich research)"}
 RESEARCH_START = "2004-01-01"
 
 
-def _history_path():
-    return os.path.join(DATA_DIR, "sp500_history.csv")
-
-
-HISTORY_MAX_AGE_DAYS = 7
-
-
-def sp500_snapshots(refresh=False):
+def sp500_snapshots():
     """DataFrame indexed by date with a `tickers` column (frozenset, Yahoo-normalized).
 
-    The history file is maintained by hand upstream and lags by weeks to months, so a row
-    dated today holding the CURRENT constituents (Wikipedia, via universe.get_sp500) is appended
-    when today is later than its last snapshot — live scans and paper trading then use today's
-    index. Research periods (<= 2022) are unaffected.
-    """
-    path = _history_path()
-    stale = os.path.exists(path) and time.time() - os.path.getmtime(path) > HISTORY_MAX_AGE_DAYS * 86400
-    if refresh or stale or not os.path.exists(path):
-        os.makedirs(DATA_DIR, exist_ok=True)
-        response = requests.get(SP500_HISTORY_URL, timeout=60)
-        response.raise_for_status()
-        with open(path, "w") as fh:
-            fh.write(response.text)
-    raw = pd.read_csv(path, parse_dates=["date"]).sort_values("date")
+    Read from the repository (HISTORY_PATH), so no other site has to be up for the daily job. Each
+    row is the full index from its date on; the last row is today's index (see record_current_sp500)."""
+    raw = pd.read_csv(HISTORY_PATH, parse_dates=["date"]).sort_values("date")
     if raw.empty:
-        raise EmptyDataError(f"{path} has no membership rows")
+        raise EmptyDataError(f"{HISTORY_PATH} has no membership rows")
     tickers = raw["tickers"].map(lambda s: frozenset(normalize_ticker(t) for t in s.split(",")))
-    snapshots = pd.DataFrame({"tickers": tickers.to_numpy()}, index=pd.DatetimeIndex(raw["date"], name="date"))
-    today = pd.Timestamp.today().normalize()
-    if today > snapshots.index[-1]:
-        snapshots.loc[today] = [frozenset(current_sp500(refresh=stale or refresh))]
-    return snapshots
+    return pd.DataFrame({"tickers": tickers.to_numpy()}, index=pd.DatetimeIndex(raw["date"], name="date"))
 
 
-def current_sp500(refresh=False):
-    """Today's S&P 500 constituents straight from Wikipedia (cached in the data store).
+def record_current_sp500(now=None):
+    """Append today's S&P 500 (Wikipedia) to the history when it differs from the last row.
 
-    Deliberately NOT universe_cache/sp500.csv: that repo list has been hand-extended and holds
-    more than the index's ~503 members."""
-    path = os.path.join(DATA_DIR, "sp500_current.csv")
-    if refresh or not os.path.exists(path):
-        os.makedirs(DATA_DIR, exist_ok=True)
-        pd.DataFrame({"symbol": _wiki_symbols(universe.SP500_URL)}).to_csv(path, index=False)
-    return pd.read_csv(path)["symbol"].astype(str).tolist()
+    The row is dated by the last closed session, i.e. the day whose lists it is first used for.
+    Earlier days' rows are never changed: they are what the daily runs knew on those days.
+    `now` is for tests (default: the current time)."""
+    members = frozenset(_wiki_symbols(universe.SP500_URL))
+    if not MIN_MEMBERS <= len(members) <= MAX_MEMBERS:
+        raise DataIntegrityError(f"Wikipedia lists {len(members)} S&P 500 members, expected "
+                                 f"{MIN_MEMBERS}-{MAX_MEMBERS}; the membership history was not changed.")
+    snapshots = sp500_snapshots()
+    known = snapshots["tickers"].iloc[-1]
+    if members == known:
+        print(f"S&P 500: no change since {snapshots.index[-1].date()}")
+        return
+    day = last_settled_day(now).strftime("%Y-%m-%d")
+    history = pd.read_csv(HISTORY_PATH)
+    today_row = pd.DataFrame({"date": [day], "tickers": [",".join(sorted(members))]})
+    pd.concat([history[history["date"] < day], today_row]).to_csv(HISTORY_PATH, index=False)
+    print(f"S&P 500 from {day}: added {sorted(members - known)}, removed {sorted(known - members)}")
 
 
 def sp500_members_since(start=RESEARCH_START):
@@ -131,3 +122,14 @@ def research_universe():
     for names in extended_lists().values():
         tickers += names
     return list(dict.fromkeys(tickers))
+
+
+def _cli(argv):
+    if argv != ["update"]:
+        print("usage: python universe_history.py update")
+        sys.exit(1)
+    record_current_sp500()
+
+
+if __name__ == "__main__":
+    _cli(sys.argv[1:])

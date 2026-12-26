@@ -18,7 +18,7 @@ from datetime import date, timedelta
 
 import pandas as pd
 
-from data_engine import REQUIRED_COLUMNS, clean_bulk_frame, normalize_ticker
+from data_engine import REQUIRED_COLUMNS, clean_bulk_frame, last_settled_day, normalize_ticker
 
 DATA_DIR = os.environ.get("MARKET_DATA_DIR", "market_data")
 PRICE_DIR = os.path.join(DATA_DIR, "prices")
@@ -70,6 +70,8 @@ def _behind(manifest, ticker, wanted):
 def update_prices(tickers, max_age_days=0):
     """Download (in bulk) every ticker whose cached history is missing or older than max_age_days.
 
+    Age is counted from the last closed US session, not the clock's date: two runs on one UTC date
+    can have a market close between them (2026-12-18), and the second must download the new bar.
     Returns {"updated": [...], "missing": [...]} — `missing` = Yahoo returned no usable
     history (typically delisted symbols; reported by the coverage report, never filled).
     """
@@ -77,13 +79,13 @@ def update_prices(tickers, max_age_days=0):
 
     os.makedirs(PRICE_DIR, exist_ok=True)
     manifest = load_manifest()
-    today = date.today()
+    today = last_settled_day().date()
     wanted = list(dict.fromkeys(normalize_ticker(t) if not t.startswith("^") else t for t in tickers))
     stale = [t for t in wanted
              if t not in manifest["downloaded"]
              or (today - date.fromisoformat(manifest["downloaded"][t])).days > max_age_days
              or _behind(manifest, t, wanted)]
-    end = (today + timedelta(days=1)).isoformat()
+    end = (date.today() + timedelta(days=1)).isoformat()
     updated = []
     for first in range(0, len(stale), CHUNK):
         chunk = stale[first:first + CHUNK]

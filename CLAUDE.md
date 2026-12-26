@@ -93,6 +93,11 @@ positions live only in the browser (localStorage); HOLD/SELL runs client-side (`
 Today shows the v0 + v7 lists from `data/daily.json` (= `signal_log/latest.json`, written daily by
 `paper_trading.py` via `signal_log.py`; `signal_log/` keeps every day's lists (`history.csv`), names that
 left a list with the reason (`list_exits.csv`) and the paper accounts' trades (`paper_trades.csv`)).
+**No missing days**: each Paper trading run writes every market day that has no record yet, using only data up to
+that day (`LabData(as_of=...)`); days written after a later one had closed are listed in `signal_log/backfilled.csv`.
+Records written in time are never rewritten. `history_check.py` (last step of the job) compares records and prices
+with `trading_calendar.py` and fails when a day is missing. S&P 500 membership is `universe_cache/sp500_history.csv`,
+extended by the job (`python universe_history.py update`) from Wikipedia's current list.
 The owner's own sold trades are journaled on the device and exported to `my_trades/`.
 **Magic Formula** (`magic_formula.py`): Greenblatt filter + rank (pure `magic_formula_rank(stocks, top_n)`), fed by
 Yahoo fundamentals cached weekly in `market_data/fundamentals/magic_formula.json` (`--update-only` in the

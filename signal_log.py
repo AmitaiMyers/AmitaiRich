@@ -4,10 +4,15 @@
     signal_log/history.csv       one row per (date, strategy, ticker): the easy-to-analyse version
     signal_log/list_exits.csv    one row per name that LEFT a list that day, with the reason
     signal_log/paper_trades.csv  every paper-account trade (open and closed), rebuilt each run
+    signal_log/backfilled.csv    the days written after a later market day had closed, and when
     signal_log/latest.json       the newest record (the PWA and the push notification read it)
 
 "New" = on today's list but not on the previous logged day's list. Re-running the same day
 replaces that day's entries (no duplicates).
+
+A day that no run recorded in time (a data source was late or down) is written by the next run from
+the prices, filings and earnings up to that day only. Its record has "backfilled": true and
+no "magic" block: the Magic Formula reads Yahoo's current fundamentals, whose past is not available.
 """
 
 import json
@@ -20,6 +25,8 @@ HISTORY = os.path.join(LOG_DIR, "history.csv")
 HISTORY_COLUMNS = ["date", "strategy", "rank", "ticker", "close", "score", "new", "detail"]
 EXITS = os.path.join(LOG_DIR, "list_exits.csv")
 EXIT_COLUMNS = ["date", "strategy", "ticker", "reason"]
+BACKFILLS = os.path.join(LOG_DIR, "backfilled.csv")
+BACKFILL_COLUMNS = ["date", "written_on"]
 TRADES = os.path.join(LOG_DIR, "paper_trades.csv")
 TRADE_COLUMNS = ["strategy", "status", "ticker", "entry_date", "entry_price", "stop", "shares", "exit_date",
                  "exit_price", "exit_reason", "bars_held", "return_pct", "pnl"]
@@ -27,15 +34,21 @@ EXIT_REASONS = {"stop": "stop hit", "signal": "sell signal", "regime": "market r
                 "final": "end of data"}
 
 
-def _previous_record(date):
+def recorded_days():
+    """The logged days ("YYYY-MM-DD"), oldest first."""
     if not os.path.isdir(LOG_DIR):
-        return None
-    days = sorted(name[:-5] for name in os.listdir(LOG_DIR)
-                  if name.endswith(".json") and name[:4].isdigit() and name[:-5] < date)
-    if not days:
-        return None
-    with open(os.path.join(LOG_DIR, f"{days[-1]}.json")) as fh:
+        return []
+    return sorted(name[:-5] for name in os.listdir(LOG_DIR) if name.endswith(".json") and name[:4].isdigit())
+
+
+def load_record(date):
+    with open(os.path.join(LOG_DIR, f"{date}.json")) as fh:
         return json.load(fh)
+
+
+def _previous_record(date):
+    earlier = [day for day in recorded_days() if day < date]
+    return load_record(earlier[-1]) if earlier else None
 
 
 def _new_names(today_rows, previous, strategy):
@@ -62,16 +75,18 @@ def _paper_section(rows, accounts):
     }
 
 
-def record(last_date, v0_rows, v7_rows, paper_rows, accounts, status, drop_reasons, magic):
-    """Write today's record, refresh latest.json and the CSV logs. Returns the record.
+def record(day, v0_rows, v7_rows, paper_rows, accounts, status, drop_reasons, magic):
+    """Write one day's record and its rows in the CSV logs. Returns the record.
 
     drop_reasons: {"v0": fn(ticker) -> str, "v7": fn(ticker) -> str} explaining why a name left a list.
-    magic: magic_formula.daily_section(...) — the Magic Formula top list + every ranked ticker's position."""
-    date = last_date.strftime("%Y-%m-%d")
+    magic: magic_formula.daily_section(...) — the Magic Formula top list + every ranked ticker's position;
+    None for a day written afterwards (see the module docstring)."""
+    date = _iso(day)
     previous = _previous_record(date)
     entry = {
         "date": date,
         "previous_date": None if previous is None else previous["date"],
+        "backfilled": magic is None,
         "v0": {"name": "v0 — momentum rider (production)", "list": v0_rows,
                "new": _new_names(v0_rows, previous, "v0"),
                "dropped": _dropped(v0_rows, previous, "v0", drop_reasons["v0"])},
@@ -79,19 +94,32 @@ def record(last_date, v0_rows, v7_rows, paper_rows, accounts, status, drop_reaso
                "new": _new_names(v7_rows, previous, "v7"),
                "dropped": _dropped(v7_rows, previous, "v7", drop_reasons["v7"])},
         "paper": {**_paper_section(paper_rows, accounts), "status": status},
-        "magic": magic,
     }
+    if magic is not None:
+        entry["magic"] = magic
     os.makedirs(LOG_DIR, exist_ok=True)
-    for name in (f"{date}.json", "latest.json"):
-        with open(os.path.join(LOG_DIR, name), "w") as fh:
-            json.dump(entry, fh, indent=1, default=str)
+    _write_entry(date, entry)
     _append_history(entry)
     _append_exits(entry)
-    _write_paper_trades(accounts)
+    if entry["backfilled"]:
+        written_on = _iso(pd.Timestamp.now(tz="UTC"))
+        _replace_day(BACKFILLS, BACKFILL_COLUMNS, date, [{"date": date, "written_on": written_on}])
     for strategy in ("v0", "v7"):
         print(f"signal log {date} {strategy}: {len(entry[strategy]['list'])} names, "
-              f"{len(entry[strategy]['new'])} new, {len(entry[strategy]['dropped'])} left")
+              f"{len(entry[strategy]['new'])} new, {len(entry[strategy]['dropped'])} left"
+              + (" (backfilled)" if entry["backfilled"] else ""))
     return entry
+
+
+def publish_latest(entry, accounts):
+    """Make `entry` the newest record (latest.json) and rebuild the paper-trade ledger from its accounts."""
+    _write_entry("latest", entry)
+    _write_paper_trades(accounts)
+
+
+def _write_entry(name, entry):
+    with open(os.path.join(LOG_DIR, f"{name}.json"), "w") as fh:
+        json.dump(entry, fh, indent=1, default=str)
 
 
 def _append_history(entry):
@@ -107,11 +135,11 @@ def _append_history(entry):
 
 
 def _replace_day(path, columns, date, rows):
-    """Write `rows` for `date` into the CSV at `path`, replacing that date's earlier rows."""
+    """Write `rows` for `date` into the CSV at `path`, in date order, replacing that date's earlier rows."""
     today = pd.DataFrame(rows, columns=columns)
     if os.path.exists(path):
         history = pd.read_csv(path)
-        today = pd.concat([history[history["date"] != date], today], ignore_index=True)
+        today = pd.concat([history[history["date"] < date], today, history[history["date"] > date]], ignore_index=True)
     today.to_csv(path, index=False)
 
 
@@ -144,5 +172,4 @@ def _write_paper_trades(accounts):
                          "shares": round(p["shares"], 4), "exit_date": None, "exit_price": None, "exit_reason": None,
                          "bars_held": p["bars_held"], "return_pct": round((p["last_close"] / p["entry_price"] - 1) * 100, 2),
                          "pnl": round(p["shares"] * (p["last_close"] - p["entry_price"]), 2)})
-    os.makedirs(LOG_DIR, exist_ok=True)
     pd.DataFrame(rows, columns=TRADE_COLUMNS).to_csv(TRADES, index=False)

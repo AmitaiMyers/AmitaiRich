@@ -33,6 +33,7 @@ import universe_history
 from algo_versions import VERSIONS
 from algorithms import Signals, build_algorithm
 from portfolio import PortfolioConfig, equity_metrics, run_portfolio, single_asset_benchmark
+from trading_calendar import market_days
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
@@ -50,8 +51,26 @@ SWING_LOOKBACK, STOP_ATR = 20, 20
 # Data shared by every version (built once per process)
 # ---------------------------------------------------------------------------
 
+BENCHMARKS = ("SPY", "RSP")
+
+
+def complete_days(benchmarks, as_of=None):
+    """The market days every benchmark has a bar for, up to `as_of` (default: all of them).
+
+    A bar on a closed day is ignored: Yahoo returned one for some stocks on Thanksgiving 2026, and that
+    extra row, blank for every other stock, emptied the v7 list. A newest day on which a benchmark
+    has no bar yet is left out for all stocks, because the strategies need SPY's price of the day."""
+    last = min(close.index[-1] for close in benchmarks.values())
+    if as_of is not None:
+        last = min(last, as_of)
+    spy = benchmarks["SPY"].index
+    return spy[spy <= last].intersection(market_days(spy[0], last))
+
+
 class LabData:
-    def __init__(self, universe="core"):
+    """Everything the versions need, using only what was known at the close of `as_of` (default: now)."""
+
+    def __init__(self, universe="core", as_of=None):
         tickers = universe_history.sp500_members_since()
         extended = set()
         if universe == "extended":
@@ -59,9 +78,15 @@ class LabData:
                 extended |= set(names)
             tickers = list(dict.fromkeys(tickers + sorted(extended)))
         frames = market_data.load_prices(tickers + ["SPY"])
-        self.frames = {t: f[f.index >= PANEL_START] for t, f in frames.items()}
+        benchmarks = {t: f["Close"] for t, f in market_data.load_prices(BENCHMARKS).items()}
+        self.days = complete_days(benchmarks, as_of)
+        newest = max(f.index[-1] for f in frames.values())
+        self.later_days = market_days(self.days[-1] + pd.Timedelta(days=1), newest)   # days the stocks have after that
+        self.frames = {t: f[f.index >= PANEL_START] for t, f in self.known_bars(frames).items()}
         self.panel = factors.Panel(self.frames)
-        fundamental_factors.build_all(self.panel)
+        # Kept here, not read back from the shared FACTORS: that one holds the most recently built data's
+        # fundamentals, and the daily job has several days' data alive at once.
+        self._factors = fundamental_factors.build_all(self.panel)
         p = self.panel
         member = universe_history.member_matrix(p.dates, list(p.tickers))
         if extended:
@@ -71,8 +96,12 @@ class LabData:
         self.eligible["SPY"] = False
         self.market_up = factors.market_uptrend(p)
         self.stock_frames = {t: f for t, f in self.frames.items() if t != "SPY"}
-        self.benchmarks = {t: f["Close"] for t, f in market_data.load_prices(["SPY", "RSP"]).items()}
-        self._factors = {}
+        self.benchmarks = {t: close[close.index.isin(self.days)] for t, close in benchmarks.items()}
+
+    def known_bars(self, frames):
+        """`frames` cut to this data's market days; a stock with no bar on them is left out."""
+        cut = {t: f[f.index.isin(self.days)] for t, f in frames.items()}
+        return {t: f for t, f in cut.items() if len(f)}
 
     def factor(self, name):
         if name not in self._factors:

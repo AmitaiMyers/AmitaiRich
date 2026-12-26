@@ -32,15 +32,16 @@ class SignalLogTest(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         log_dir = os.path.join(self.tmp.name, "signal_log")
         patches = {"LOG_DIR": log_dir, "HISTORY": os.path.join(log_dir, "history.csv"),
-                   "EXITS": os.path.join(log_dir, "list_exits.csv"), "TRADES": os.path.join(log_dir, "paper_trades.csv")}
+                   "EXITS": os.path.join(log_dir, "list_exits.csv"),
+                   "BACKFILLS": os.path.join(log_dir, "backfilled.csv"), "TRADES": os.path.join(log_dir, "paper_trades.csv")}
         for name, value in patches.items():
             patcher = mock.patch.object(signal_log, name, value)
             patcher.start()
             self.addCleanup(patcher.stop)
         self.addCleanup(self.tmp.cleanup)
 
-    def _record(self, date, v0, v7, accounts=None):
-        return signal_log.record(pd.Timestamp(date), _rows(*v0), _rows(*v7), [], accounts or {}, "ok", REASONS, MAGIC)
+    def _record(self, date, v0, v7, accounts=None, magic=MAGIC):
+        return signal_log.record(pd.Timestamp(date), _rows(*v0), _rows(*v7), [], accounts or {}, "ok", REASONS, magic)
 
     def test_first_day_has_no_exits_and_later_days_report_them_with_reasons(self):
         first = self._record("2026-11-10", ["AAA", "BBB"], ["XXX"])
@@ -59,13 +60,28 @@ class SignalLogTest(unittest.TestCase):
         self.assertEqual(len(pd.read_csv(signal_log.EXITS)), 1)
         self.assertEqual(len(pd.read_csv(signal_log.HISTORY)), 5)   # 3 rows day 1 + 2 rows day 2
 
+    def test_a_day_written_afterwards_is_marked_and_lands_in_date_order(self):
+        self._record("2026-11-10", ["AAA"], ["XXX"])
+        self._record("2026-11-12", ["CCC"], ["XXX"])
+        late = self._record("2026-11-11", ["BBB"], ["XXX"], magic=None)
+        self.assertTrue(late["backfilled"])
+        self.assertNotIn("magic", late)
+        self.assertEqual(late["previous_date"], "2026-11-10")
+        self.assertEqual(list(pd.read_csv(signal_log.BACKFILLS)["date"]), ["2026-11-11"])
+        self.assertEqual(sorted(pd.read_csv(signal_log.HISTORY)["date"]), list(pd.read_csv(signal_log.HISTORY)["date"]))
+        self.assertEqual(signal_log.recorded_days(), ["2026-11-10", "2026-11-11", "2026-11-12"])
+        self.assertFalse(signal_log.load_record("2026-11-12")["backfilled"])
+
     def test_paper_trade_ledger_lists_closed_then_open_trades(self):
         closed = Trade(ticker="AAA", entry_date=pd.Timestamp("2026-11-11"), entry_price=100.0, stop_price=90.0,
                        shares=10.0, exit_date=pd.Timestamp("2026-11-20"), exit_price=110.0, exit_reason="signal",
                        bars_held=7, costs=2.0)
         still_open = {"ticker": "BBB", "entry_date": pd.Timestamp("2026-11-12"), "entry_price": 50.0, "shares": 4.0,
                       "stop": 45.0, "last_close": 55.0, "bars_held": 6}
-        self._record("2026-11-20", ["AAA"], ["XXX"], {"v0": _account([closed], [still_open])})
+        accounts = {"v0": _account([closed], [still_open])}
+        entry = self._record("2026-11-20", ["AAA"], ["XXX"], accounts)
+        signal_log.publish_latest(entry, accounts)
+        self.assertEqual(signal_log.load_record("latest"), signal_log.load_record("2026-11-20"))
         ledger = pd.read_csv(signal_log.TRADES)
         self.assertEqual(list(ledger["status"]), ["closed", "open"])
         self.assertEqual(ledger.loc[0, "exit_reason"], "sell signal")

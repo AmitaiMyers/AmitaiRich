@@ -3,6 +3,8 @@ name: Paper trading
 # Forward paper trading of v0 (production) vs v7 (earnings-led) from 2026-11-10 (paper_trading.py).
 # Weekdays after the US close: refresh data, replay both frozen strategies from the start date,
 # commit reports/paper/paper.md + research_results/paper.json; "Publish PWA" then shows them.
+# A night that fails or whose prices are late needs no repair: the next run also writes the days
+# that have no daily list yet. The last step fails if a trading day is still missing.
 # Needs the repository variable SEC_USER_AGENT (v7 uses SEC filings) — see lab.yml.
 on:
   schedule:
@@ -42,6 +44,7 @@ jobs:
           restore-keys: market-data-
       - name: Refresh data
         run: |
+          python universe_history.py update
           python market_data.py update
           python fundamentals_pit.py update
           python earnings_pit.py update
@@ -58,9 +61,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reports/paper/ research_results/ signal_log/
+          git add reports/paper/ research_results/ signal_log/ universe_cache/sp500_history.csv
           if git diff --cached --quiet; then echo "No changes."; else
             git commit -m "Paper trading: $(date -u +%F)"
             git pull --rebase origin main   # main may have moved while the job ran
             git push origin HEAD:main
           fi
+      - name: Check that no trading day is missing
+        run: python history_check.py

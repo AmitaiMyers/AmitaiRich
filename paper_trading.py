@@ -8,6 +8,9 @@ causal, so this equals live paper trading — nothing after PAPER_START was ever
 or tune them, which makes this the only truly out-of-sample test left (the 2023-2026 holdout
 has been opened three times).
 
+Every run writes ALL market days since PAPER_START that have no record yet, each from the data known
+at that day's close, so a night that fails or whose prices are late is completed by the next run.
+
 Reported each day: account value vs SPY and RSP from the same start, open positions, and the
 orders decided at the last close for the next open (the list the owner would act on).
 """
@@ -20,6 +23,7 @@ import pandas as pd
 
 import indicators
 import magic_formula
+import market_data
 import scan_today
 import signal_log
 import strategy_lab as L
@@ -58,29 +62,62 @@ def account_summary(name, equity, trades):
 
 def run():
     data = L.lab_data("core")
-    last_date = data.panel.dates[-1]
-    rows, accounts = [], {}
-    if last_date < PAPER_START:
-        status = f"Paper trading starts {PAPER_START.date()}; latest data is {last_date.date()}."
-    else:
-        for name in STRATEGIES:
-            result, equity = run_account(VERSIONS[name], data)
-            live_trades = [t for t in result.trades if t.entry_date >= PAPER_START]
-            accounts[name] = {"result": result, "trades": live_trades}
-            rows.append(account_summary(name, equity, live_trades))
-        for bench, close in data.benchmarks.items():
-            if close.index[-1] < last_date:
-                raise EmptyDataError(f"Benchmark {bench} ends {close.index[-1].date()} but the stock data reaches "
-                                     f"{last_date.date()} — its price refresh failed; rerun market_data.py update.")
-            curve = single_asset_benchmark(close[close.index >= PAPER_START], L.portfolio_config(VERSIONS["v7"]))
-            rows.append(account_summary(f"BENCH {bench}", curve, []))
-        status = f"Day {rows[0]['days']} of paper trading (data to {last_date.date()})."
-    write(status, rows, accounts, last_date)
-    v0_rows, v0_reason = v0_list()
+    newest = data.days[-1]
+    check_benchmarks(data)
+    recorded = signal_log.recorded_days()
+    for day in days_to_record(data, recorded):
+        day_data = data if day == newest else L.LabData("core", as_of=day)
+        rows, accounts, status, entry = record_day(day_data)
+        if day == newest:
+            write(status, rows, accounts, newest)
+            signal_log.publish_latest(entry, accounts)
+
+
+def check_benchmarks(data):
+    """Say when a benchmark lacks the stocks' newest day; stop when it lacks more than one.
+
+    Some nights Yahoo has no price yet for the ETFs' newest day (SPY on 2026-12-22). The strategies
+    need it, so that day is left for the next run. Several missing days mean a broken download."""
+    if len(data.later_days) == 0:
+        return
+    waiting = ", ".join(str(day.date()) for day in data.later_days)
+    if len(data.later_days) > 1:
+        raise EmptyDataError(f"SPY or RSP ends {data.days[-1].date()} but the stock data also has {waiting}: "
+                             f"the benchmark download is broken.")
+    print(f"SPY or RSP has no price for {waiting} yet: that day is left for the next run.")
+
+
+def days_to_record(data, recorded):
+    """Market days since PAPER_START without a record, plus the newest day while no later one has closed
+    (a rerun on the same day replaces its record; an older record is never rewritten)."""
+    days = data.days[data.days >= PAPER_START]
+    can_replace = days[-1:] if len(data.later_days) == 0 else days[:0]
+    return [day for day in days if day.strftime("%Y-%m-%d") not in recorded or day in can_replace]
+
+
+def record_day(data):
+    """Replay the accounts and build both lists at the last day of `data`, and log them.
+
+    Returns (account rows, accounts, status, signal-log record)."""
+    day = data.days[-1]
+    accounts, rows = {}, []
+    for name in STRATEGIES:
+        result, equity = run_account(VERSIONS[name], data)
+        live_trades = [t for t in result.trades if t.entry_date >= PAPER_START]
+        accounts[name] = {"result": result, "trades": live_trades}
+        rows.append(account_summary(name, equity, live_trades))
+    for bench, close in data.benchmarks.items():
+        curve = single_asset_benchmark(close[close.index >= PAPER_START], L.portfolio_config(VERSIONS["v7"]))
+        rows.append(account_summary(f"BENCH {bench}", curve, []))
+    status = f"Day {rows[0]['days']} of paper trading (data to {day.date()})."
+
+    scan_universe = scan_today.combined_universe()
+    v0_rows, v0_reason = v0_list(data, scan_universe)
     v7_rows, v7_reason = v7_list(data)
-    scan_tickers, _sources = scan_today.combined_universe()
-    signal_log.record(last_date, v0_rows, v7_rows, rows, accounts, status, {"v0": v0_reason, "v7": v7_reason},
-                      magic_formula.daily_section(scan_tickers))
+    # Fundamentals are only known as they are now, so a day written afterwards gets no Magic Formula block.
+    magic = magic_formula.daily_section(scan_universe[0]) if len(data.later_days) == 0 else None
+    entry = signal_log.record(day, v0_rows, v7_rows, rows, accounts, status, {"v0": v0_reason, "v7": v7_reason}, magic)
+    return rows, accounts, status, entry
 
 
 # ---------------------------------------------------------------------------
@@ -90,16 +127,13 @@ def run():
 V7_FACTORS = ("beat_streak", "sue", "rev_accel", "eps_surprise")
 
 
-def v0_list():
+def v0_list(data, scan_universe):
     """Production v0 scan, exactly as scan_today / the PWA run it -> (full ranked list, why-dropped fn)."""
-    import market_data
-    import scan_today
-
-    tickers, sources = scan_today.combined_universe()
-    frames = market_data.load_prices(tickers)
+    tickers, _sources = scan_universe
+    frames = data.known_bars(market_data.load_prices(tickers))
     algorithm = scan_today.production_algorithm()
     report, _state = scan_today.daily_report(algorithm, {}, "log", frames=frames,
-                                             top_n=1000, scan_universe=(tickers, sources))
+                                             top_n=1000, scan_universe=scan_universe)
     rows = [{"rank": c["rank"], "ticker": c["ticker"], "close": c["close"], "score": c["score"],
              "mom_pct": c["mom_%"], "vs_ma200_pct": c["pct_vs_200ma"]} for c in report["candidates"]]
     return rows, v0_drop_reason(frames, algorithm.config)

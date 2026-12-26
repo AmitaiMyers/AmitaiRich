@@ -126,11 +126,12 @@ def clean_bulk_frame(raw_one, daily=True, now=None, prices_only=False):
 def zero_blank_trailing_volume(df):
     """Set Volume to 0 on the newest bars whose four prices are present but whose volume is blank.
 
-    Yahoo can publish an ETF's newest daily volume late, and the incomplete-trailing-bar trim then
-    keeps the benchmark one day behind the stocks, which stops the Paper trading job (SPY ended
-    one day before the stocks on every run from Dec 16 to Dec 18, 2026). A benchmark is read for
-    its prices only (SPY is never a buy candidate), so its volume is not needed. Only the trailing
-    run of such bars is touched: a blank volume in the middle of the history still rejects it."""
+    Yahoo can publish an ETF's newest daily volume late, and the incomplete-trailing-bar trim would
+    then keep the benchmark one day behind the stocks. A benchmark is read for its prices only (SPY
+    is never a buy candidate), so its volume is not needed. Only the trailing run of such bars is
+    touched: a blank volume in the middle of the history still rejects it. It does not help on nights
+    when Yahoo has no prices at all for the ETFs' newest day (2026-12-22); paper_trading.py then
+    leaves that day for the next run."""
     priced = df[["Open", "High", "Low", "Close"]].notna().all(axis=1).to_numpy()
     blank_volume = df["Volume"].isna().to_numpy()
     first = len(df)
@@ -147,18 +148,25 @@ MARKET_TZ = "America/New_York"
 SESSION_SETTLED = pd.Timedelta(hours=16, minutes=30)   # 4 pm close + time for the final prints
 
 
+def last_settled_day(now=None):
+    """The newest calendar day whose US session is over: today from 16:30 New York time, else yesterday.
+
+    Not checked for weekends or holidays. `now` is for tests (default: the current time)."""
+    local = pd.Timestamp.now(tz=MARKET_TZ) if now is None else pd.Timestamp(now).tz_convert(MARKET_TZ)
+    today = local.normalize()
+    settled = today if local - today >= SESSION_SETTLED else today - pd.Timedelta(days=1)
+    return settled.tz_localize(None)
+
+
 def drop_unfinished_session(df, now=None):
     """Drop the last daily bar when it is TODAY's session and the US market has not closed yet.
 
     Downloaded while the market is open (or pre-market), Yahoo's newest daily bar is a partial,
     still-changing session. Treated as a close it would put intraday prices into the signals,
     the paper accounts and the app; the complete bar arrives on the next refresh after the close."""
-    if df.empty:
+    if df.empty or df.index[-1].normalize() <= last_settled_day(now):
         return df
-    local = pd.Timestamp.now(tz=MARKET_TZ) if now is None else pd.Timestamp(now).tz_convert(MARKET_TZ)
-    today = local.normalize().tz_localize(None)
-    unfinished = df.index[-1].normalize() == today and local - local.normalize() < SESSION_SETTLED
-    return df.iloc[:-1] if unfinished else df
+    return df.iloc[:-1]
 
 
 def _validate_interval(interval):
