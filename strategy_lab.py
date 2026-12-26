@@ -190,11 +190,20 @@ def _obv_weak(d):
 
 
 def rebalance_days(dates, frequency):
+    """Boolean per date: is it the last market day of its week / month (or every day for "daily")?
+
+    The newest week or month counts only once its last market day has closed (Thursday when Friday is a
+    holiday). Without that check the daily job re-ranked the v7 list every day, while the paper account,
+    replayed later with whole weeks, traded only on the weekly one."""
     if frequency == "daily":
         return pd.Series(True, index=dates)
     keys = dates.to_period("W-FRI" if frequency == "weekly" else "M")
     last = pd.Series(dates, index=dates).groupby(keys).transform("max")
-    return pd.Series(dates == last.to_numpy(), index=dates)
+    is_last = pd.Series(dates == last.to_numpy(), index=dates)
+    days_left = market_days(dates[-1] + pd.Timedelta(days=1), keys[-1].end_time.normalize())
+    if len(days_left):
+        is_last.iloc[-1] = False
+    return is_last
 
 
 # ---------------------------------------------------------------------------
@@ -236,6 +245,7 @@ class RankedStrategy:
         # filter and must not be triggering a sell rule — otherwise a stock sold for breaking its
         # MA would be re-bought from the frozen list the next morning (a churn loop).
         on_list = (rank <= version.max_positions).where(_broadcast(rebalance, rank)).ffill()
+        self.rebalance = rebalance
         self.on_list = on_list == 1.0            # the current top-N list (for the daily log / app)
         self.candidates = candidates             # passes eligibility + every buy filter (for the log)
         self.rank = rank                         # rank among candidates (meaningful on rebalance days)

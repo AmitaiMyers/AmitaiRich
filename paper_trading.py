@@ -182,7 +182,7 @@ def v7_list(data):
 
 def v7_drop_reason(strategy, today):
     """Why a name is no longer on the v7 top-10: it fails a buy filter, or its rank at the last rebalance."""
-    rebalance_day = strategy.rank.loc[:today].dropna(how="all").index[-1]
+    rebalance_day = strategy.rebalance[strategy.rebalance].index[-1]
     ranks = strategy.rank.loc[rebalance_day]
     top = VERSIONS["v7"].max_positions
 

@@ -1,6 +1,7 @@
 """RankedStrategy: buys only on rebalance days, top-N, eligible, filtered; exits wired into the engine."""
 
 import unittest
+from dataclasses import replace
 
 import numpy as np
 import pandas as pd
@@ -10,13 +11,16 @@ import strategy_lab
 from algo_versions import Version
 from engine import EngineConfig, run_engine
 from tests.synthetic import make_universe
+from trading_calendar import market_days
 
 
 class FakeLabData:
     """The slice of LabData that RankedStrategy reads, built from synthetic prices."""
 
-    def __init__(self):
+    def __init__(self, last_day=None):
         frames = make_universe(12, seed=21, n_bars=800)
+        if last_day is not None:
+            frames = {t: f[f.index <= last_day] for t, f in frames.items()}
         frames["SPY"] = frames.pop("T00")
         self.frames = frames
         self.panel = factors.Panel(frames)
@@ -60,6 +64,26 @@ class RankedStrategyTest(unittest.TestCase):
         days = strategy_lab.rebalance_days(dates, "monthly")
         self.assertEqual(list(dates[days.to_numpy()]), [pd.Timestamp("2021-01-29"), pd.Timestamp("2021-02-26"),
                                                        pd.Timestamp("2021-03-31")])
+
+    def test_an_unfinished_week_has_no_rebalance_day_yet(self):
+        def days_until(last_day):
+            dates = market_days("2026-12-14", last_day)
+            flags = strategy_lab.rebalance_days(dates, "weekly")
+            return [day.strftime("%m-%d") for day in dates[flags.to_numpy()]]
+
+        self.assertEqual(days_until("2026-12-22"), ["12-18"])              # a Tuesday
+        self.assertEqual(days_until("2026-12-23"), ["12-18"])
+        self.assertEqual(days_until("2026-12-24"), ["12-18", "12-24"])     # Thursday, but Friday was Christmas
+
+    def test_the_list_seen_on_each_day_is_the_one_the_later_replay_used(self):
+        """What the daily job shows at the close of a day must be what the account is seen doing later."""
+        version = replace(VERSION, rebalance="weekly")
+        replay = strategy_lab.RankedStrategy(version, self.data)
+        for day in self.data.panel.dates[-7:]:                             # covers every weekday
+            seen = strategy_lab.RankedStrategy(version, FakeLabData(last_day=day))
+            with self.subTest(day=day.date()):
+                pd.testing.assert_series_equal(seen.on_list.loc[day], replay.on_list.loc[day])
+                pd.testing.assert_series_equal(seen.exit.loc[day], replay.exit.loc[day])
 
     def test_engine_never_holds_more_than_max_positions_and_honours_exits(self):
         result = run_engine(self.data.stock_frames, self.strategy, self.strategy,
