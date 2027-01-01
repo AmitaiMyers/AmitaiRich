@@ -1,0 +1,1138 @@
+{
+ "date": "2026-12-30",
+ "previous_date": "2026-12-29",
+ "backfilled": true,
+ "v0": {
+  "name": "v0 \u2014 momentum rider (production)",
+  "list": [
+   {
+    "rank": 1,
+    "ticker": "MRNA",
+    "close": 259.88,
+    "score": 2.5846,
+    "mom_pct": 258.5,
+    "vs_ma200_pct": 107.5
+   },
+   {
+    "rank": 2,
+    "ticker": "APPN",
+    "close": 58.58,
+    "score": 1.4655,
+    "mom_pct": 146.5,
+    "vs_ma200_pct": 68.8
+   },
+   {
+    "rank": 3,
+    "ticker": "S",
+    "close": 39.41,
+    "score": 1.2405,
+    "mom_pct": 124.0,
+    "vs_ma200_pct": 91.9
+   },
+   {
+    "rank": 4,
+    "ticker": "ZS",
+    "close": 304.39,
+    "score": 1.0785,
+    "mom_pct": 107.8,
+    "vs_ma200_pct": 68.2
+   },
+   {
+    "rank": 5,
+    "ticker": "BRZE",
+    "close": 46.7,
+    "score": 1.0366,
+    "mom_pct": 103.7,
+    "vs_ma200_pct": 55.5
+   },
+   {
+    "rank": 6,
+    "ticker": "CHPT",
+    "close": 11.98,
+    "score": 1.0101,
+    "mom_pct": 101.0,
+    "vs_ma200_pct": 59.6
+   },
+   {
+    "rank": 7,
+    "ticker": "ANF",
+    "close": 184.36,
+    "score": 0.997,
+    "mom_pct": 99.7,
+    "vs_ma200_pct": 53.6
+   },
+   {
+    "rank": 8,
+    "ticker": "AMC",
+    "close": 3.73,
+    "score": 0.9326,
+    "mom_pct": 93.3,
+    "vs_ma200_pct": 55.6
+   },
+   {
+    "rank": 9,
+    "ticker": "SBC",
+    "close": 6.01,
+    "score": 0.8959,
+    "mom_pct": 89.6,
+    "vs_ma200_pct": 40.4
+   },
+   {
+    "rank": 10,
+    "ticker": "BAH",
+    "close": 111.23,
+    "score": 0.8803,
+    "mom_pct": 88.0,
+    "vs_ma200_pct": 42.5
+   },
+   {
+    "rank": 11,
+    "ticker": "EPAM",
+    "close": 159.65,
+    "score": 0.8729,
+    "mom_pct": 87.3,
+    "vs_ma200_pct": 34.0
+   },
+   {
+    "rank": 12,
+    "ticker": "GCT",
+    "close": 61.81,
+    "score": 0.8662,
+    "mom_pct": 86.6,
+    "vs_ma200_pct": 25.8
+   },
+   {
+    "rank": 13,
+    "ticker": "BMBL",
+    "close": 6.01,
+    "score": 0.8607,
+    "mom_pct": 86.1,
+    "vs_ma200_pct": 53.0
+   },
+   {
+    "rank": 14,
+    "ticker": "ACN",
+    "close": 231.25,
+    "score": 0.799,
+    "mom_pct": 79.9,
+    "vs_ma200_pct": 21.3
+   },
+   {
+    "rank": 15,
+    "ticker": "DOCU",
+    "close": 82.49,
+    "score": 0.7925,
+    "mom_pct": 79.2,
+    "vs_ma200_pct": 35.2
+   },
+   {
+    "rank": 16,
+    "ticker": "PCOR",
+    "close": 75.39,
+    "score": 0.789,
+    "mom_pct": 78.9,
+    "vs_ma200_pct": 31.8
+   },
+   {
+    "rank": 17,
+    "ticker": "U",
+    "close": 53.2,
+    "score": 0.7622,
+    "mom_pct": 76.2,
+    "vs_ma200_pct": 45.7
+   },
+   {
+    "rank": 18,
+    "ticker": "PD",
+    "close": 17.48,
+    "score": 0.7428,
+    "mom_pct": 74.3,
+    "vs_ma200_pct": 49.4
+   },
+   {
+    "rank": 19,
+    "ticker": "GTLB",
+    "close": 54.32,
+    "score": 0.7228,
+    "mom_pct": 72.3,
+    "vs_ma200_pct": 42.5
+   },
+   {
+    "rank": 20,
+    "ticker": "PLTR",
+    "close": 212.92,
+    "score": 0.6935,
+    "mom_pct": 69.3,
+    "vs_ma200_pct": 33.3
+   },
+   {
+    "rank": 21,
+    "ticker": "NET",
+    "close": 417.01,
+    "score": 0.693,
+    "mom_pct": 69.3,
+    "vs_ma200_pct": 50.2
+   },
+   {
+    "rank": 22,
+    "ticker": "REGN",
+    "close": 1038.25,
+    "score": 0.6656,
+    "mom_pct": 66.6,
+    "vs_ma200_pct": 32.8
+   },
+   {
+    "rank": 23,
+    "ticker": "PTC",
+    "close": 197.14,
+    "score": 0.6459,
+    "mom_pct": 64.6,
+    "vs_ma200_pct": 27.3
+   },
+   {
+    "rank": 24,
+    "ticker": "INSM",
+    "close": 170.34,
+    "score": 0.592,
+    "mom_pct": 59.2,
+    "vs_ma200_pct": 36.0
+   },
+   {
+    "rank": 25,
+    "ticker": "BILL",
+    "close": 61.73,
+    "score": 0.5918,
+    "mom_pct": 59.2,
+    "vs_ma200_pct": 35.2
+   },
+   {
+    "rank": 26,
+    "ticker": "CRL",
+    "close": 360.53,
+    "score": 0.5737,
+    "mom_pct": 57.4,
+    "vs_ma200_pct": 42.1
+   },
+   {
+    "rank": 27,
+    "ticker": "CBOE",
+    "close": 382.36,
+    "score": 0.5516,
+    "mom_pct": 55.2,
+    "vs_ma200_pct": 23.9
+   },
+   {
+    "rank": 28,
+    "ticker": "BLKB",
+    "close": 46.21,
+    "score": 0.5352,
+    "mom_pct": 53.5,
+    "vs_ma200_pct": 11.3
+   },
+   {
+    "rank": 29,
+    "ticker": "VEEV",
+    "close": 277.95,
+    "score": 0.5088,
+    "mom_pct": 50.9,
+    "vs_ma200_pct": 22.4
+   },
+   {
+    "rank": 30,
+    "ticker": "PSX",
+    "close": 260.14,
+    "score": 0.5064,
+    "mom_pct": 50.6,
+    "vs_ma200_pct": 20.0
+   },
+   {
+    "rank": 31,
+    "ticker": "CTSH",
+    "close": 61.02,
+    "score": 0.5022,
+    "mom_pct": 50.2,
+    "vs_ma200_pct": 8.0
+   },
+   {
+    "rank": 32,
+    "ticker": "SDGR",
+    "close": 24.37,
+    "score": 0.4869,
+    "mom_pct": 48.7,
+    "vs_ma200_pct": 25.9
+   },
+   {
+    "rank": 33,
+    "ticker": "PANW",
+    "close": 522.92,
+    "score": 0.4854,
+    "mom_pct": 48.5,
+    "vs_ma200_pct": 64.0
+   },
+   {
+    "rank": 34,
+    "ticker": "HPQ",
+    "close": 32.01,
+    "score": 0.4825,
+    "mom_pct": 48.3,
+    "vs_ma200_pct": 21.8
+   },
+   {
+    "rank": 35,
+    "ticker": "BIIB",
+    "close": 304.38,
+    "score": 0.4512,
+    "mom_pct": 45.1,
+    "vs_ma200_pct": 38.5
+   },
+   {
+    "rank": 36,
+    "ticker": "SHOP",
+    "close": 176.06,
+    "score": 0.4475,
+    "mom_pct": 44.8,
+    "vs_ma200_pct": 30.4
+   },
+   {
+    "rank": 37,
+    "ticker": "VERX",
+    "close": 18.06,
+    "score": 0.4425,
+    "mom_pct": 44.2,
+    "vs_ma200_pct": 31.7
+   },
+   {
+    "rank": 38,
+    "ticker": "MCK",
+    "close": 1105.25,
+    "score": 0.4418,
+    "mom_pct": 44.2,
+    "vs_ma200_pct": 23.6
+   },
+   {
+    "rank": 39,
+    "ticker": "ICE",
+    "close": 180.95,
+    "score": 0.4368,
+    "mom_pct": 43.7,
+    "vs_ma200_pct": 15.9
+   },
+   {
+    "rank": 40,
+    "ticker": "MPC",
+    "close": 376.13,
+    "score": 0.4279,
+    "mom_pct": 42.8,
+    "vs_ma200_pct": 15.6
+   },
+   {
+    "rank": 41,
+    "ticker": "DIS",
+    "close": 134.86,
+    "score": 0.42,
+    "mom_pct": 42.0,
+    "vs_ma200_pct": 26.7
+   },
+   {
+    "rank": 42,
+    "ticker": "DOCS",
+    "close": 30.65,
+    "score": 0.4196,
+    "mom_pct": 42.0,
+    "vs_ma200_pct": 19.6
+   },
+   {
+    "rank": 43,
+    "ticker": "ESTC",
+    "close": 82.87,
+    "score": 0.4178,
+    "mom_pct": 41.8,
+    "vs_ma200_pct": 15.7
+   },
+   {
+    "rank": 44,
+    "ticker": "CME",
+    "close": 324.22,
+    "score": 0.4159,
+    "mom_pct": 41.6,
+    "vs_ma200_pct": 15.6
+   },
+   {
+    "rank": 45,
+    "ticker": "BR",
+    "close": 196.99,
+    "score": 0.4143,
+    "mom_pct": 41.4,
+    "vs_ma200_pct": 19.8
+   },
+   {
+    "rank": 46,
+    "ticker": "TMO",
+    "close": 724.79,
+    "score": 0.414,
+    "mom_pct": 41.4,
+    "vs_ma200_pct": 24.5
+   },
+   {
+    "rank": 47,
+    "ticker": "BDX",
+    "close": 213.74,
+    "score": 0.4132,
+    "mom_pct": 41.3,
+    "vs_ma200_pct": 23.3
+   },
+   {
+    "rank": 48,
+    "ticker": "DUOL",
+    "close": 171.07,
+    "score": 0.4113,
+    "mom_pct": 41.1,
+    "vs_ma200_pct": 29.3
+   },
+   {
+    "rank": 49,
+    "ticker": "CRWD",
+    "close": 272.1,
+    "score": 0.4085,
+    "mom_pct": 40.8,
+    "vs_ma200_pct": 39.9
+   },
+   {
+    "rank": 50,
+    "ticker": "NDAQ",
+    "close": 115.62,
+    "score": 0.4062,
+    "mom_pct": 40.6,
+    "vs_ma200_pct": 22.4
+   },
+   {
+    "rank": 51,
+    "ticker": "VLO",
+    "close": 375.14,
+    "score": 0.4028,
+    "mom_pct": 40.3,
+    "vs_ma200_pct": 19.1
+   },
+   {
+    "rank": 52,
+    "ticker": "ANET",
+    "close": 233.24,
+    "score": 0.3998,
+    "mom_pct": 40.0,
+    "vs_ma200_pct": 31.5
+   },
+   {
+    "rank": 53,
+    "ticker": "LDOS",
+    "close": 142.15,
+    "score": 0.3881,
+    "mom_pct": 38.8,
+    "vs_ma200_pct": 8.6
+   },
+   {
+    "rank": 54,
+    "ticker": "RVTY",
+    "close": 156.12,
+    "score": 0.385,
+    "mom_pct": 38.5,
+    "vs_ma200_pct": 27.3
+   },
+   {
+    "rank": 55,
+    "ticker": "CDW",
+    "close": 189.61,
+    "score": 0.3822,
+    "mom_pct": 38.2,
+    "vs_ma200_pct": 33.8
+   },
+   {
+    "rank": 56,
+    "ticker": "VRSN",
+    "close": 351.45,
+    "score": 0.381,
+    "mom_pct": 38.1,
+    "vs_ma200_pct": 21.8
+   },
+   {
+    "rank": 57,
+    "ticker": "ADP",
+    "close": 321.51,
+    "score": 0.3809,
+    "mom_pct": 38.1,
+    "vs_ma200_pct": 26.4
+   },
+   {
+    "rank": 58,
+    "ticker": "A",
+    "close": 183.71,
+    "score": 0.3793,
+    "mom_pct": 37.9,
+    "vs_ma200_pct": 25.3
+   },
+   {
+    "rank": 59,
+    "ticker": "FROG",
+    "close": 124.63,
+    "score": 0.3788,
+    "mom_pct": 37.9,
+    "vs_ma200_pct": 47.9
+   },
+   {
+    "rank": 60,
+    "ticker": "FOXA",
+    "close": 74.18,
+    "score": 0.3765,
+    "mom_pct": 37.6,
+    "vs_ma200_pct": 17.4
+   },
+   {
+    "rank": 61,
+    "ticker": "MSI",
+    "close": 573.65,
+    "score": 0.3762,
+    "mom_pct": 37.6,
+    "vs_ma200_pct": 25.1
+   },
+   {
+    "rank": 62,
+    "ticker": "FOX",
+    "close": 66.27,
+    "score": 0.3754,
+    "mom_pct": 37.5,
+    "vs_ma200_pct": 17.1
+   },
+   {
+    "rank": 63,
+    "ticker": "TYL",
+    "close": 414.52,
+    "score": 0.3741,
+    "mom_pct": 37.4,
+    "vs_ma200_pct": 19.6
+   },
+   {
+    "rank": 64,
+    "ticker": "CPAY",
+    "close": 465.71,
+    "score": 0.366,
+    "mom_pct": 36.6,
+    "vs_ma200_pct": 22.2
+   },
+   {
+    "rank": 65,
+    "ticker": "IDT",
+    "close": 78.97,
+    "score": 0.3651,
+    "mom_pct": 36.5,
+    "vs_ma200_pct": 21.0
+   },
+   {
+    "rank": 66,
+    "ticker": "RBLX",
+    "close": 79.05,
+    "score": 0.3641,
+    "mom_pct": 36.4,
+    "vs_ma200_pct": 55.6
+   },
+   {
+    "rank": 67,
+    "ticker": "APA",
+    "close": 42.95,
+    "score": 0.364,
+    "mom_pct": 36.4,
+    "vs_ma200_pct": 5.8
+   },
+   {
+    "rank": 68,
+    "ticker": "COP",
+    "close": 138.39,
+    "score": 0.3586,
+    "mom_pct": 35.9,
+    "vs_ma200_pct": 10.2
+   },
+   {
+    "rank": 69,
+    "ticker": "FTNT",
+    "close": 214.82,
+    "score": 0.3512,
+    "mom_pct": 35.1,
+    "vs_ma200_pct": 49.5
+   },
+   {
+    "rank": 70,
+    "ticker": "IDXX",
+    "close": 726.3,
+    "score": 0.3511,
+    "mom_pct": 35.1,
+    "vs_ma200_pct": 24.2
+   },
+   {
+    "rank": 71,
+    "ticker": "LH",
+    "close": 381.76,
+    "score": 0.3503,
+    "mom_pct": 35.0,
+    "vs_ma200_pct": 24.4
+   },
+   {
+    "rank": 72,
+    "ticker": "IQV",
+    "close": 274.02,
+    "score": 0.3485,
+    "mom_pct": 34.9,
+    "vs_ma200_pct": 22.4
+   },
+   {
+    "rank": 73,
+    "ticker": "GEN",
+    "close": 34.86,
+    "score": 0.3465,
+    "mom_pct": 34.7,
+    "vs_ma200_pct": 35.4
+   },
+   {
+    "rank": 74,
+    "ticker": "HALO",
+    "close": 103.04,
+    "score": 0.338,
+    "mom_pct": 33.8,
+    "vs_ma200_pct": 15.1
+   },
+   {
+    "rank": 75,
+    "ticker": "IT",
+    "close": 177.74,
+    "score": 0.3288,
+    "mom_pct": 32.9,
+    "vs_ma200_pct": 4.3
+   },
+   {
+    "rank": 76,
+    "ticker": "NTAP",
+    "close": 206.05,
+    "score": 0.3246,
+    "mom_pct": 32.5,
+    "vs_ma200_pct": 24.1
+   },
+   {
+    "rank": 77,
+    "ticker": "AMGN",
+    "close": 472.89,
+    "score": 0.324,
+    "mom_pct": 32.4,
+    "vs_ma200_pct": 20.5
+   },
+   {
+    "rank": 78,
+    "ticker": "GIB",
+    "close": 86.36,
+    "score": 0.3233,
+    "mom_pct": 32.3,
+    "vs_ma200_pct": 18.4
+   },
+   {
+    "rank": 79,
+    "ticker": "GILD",
+    "close": 164.59,
+    "score": 0.3207,
+    "mom_pct": 32.1,
+    "vs_ma200_pct": 14.9
+   },
+   {
+    "rank": 80,
+    "ticker": "CTAS",
+    "close": 228.95,
+    "score": 0.3205,
+    "mom_pct": 32.0,
+    "vs_ma200_pct": 17.2
+   },
+   {
+    "rank": 81,
+    "ticker": "ALLE",
+    "close": 182.42,
+    "score": 0.3122,
+    "mom_pct": 31.2,
+    "vs_ma200_pct": 18.1
+   },
+   {
+    "rank": 82,
+    "ticker": "CVX",
+    "close": 213.12,
+    "score": 0.3083,
+    "mom_pct": 30.8,
+    "vs_ma200_pct": 8.4
+   },
+   {
+    "rank": 83,
+    "ticker": "HCA",
+    "close": 512.19,
+    "score": 0.307,
+    "mom_pct": 30.7,
+    "vs_ma200_pct": 17.0
+   },
+   {
+    "rank": 84,
+    "ticker": "VLTO",
+    "close": 117.25,
+    "score": 0.2996,
+    "mom_pct": 30.0,
+    "vs_ma200_pct": 20.5
+   },
+   {
+    "rank": 85,
+    "ticker": "UHS",
+    "close": 195.23,
+    "score": 0.2994,
+    "mom_pct": 29.9,
+    "vs_ma200_pct": 13.5
+   },
+   {
+    "rank": 86,
+    "ticker": "MA",
+    "close": 676.52,
+    "score": 0.2991,
+    "mom_pct": 29.9,
+    "vs_ma200_pct": 20.3
+   },
+   {
+    "rank": 87,
+    "ticker": "ULTA",
+    "close": 590.36,
+    "score": 0.2981,
+    "mom_pct": 29.8,
+    "vs_ma200_pct": 7.8
+   },
+   {
+    "rank": 88,
+    "ticker": "WDAY",
+    "close": 168.55,
+    "score": 0.2939,
+    "mom_pct": 29.4,
+    "vs_ma200_pct": 5.3
+   },
+   {
+    "rank": 89,
+    "ticker": "HAS",
+    "close": 103.9,
+    "score": 0.2927,
+    "mom_pct": 29.3,
+    "vs_ma200_pct": 8.9
+   },
+   {
+    "rank": 90,
+    "ticker": "WTW",
+    "close": 354.15,
+    "score": 0.2919,
+    "mom_pct": 29.2,
+    "vs_ma200_pct": 16.8
+   },
+   {
+    "rank": 91,
+    "ticker": "ROP",
+    "close": 455.86,
+    "score": 0.2917,
+    "mom_pct": 29.2,
+    "vs_ma200_pct": 17.9
+   },
+   {
+    "rank": 92,
+    "ticker": "MTD",
+    "close": 1672.94,
+    "score": 0.2865,
+    "mom_pct": 28.7,
+    "vs_ma200_pct": 18.8
+   },
+   {
+    "rank": 93,
+    "ticker": "LUGDF",
+    "close": 67.42,
+    "score": 0.2817,
+    "mom_pct": 28.2,
+    "vs_ma200_pct": 7.7
+   },
+   {
+    "rank": 94,
+    "ticker": "CHTR",
+    "close": 179.2,
+    "score": 0.2815,
+    "mom_pct": 28.1,
+    "vs_ma200_pct": 18.4
+   },
+   {
+    "rank": 95,
+    "ticker": "DGX",
+    "close": 273.63,
+    "score": 0.2766,
+    "mom_pct": 27.7,
+    "vs_ma200_pct": 21.7
+   },
+   {
+    "rank": 96,
+    "ticker": "FDS",
+    "close": 310.84,
+    "score": 0.2752,
+    "mom_pct": 27.5,
+    "vs_ma200_pct": 16.2
+   },
+   {
+    "rank": 97,
+    "ticker": "PYPL",
+    "close": 55.84,
+    "score": 0.2733,
+    "mom_pct": 27.3,
+    "vs_ma200_pct": 7.8
+   },
+   {
+    "rank": 98,
+    "ticker": "NUE",
+    "close": 278.15,
+    "score": 0.273,
+    "mom_pct": 27.3,
+    "vs_ma200_pct": 15.9
+   },
+   {
+    "rank": 99,
+    "ticker": "COR",
+    "close": 365.75,
+    "score": 0.273,
+    "mom_pct": 27.3,
+    "vs_ma200_pct": 16.1
+   },
+   {
+    "rank": 100,
+    "ticker": "WAT",
+    "close": 480.07,
+    "score": 0.2696,
+    "mom_pct": 27.0,
+    "vs_ma200_pct": 21.4
+   },
+   {
+    "rank": 101,
+    "ticker": "V",
+    "close": 443.11,
+    "score": 0.2668,
+    "mom_pct": 26.7,
+    "vs_ma200_pct": 22.1
+   },
+   {
+    "rank": 102,
+    "ticker": "VZ",
+    "close": 51.23,
+    "score": 0.2601,
+    "mom_pct": 26.0,
+    "vs_ma200_pct": 11.0
+   },
+   {
+    "rank": 103,
+    "ticker": "DPZ",
+    "close": 378.23,
+    "score": 0.258,
+    "mom_pct": 25.8,
+    "vs_ma200_pct": 14.6
+   },
+   {
+    "rank": 104,
+    "ticker": "MRSH",
+    "close": 213.24,
+    "score": 0.253,
+    "mom_pct": 25.3,
+    "vs_ma200_pct": 17.2
+   }
+  ],
+  "new": [],
+  "dropped": [
+   {
+    "ticker": "CHWY",
+    "reason": "6-month momentum fell to +25% (needs > 25%)"
+   },
+   {
+    "ticker": "EL",
+    "reason": "6-month momentum fell to +23% (needs > 25%)"
+   },
+   {
+    "ticker": "META",
+    "reason": "6-month momentum fell to +15% (needs > 25%)"
+   },
+   {
+    "ticker": "HRB",
+    "reason": "6-month momentum fell to +22% (needs > 25%)"
+   },
+   {
+    "ticker": "BBY",
+    "reason": "6-month momentum fell to +24% (needs > 25%)"
+   },
+   {
+    "ticker": "OMC",
+    "reason": "6-month momentum fell to +23% (needs > 25%)"
+   },
+   {
+    "ticker": "ABNB",
+    "reason": "6-month momentum fell to +23% (needs > 25%)"
+   },
+   {
+    "ticker": "TRI",
+    "reason": "6-month momentum fell to +22% (needs > 25%)"
+   },
+   {
+    "ticker": "DG",
+    "reason": "6-month momentum fell to +24% (needs > 25%)"
+   },
+   {
+    "ticker": "DHR",
+    "reason": "6-month momentum fell to +23% (needs > 25%)"
+   },
+   {
+    "ticker": "AJG",
+    "reason": "6-month momentum fell to +19% (needs > 25%)"
+   },
+   {
+    "ticker": "ZBRA",
+    "reason": "6-month momentum fell to +22% (needs > 25%)"
+   },
+   {
+    "ticker": "EXPD",
+    "reason": "6-month momentum fell to +23% (needs > 25%)"
+   },
+   {
+    "ticker": "TGT",
+    "reason": "6-month momentum fell to +23% (needs > 25%)"
+   },
+   {
+    "ticker": "SNAP",
+    "reason": "6-month momentum fell to +24% (needs > 25%)"
+   },
+   {
+    "ticker": "AMT",
+    "reason": "6-month momentum fell to +21% (needs > 25%)"
+   },
+   {
+    "ticker": "GEHC",
+    "reason": "6-month momentum fell to +22% (needs > 25%)"
+   }
+  ]
+ },
+ "v7": {
+  "name": "v7 \u2014 earnings-led (beat streak + SUE + revenue acceleration)",
+  "list": [
+   {
+    "ticker": "MET",
+    "close": 92.15,
+    "score": 0.8538,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 3.571,
+    "rev_accel": 31.942,
+    "eps_surprise": 0.42,
+    "rank": 1
+   },
+   {
+    "ticker": "PWR",
+    "close": 669.24,
+    "score": 0.8492,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 5.135,
+    "rev_accel": 0.163,
+    "eps_surprise": 20.49,
+    "rank": 2
+   },
+   {
+    "ticker": "REGN",
+    "close": 1038.25,
+    "score": 0.8303,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 3.134,
+    "rev_accel": 0.195,
+    "eps_surprise": 23.54,
+    "rank": 3
+   },
+   {
+    "ticker": "EXPD",
+    "close": 203.85,
+    "score": 0.8261,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 3.371,
+    "rev_accel": 0.098,
+    "eps_surprise": 18.94,
+    "rank": 4
+   },
+   {
+    "ticker": "XEL",
+    "close": 78.84,
+    "score": 0.8233,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 3.757,
+    "rev_accel": null,
+    "eps_surprise": 9.14,
+    "rank": 5
+   },
+   {
+    "ticker": "MPC",
+    "close": 376.13,
+    "score": 0.8231,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 3.622,
+    "rev_accel": 0.071,
+    "eps_surprise": 3.56,
+    "rank": 6
+   },
+   {
+    "ticker": "FTV",
+    "close": 64.19,
+    "score": 0.8202,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 2.576,
+    "rev_accel": 0.356,
+    "eps_surprise": 9.38,
+    "rank": 7
+   },
+   {
+    "ticker": "APP",
+    "close": 495.14,
+    "score": 0.818,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 6.032,
+    "rev_accel": 0.027,
+    "eps_surprise": 6.68,
+    "rank": 8
+   },
+   {
+    "ticker": "UDR",
+    "close": 37.66,
+    "score": 0.8096,
+    "buyable_today": true,
+    "beat_streak": 4.0,
+    "sue": 2.136,
+    "rev_accel": 166.563,
+    "eps_surprise": 100.0,
+    "rank": 9
+   },
+   {
+    "ticker": "HWM",
+    "close": 245.71,
+    "score": 0.8074,
+    "buyable_today": false,
+    "beat_streak": 4.0,
+    "sue": 3.152,
+    "rev_accel": 0.053,
+    "eps_surprise": 6.55,
+    "rank": 10
+   }
+  ],
+  "new": [],
+  "dropped": []
+ },
+ "paper": {
+  "accounts": [
+   {
+    "strategy": "v0",
+    "days": 35,
+    "value": 31592.0,
+    "return": -1.28,
+    "maxDD": -7.5,
+    "trades": 4
+   },
+   {
+    "strategy": "v0m",
+    "days": 35,
+    "value": 31654.0,
+    "return": -1.08,
+    "maxDD": -7.3,
+    "trades": 4
+   },
+   {
+    "strategy": "v7",
+    "days": 35,
+    "value": 33216.0,
+    "return": 3.8,
+    "maxDD": -7.1,
+    "trades": 2
+   },
+   {
+    "strategy": "BENCH SPY",
+    "days": 35,
+    "value": 31218.0,
+    "return": -2.35,
+    "maxDD": -9.2,
+    "trades": 0
+   },
+   {
+    "strategy": "BENCH RSP",
+    "days": 35,
+    "value": 31291.0,
+    "return": -2.12,
+    "maxDD": -6.8,
+    "trades": 0
+   }
+  ],
+  "orders": {
+   "v0": [],
+   "v0m": [],
+   "v7": []
+  },
+  "holdings": {
+   "v0": [
+    "MRNA",
+    "CRL",
+    "BBY",
+    "CDW",
+    "CRWD",
+    "MTD",
+    "RVTY",
+    "DLTR",
+    "A",
+    "IQV",
+    "TMO",
+    "MPC",
+    "CAH",
+    "FDS",
+    "SWK",
+    "VEEV",
+    "BDX",
+    "REGN",
+    "PTC",
+    "ACN"
+   ],
+   "v0m": [
+    "CRL",
+    "BBY",
+    "CDW",
+    "CRWD",
+    "MTD",
+    "RVTY",
+    "DLTR",
+    "A",
+    "IQV",
+    "TMO",
+    "MPC",
+    "CAH",
+    "FDS",
+    "NTAP",
+    "SWK",
+    "VEEV",
+    "BDX",
+    "REGN",
+    "PTC",
+    "ACN"
+   ],
+   "v7": [
+    "MET",
+    "NTAP",
+    "REGN",
+    "EXPD",
+    "MPC",
+    "XEL",
+    "FTV",
+    "UDR",
+    "APP",
+    "CSCO"
+   ]
+  },
+  "status": "Day 35 of paper trading (data to 2026-12-30)."
+ }
+}
